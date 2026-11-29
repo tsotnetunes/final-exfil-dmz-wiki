@@ -5,9 +5,8 @@ description: "Dev Error 0x26FEC466 stops some players from entering DMZ or finis
 status: draft
 brain_status: draft
 sensitivity: public
-sources: [clm_fe0323f5da42, clm_0a714d709f5b, src-dtgre-dev-error-0x26fec466-2026-11-29]
+sources: [src-dtgre-dev-error-0x26fec466-2026-11-29]
 aliases: ["0x26FEC466", "DEV ERROR 0x26FEC466", "dev error DMZ", "error code 0x26FEC466"]
-stale_after: 2026-12-13
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
