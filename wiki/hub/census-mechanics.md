@@ -57,6 +57,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | TPM 2.0 and Secure Boot | row in [[ricochet-anti-cheat]] | [[src-activision-tpm-secure-boot-2026-10-21]] | published |
 | Exploits and item duplication | [[exploiting-glitches]]; old page [[item-duplication-glitches]] retired | [[src-geekchamp-dmz-duplication-2026-10-27]] [[src-mw4-launch-patch-notes-2026-10-29]] | published |
 | Server crashes, disconnects and loot loss | [[server-and-performance-issues]] | [[src-gfinity-dmz-tech-issues-2026-10-22]] [[src-mw4-launch-patch-notes-2026-10-29]] | published |
+| Dev Error 0x26FEC466 | [[dev-error-0x26fec466]] | [clm_fe0323f5da42] [[src-dtgre-dev-error-0x26fec466-2026-11-29]] | draft (reported; no official fix as of 29 Nov 2026) |
 | Visibility and graphics settings | section of [[server-and-performance-issues]]; old page [[visibility-and-graphics]] retired | [[src-activision-pc-specs-2026-09-29]] | published |
 | Match length and the deployment timer | [[match-length]] | [[src-gamerfuzion-dmz-solo-play-2026-10-03]] [[src-conquestcapped-dmz-guide-2026-10-26]] | published; minutes reported, not official |
 | Extraction rules | [[extraction-rules]]; methods on [[exfil]] (hajin area) | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-codmunity-dmz-guide-2026-10-24]] | published |

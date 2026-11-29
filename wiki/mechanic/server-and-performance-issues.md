@@ -46,6 +46,7 @@ Unless marked, from the launch patch notes [[src-mw4-launch-patch-notes-2026-10-
 
 ## What is still open?
 
+- Dev Error 0x26FEC466 keeps some players, mostly on PC, out of DMZ or stops inventory and loadout actions; reported since 3 Nov 2026 with no official fix as of 29 Nov 2026 [clm_fe0323f5da42]. Triggers and steps to try: [[dev-error-0x26fec466]].
 - On PC, some players hit a network error as they extracted carrying a Dog Tag they had looted: a known issue in the 24 Oct notes [[src-mw4-launch-patch-notes-2026-10-29]], acknowledged by the developers on 27 Oct [clm_6155f83bd127].
 - Final Exfil's known-issues tracker on 1 Nov 2026: general instability in DMZ acknowledged by the developers on 30 Oct; server crashes with loot loss and unstable connections confirmed by several players since 21 Oct; single reports of crashes at exfil, during Story Missions and while loading in, some with lost gear (reported, unverified).
 - Items and weapons going missing, single reports on 1 Nov 2026: weapons gone after deploying [clm_f7793beb198d]; a Legendary gas mask and radiation suit gone after a move from backpack to Stash [clm_6458fc835c19].
