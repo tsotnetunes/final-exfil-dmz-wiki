@@ -6,7 +6,6 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [src-activision-known-issues-2026-11-30, src-dtgre-dev-error-0x26fec466-2026-11-29]
-stale_after: 2026-12-14
 aliases: ["0x26FEC466", "DEV ERROR 0x26FEC466", "dev error DMZ", "error code 0x26FEC466"]
 ---
 <!-- generated:start -->
