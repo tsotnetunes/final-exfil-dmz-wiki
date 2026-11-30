@@ -5,7 +5,7 @@ description: "DMZ's launch week brought server crashes and disconnects that cost
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_fd065cd2a969, clm_ca6990fa1a25, clm_6458fc835c19, clm_3cb352a2f22e, clm_1d86cd054a17, src-codupdates-x-loadout-loss-2026-11-15, src-gfinity-dmz-tech-issues-2026-10-22, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-gamerfuzion-dmz-60-players-2026-10-12, src-activision-pc-specs-2026-09-29]
+sources: [clm_fd065cd2a969, clm_ca6990fa1a25, clm_6458fc835c19, clm_3cb352a2f22e, clm_1d86cd054a17, src-codupdates-x-loadout-loss-2026-11-15, src-gfinity-dmz-tech-issues-2026-10-22, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-gamerfuzion-dmz-60-players-2026-10-12, src-activision-pc-specs-2026-09-29, src-activision-known-issues-2026-11-30]
 aliases: ["server crash", "server crashes", "crash", "crashes", "disconnect", "disconnects", "disconnected", "lost loot", "loot loss", "lost gear after crash", "rejoin", "reconnect", "lag", "performance", "120 FPS", "VRR", "Performance Mode", "network error", "Visibility and Graphics", "graphics", "Server and performance problems", "Security System Exit Glitch", "stuck in security cameras", "stuck holding X camera"]
 ---
 <!-- generated:start -->
@@ -46,7 +46,7 @@ Unless marked, from the launch patch notes [[src-mw4-launch-patch-notes-2026-10-
 
 ## What is still open?
 
-- Dev Error 0x26FEC466 keeps some players, mostly on PC, out of DMZ or stops inventory and loadout actions; reported since 3 Nov 2026 with no official fix as of 29 Nov 2026 [clm_fe0323f5da42]. Triggers and steps to try: [[dev-error-0x26fec466]].
+- Dev Error 0x26FEC466 keeps some players, mostly on PC, out of DMZ or stops inventory and loadout actions; reported since 3 Nov 2026 [clm_fe0323f5da42], listed by Activision as under investigation since 25 Nov 2026, with no fix as of 30 Nov 2026 [[src-activision-known-issues-2026-11-30]]. Triggers and steps to try: [[dev-error-0x26fec466]].
 - On PC, some players hit a network error as they extracted carrying a Dog Tag they had looted: a known issue in the 24 Oct notes [[src-mw4-launch-patch-notes-2026-10-29]], acknowledged by the developers on 27 Oct [clm_6155f83bd127].
 - Final Exfil's known-issues tracker on 1 Nov 2026: general instability in DMZ acknowledged by the developers on 30 Oct; server crashes with loot loss and unstable connections confirmed by several players since 21 Oct; single reports of crashes at exfil, during Story Missions and while loading in, some with lost gear (reported, unverified).
 - Items and weapons going missing, single reports on 1 Nov 2026: weapons gone after deploying [clm_f7793beb198d]; a Legendary gas mask and radiation suit gone after a move from backpack to Stash [clm_6458fc835c19].

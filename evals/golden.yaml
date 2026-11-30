@@ -491,3 +491,6 @@
 - id: g164
   question: What is the PM-40 Anvil grenade launcher and is it worth using in DMZ?
   must_retrieve: [pm-40-anvil]
+- id: g165
+  question: Is Activision fixing Dev Error 0x26FEC466 in DMZ?
+  must_retrieve: [dev-error-0x26fec466]
