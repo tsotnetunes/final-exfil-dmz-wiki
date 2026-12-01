@@ -1597,3 +1597,7 @@
 ## [2026-11-29 20:41 EST] render | 3 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 3, claims 1, evidence 1, index.md 1
 - run: r-20261130-014112-6242
+
+## [2026-11-30 19:45 EST] edit | daily update 2026-12-01: no new patch or official DMZ news since 30 Nov; Orders pages now summarise every chapter and X01 Order so Ask can answer what each Order asks
+- changed: evals 1, index 4, index.md 1, wiki 1
+- run: r-20261130-194518-1e53

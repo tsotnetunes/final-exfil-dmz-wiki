@@ -494,3 +494,6 @@
 - id: g165
   question: Is Activision fixing Dev Error 0x26FEC466 in DMZ?
   must_retrieve: [dev-error-0x26fec466]
+- id: g166
+  question: What does each DMZ Order ask for, including the chapter pages?
+  must_retrieve: [dmz-orders-pages]

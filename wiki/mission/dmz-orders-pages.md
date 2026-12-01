@@ -1,14 +1,14 @@
 ---
 type: mission
 title: "DMZ Orders pages (no chapter)"
-description: "Every DMZ Orders page outside the five chapters (pages 1, 4, 7, 10, 11, 14, 15 and 18 to 24): what each Order asks and what each page pays, usually 20,000 DMZ Cash plus gear."
+description: "What every DMZ Order asks: pages 1, 4, 7, 10, 11, 14, 15 and 18 to 24 in full, plus a short table of the five chapters and X01. Each page pays 20,000 DMZ Cash plus gear."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_2e1526a65f69, clm_285eea02f847, src-codcentral-dmz-orders-2026-10-21, src-dmzmap-dmz-orders-2026-10-31, src-dmzhub-orders-2026-10-31, src-game8-dmz-orders-2026-10-31, src-allthingshow-dmz-orders-2026-10-31, src-pcgamer-dynamic-op-phone-2026-10-21, src-patchcrazy-crashed-crate-2026-10-22, src-dtgre-dmz-ops-guides-2026-10-21, src-codmunity-dmz-missions-2026-10-31, src-mw4-launch-patch-notes-2026-10-29, src-dtgre-dmz-radar-truck-2026-10-25, src-mw4-season-1-patch-notes-2026-11-05]
-aliases: ["First Orders", "Orders page 1", "page 4 orders", "page 19 orders", "Gear Up", "Crackshot", "First Op", "Operation Rewards", "Preparation", "Work Quietly", "Recognition", "Radiation Station", "Healer", "Crashed Crate", "Surprise Me", "Information Power", "Arms Deal", "Friendly Face", "Lethal Tools", "Committed", "Nothing Is Secure", "Fire Insurance", "Quiet", "Mechanic", "How Bulletproof?", "Abandoned", "Locksmith", "Avionics", "Philanthropist", "Multi-Talented", "Ears Everywhere", "The Vault", "Massive Damage", "Hard Carry", "Stalking the Stalker", "DRC", "Unstoppable", "Astronaut", "Rule of Three", "Temp Job", "High Quality Loot", "You Won't See Me", "Upper Class", "what each DMZ Order asks for", "every DMZ Order", "DMZ Orders list", "Orders tablet pages"]
+sources: [clm_2e1526a65f69, clm_285eea02f847, src-codcentral-dmz-orders-2026-10-21, src-dmzmap-dmz-orders-2026-10-31, src-dmzhub-orders-2026-10-31, src-game8-dmz-orders-2026-10-31, src-allthingshow-dmz-orders-2026-10-31, src-pcgamer-dynamic-op-phone-2026-10-21, src-patchcrazy-crashed-crate-2026-10-22, src-dtgre-dmz-ops-guides-2026-10-21, src-codmunity-dmz-missions-2026-10-31, src-mw4-launch-patch-notes-2026-10-29, src-dtgre-dmz-radar-truck-2026-10-25, src-mw4-season-1-patch-notes-2026-11-05, src-dmzhub-orders-2026-11-13, src-dmzguides-orders-2026-11-13]
+aliases: ["First Orders", "Orders page 1", "page 4 orders", "page 19 orders", "Gear Up", "Crackshot", "First Op", "Operation Rewards", "Preparation", "Work Quietly", "Recognition", "Radiation Station", "Healer", "Crashed Crate", "Surprise Me", "Information Power", "Arms Deal", "Friendly Face", "Lethal Tools", "Committed", "Nothing Is Secure", "Fire Insurance", "Quiet", "Mechanic", "How Bulletproof?", "Abandoned", "Locksmith", "Avionics", "Philanthropist", "Multi-Talented", "Ears Everywhere", "The Vault", "Massive Damage", "Hard Carry", "Stalking the Stalker", "DRC", "Unstoppable", "Astronaut", "Rule of Three", "Temp Job", "High Quality Loot", "You Won't See Me", "Upper Class", "what each DMZ Order asks for", "every DMZ Order", "DMZ Orders list", "Orders tablet pages", "chapter Orders", "Orders pages 2 and 3", "Orders page 12", "Orders page 16"]
 mission_kind: order
-steps: "14 pages, 42 Orders"
+steps: "14 pages, 42 Orders; chapter and X01 pages summarised"
 ---
 <!-- generated:start -->
 DMZ Orders pages consist of 24 pages in the game, as reported by players.
@@ -71,6 +71,20 @@ These are the [[dmz-orders]] pages that belong to no chapter: pages 1, 4, 7, 10,
 | 24 | Upper Class | Make 250,000 DMZ Cash in total through Dynamic Ops or Story Missions. Story Missions done in Hajin count only since the fix of 6 Nov 2026 [[src-mw4-season-1-patch-notes-2026-11-05]]. |
 
 Tasks for pages 1 to 19 and 22: [[src-codcentral-dmz-orders-2026-10-21]] [[src-dmzmap-dmz-orders-2026-10-31]] [[src-dmzhub-orders-2026-10-31]], with pages 1 and 4 also on [[src-game8-dmz-orders-2026-10-31]] [[src-allthingshow-dmz-orders-2026-10-31]]. Pages 20, 21, 23 and 24: [[src-codcentral-dmz-orders-2026-10-21]] [[src-dmzhub-orders-2026-10-31]]. Infinity Ward's patch notes confirm the names Information Power, Philanthropist (on page 19) and Ears Everywhere [[src-mw4-launch-patch-notes-2026-10-29]]. Two sites list page 10's third Order under the name Healer, like page 7's, which may be a mistake [[src-codcentral-dmz-orders-2026-10-21]] [[src-dmzhub-orders-2026-10-31]].
+
+## What do the chapter pages ask?
+
+Pages 2, 3, 5, 6, 8, 9, 12, 13, 16 and 17 belong to whichever chapter you pick, so their Orders depend on your choice [[src-codcentral-dmz-orders-2026-10-21]] [[src-dmzhub-orders-2026-10-31]]. In short, with the full steps and rewards on each chapter's page:
+
+| Chapter (pages) | First page | Second page |
+| --- | --- | --- |
+| [[human-intel-orders]] (2 and 3, 5 and 6, or 8 and 9) | Hunter (read a Lieutenant Hunt tower terminal), Triage Protocol (Clinic, Bandage, 30 Chemicals), No One Left (clear a Compound) | Blindness (print four Flashes, eight blinded kills), Payment Due (earn 11,500 from Ops), [[operation-critical-extraction]] |
+| [[underground-orders]] (as above) | Eye in the Sky (SAM Site downs a cargo helicopter), Watch for Bumps (repair a vehicle, run over seven), Triangulation (three transmitters) | Dead Battery (DDOS three drones or vehicles), Death From Above (decoy and down three drones), [[operation-shopping-hacks]] |
+| [[counterfeit-orders]] (as above) | Hostile Force (Police Station), Robbery (safe, extract 5,000 of value), Execute Intel (Deadtown UAV Tower) | Suit Breach (15 hazmat kills), Eyes Everywhere (Recon Drone over the casino), [[operation-silent-ledger]] |
+| [[the-grid-orders]] (12 and 13, or 16 and 17) | I'm Over Here (decoy, then 11 drones), Worth Every Penny (Vendor gun, 50 Rare kills), No Time (an Op inside 8 minutes) | Opulent (six Side Ops in one run), Civil Service (City Hall ledger fragments), [[operation-grid-assault]] |
+| [[hornets-nest-orders]] (as above) | Goliath (damage Colossus twice), Click, Boom (C4 kills), Navigate With Care (paid insertion, convoy) | Jail Break (prison and Citadel kills), Keep Out (Lieutenant key room), [[operation-iron-citadel]] |
+
+Sources for the table: the chapter pages above, drawn from [[src-codcentral-dmz-orders-2026-10-21]] [[src-dmzhub-orders-2026-10-31]] [[src-dmzmap-dmz-orders-2026-10-31]]. The X01 chapter, added with Season 1 on 6 Nov 2026, is a separate set of five pages played inside [[x01]], from Fresh Start (get into X01) to Source Code (download three parts of the AI code and extract); every step is on [[x01-orders]] [[src-dmzhub-orders-2026-11-13]] [[src-dmzguides-orders-2026-11-13]].
 
 ## What does each page pay?
 
