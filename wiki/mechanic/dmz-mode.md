@@ -5,7 +5,7 @@ description: "DMZ mode: awaiting confirmed details."
 status: draft
 brain_status: candidate
 sensitivity: public
-sources: []
+sources: [clm_b47b844a6ff3]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
