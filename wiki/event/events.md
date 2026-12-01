@@ -1,11 +1,11 @@
 ---
 type: event
 title: "MW4 DMZ events and dates"
-description: "Every dated DMZ and Modern Warfare 4 event from DMZ Week on: launch, Season 1 on 6 Nov 2026, Wager Match, the Resupply Run, Friday Joint Fire, Natural Concealment, the War Chest, The Captain and Thank"
+description: "Every dated DMZ event from DMZ Week on: launch, Season 1 on 6 Nov 2026 and its events, and Season 1 Reloaded from 2 Dec: Deathstalker, Christmas Truce, Contraband, Resupply Run X01, a free trial."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-infinityward-x-captain-threat-briefing-2026-11-24, src-activision-season-1-announcement-2026-10-28, src-activision-dmz-guide-part2-2026-10-09, src-westie-dmz-ama-recap-2026-10-11, src-activision-campaign-early-access-live-2026-10-16, src-iw-dmz-early-access-time-2026-10-19, src-activision-pc-specs-2026-09-29, src-cod-x-mw4-2xp-giveaway-2026-10-23, src-gamerfuzion-launch-roadmap-2026-10-14, src-mw4-launch-patch-notes-2026-10-29, src-cod-x-hajin-conflict-2026-11-01, src-activision-warzone-season-1-blog-2026-11-02, src-cod-x-dmz-high-stakes-2026-11-02, src-mw4-season-1-patch-notes-2026-11-05, src-infinityward-x-wager-match-live-2026-11-12, src-x-community-resupply-run-2026-11-13, src-infinityward-x-joint-fire-live-2026-11-13, src-callofduty-x-double-xp-weekend-2026-11-13, src-callofduty-x-thanksgiving-double-xp-2026-11-25, src-infinityward-x-natural-concealment-2026-11-16, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-infinityward-x-captain-threat-briefing-2026-11-24, src-activision-season-1-announcement-2026-10-28, src-activision-dmz-guide-part2-2026-10-09, src-westie-dmz-ama-recap-2026-10-11, src-activision-campaign-early-access-live-2026-10-16, src-iw-dmz-early-access-time-2026-10-19, src-activision-pc-specs-2026-09-29, src-cod-x-mw4-2xp-giveaway-2026-10-23, src-gamerfuzion-launch-roadmap-2026-10-14, src-mw4-launch-patch-notes-2026-10-29, src-cod-x-hajin-conflict-2026-11-01, src-activision-warzone-season-1-blog-2026-11-02, src-cod-x-dmz-high-stakes-2026-11-02, src-mw4-season-1-patch-notes-2026-11-05, src-infinityward-x-wager-match-live-2026-11-12, src-x-community-resupply-run-2026-11-13, src-infinityward-x-joint-fire-live-2026-11-13, src-callofduty-x-double-xp-weekend-2026-11-13, src-callofduty-x-thanksgiving-double-xp-2026-11-25, src-infinityward-x-natural-concealment-2026-11-16, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18]
 aliases: ["DMZ events", "DMZ calendar", "MW4 roadmap", "MW4 events", "DMZ schedule", "launch roadmap", "events list", "DMZ dates"]
 date: "2026-11-06"
 ---
@@ -14,7 +14,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ's first events: [[threat-briefing-battle-tank]] first, then [[wager-match]] on 11 Nov, the [[resupply-run-event]] on 12 Nov the Friday [[joint-fire]] event on 13 Nov the [[natural-concealment]] camo event on 16 Nov [[src-infinityward-x-natural-concealment-2026-11-16]] the [[leaderboard-war-chest]] on 19 Nov [[src-infinityward-x-war-chest-live-2026-11-19]] and the cross-mode [[thanksgiving-duty-roster]] on 23 Nov [[src-mw4-season-1-patch-notes-2026-11-05]], with Threat Briefing: The Captain still to come [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]]. In the game, running events appear at the FOB's Events station [[src-activision-dmz-guide-part2-2026-10-09]]. Below is every dated event since DMZ Week.
+Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ's first events: [[threat-briefing-battle-tank]] first, then [[wager-match]] on 11 Nov, the [[resupply-run-event]] on 12 Nov the Friday [[joint-fire]] event on 13 Nov the [[natural-concealment]] camo event on 16 Nov [[src-infinityward-x-natural-concealment-2026-11-16]] the [[leaderboard-war-chest]] on 19 Nov [[src-infinityward-x-war-chest-live-2026-11-19]] and the cross-mode [[thanksgiving-duty-roster]] on 23 Nov [[src-mw4-season-1-patch-notes-2026-11-05]], then [[threat-briefing-the-captain]] on 24 Nov [[src-infinityward-x-captain-threat-briefing-2026-11-24]]. Season 1 Reloaded follows on 2 Dec 2026 at 9 AM PT, with Neutral (PvE) or Contested (PvP) lobbies on Hajin and a run of December events [[src-activision-season-1-reloaded-announcement-2026-12-01]]. In the game, running events appear at the FOB's Events station [[src-activision-dmz-guide-part2-2026-10-09]]. Below is every dated event since DMZ Week.
 
 ## What has happened so far?
 | Date | Event | For DMZ | Page |
@@ -48,7 +48,12 @@ Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ's first events: [[
 ## What is coming?
 | Date | Event | For DMZ | Page |
 | --- | --- | --- | --- |
-| week of 30 Nov 2026; 3 Dec expected (reported) | Season 1 Reloaded, with more Threat Briefings | Infinity Ward said on 25 Nov it arrives next week [[src-callofduty-x-thanksgiving-double-xp-2026-11-25]]; the 3 Dec date is read from the in-game timer, not announced; DMZ content not detailed yet [[src-detonated-season-1-reloaded-date-2026-11-18]] [[src-gamelevate-season-1-reloaded-date-2026-11-18]] | [[season-1]] |
+| 2 Dec 2026, 9 AM PT | Season 1 Reloaded [[src-activision-season-1-reloaded-announcement-2026-12-01]] | choose a Neutral (PvE) or Contested (PvP) lobby for Hajin; X01 stays PvP | [[does-dmz-have-a-pve-mode]] |
+| 3 to 15 Dec | Threat Briefing: Deathstalker [[src-activision-season-1-reloaded-announcement-2026-12-01]] | down the Deathstalker on Hajin and exfil the Agentic Targeting Core from its wreck; an Advanced SERE Kit after ten exfils | [[threat-briefing-deathstalker]] |
+| 7 Dec | DMZ Christmas Truce [[src-activision-season-1-reloaded-announcement-2026-12-01]] | two squads exfil on the same helicopter, each with an Operator holding a Lieutenant Dog Tag, for a gift | [[season-1]] |
+| 11 Dec | Seasonal Contraband [[src-activision-season-1-reloaded-announcement-2026-12-01]] | valuables to exfil and turn into high-value gear at the 3D Printer | [[3d-printer]] |
+| 15 Dec to 5 Jan 2027 | Resupply Run: X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]] | trade supplies found in X01 for high-value items; an Advanced SERE Kit for finishing every Order | [[resupply-run-event]] |
+| 18 Dec, 10 AM PT, to 21 Dec, 10 AM PT | Free trial [[src-activision-season-1-reloaded-announcement-2026-12-01]] | the full DMZ, PvE lobbies included, for anyone | [[dmz-free-trial]] |
 
 Rows without their own citation come from the official Season 1 post [[src-activision-season-1-announcement-2026-10-28]] and the patch notes [[src-mw4-season-1-patch-notes-2026-11-05]], with the Player Level reset from the Warzone post [[src-activision-warzone-season-1-blog-2026-11-02]].
 

@@ -1,26 +1,41 @@
 ---
 type: faq
 title: "Does DMZ have a PvE mode?"
-description: "No. MW4 DMZ is PvPvE only: every deployment can put rival squads in your match. The Single Squad Mission option seen before launch was an internal test tool."
+description: "From Season 1 Reloaded (2 Dec 2026, 9 AM PT), yes on Hajin: choose a Neutral lobby with Operator combat off, or Contested for PvP plus bonus XP and loot. X01 always stays PvP."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26]
-aliases: ["PvE mode", "DMZ PvE", "PvE only DMZ", "PvE lobbies", "single squad mission", "DMZ without PvP", "PvE mode DMZ MW4"]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26]
+aliases: ["PvE mode", "DMZ PvE", "PvE only DMZ", "PvE lobbies", "single squad mission", "DMZ without PvP", "PvE mode DMZ MW4", "Neutral lobby", "Contested lobby", "Neutral PvE lobby", "Contested PvP lobby", "turn off PvP in DMZ", "Danger Pay"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
 <!-- generated:end -->
 
 <!-- human:start -->
-No. Every DMZ deployment, Story Missions included, shares Hajin with rival Operators as well as AI enemies, and there is no PvE-only playlist [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5925122b4bac]. The developers said the Single Squad Mission option seen in a pre-launch screenshot was for internal testing, not for release [[src-westie-dmz-ama-recap-2026-10-11]] [[src-thexclusiveace-bounty-video-2026-10-12]] [clm_cb80a507198b].
+From Season 1 Reloaded, yes, on Hajin. The update goes live on 2 Dec 2026 at 9 AM PT on all platforms, and from then on, when you sign up for a deployment to Hajin, you choose a Neutral (PvE) lobby or a Contested (PvP) lobby [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Before it, every DMZ deployment, Story Missions included, put you in Hajin with rival Operators as well as AI enemies, and there was no PvE-only playlist [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5925122b4bac].
 
-## Will a PvE mode be added?
-Nothing is announced. Before launch, press reported Infinity Ward saying no PvE-only mode was planned (reported) [[src-gamerfuzion-dmz-things-to-know-2026-10-03]], and the Season 1 post of 28 Oct 2026 adds none [[src-activision-season-1-announcement-2026-10-28]].
+## How do Neutral and Contested lobbies differ?
+| Lobby | Neutral (PvE) | Contested (PvP) |
+| --- | --- | --- |
+| Other Operators | all friendly; Operator combat is not allowed | free to fight you or to team up with you |
+| What the post lists | Story Missions, DMZ Orders and AI enemies; Dynamic Operations and Free Roam | DMZ Orders, Bounties and AI enemies; Dynamic Operations and Free Roam |
+| Extra rewards | none | +20% Player and Weapon XP, Danger Pay (bonus cash each match), more rare loot in containers, more Lieutenant weapon and key drops |
+
+All from Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. It lists Story Missions only for Neutral lobbies and Bounties only for Contested ones, and does not say whether Story Missions can still be played in a Contested lobby; check in game.
+
+## Is X01 PvE too?
+No. Every X01 deployment is PvP, and if you go into X01 through Hajin from a Neutral lobby, PvP switches back on inside X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[x01]].
+
+## Can you try the PvE lobbies for free?
+Yes. The free trial from 18 Dec 2026 at 10 AM PT to 21 Dec at 10 AM PT includes the full DMZ, Neutral lobbies included [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[dmz-free-trial]].
+
+## What was the Single Squad Mission option?
+An option seen in a pre-launch screenshot; the developers said it was for internal testing, not for release [[src-westie-dmz-ama-recap-2026-10-11]] [[src-thexclusiveace-bounty-video-2026-10-12]] [clm_cb80a507198b]. Before launch, press reported Infinity Ward saying no PvE-only mode was planned (reported) [[src-gamerfuzion-dmz-things-to-know-2026-10-03]], and the Season 1 post of 28 Oct 2026 announced none [[src-activision-season-1-announcement-2026-10-28]]. PvE arrived with Season 1 Reloaded as a lobby choice on Hajin rather than a separate mode [[src-activision-season-1-reloaded-announcement-2026-12-01]].
 
 ## Why did Story Missions feel like PvE at launch?
 At launch a Story Mission queue tended to put you in a sparse lobby with other Story Mission squads. After the 28 Oct 2026 update, press reported these queues going into fuller Free Roam and Dynamic Ops lobbies, a change the patch notes do not mention [[src-detonated-dmz-story-matchmaking-2026-10-29]] [[src-ixbt-dmz-pvp-matchmaking-2026-10-30]]. Players then reported Story Mission matchmaking back on launch settings around 30 and 31 Oct (reported) [clm_2738483c8aa0]. Infinity Ward has not commented. Details: [[pvp-matchmaking-prioritization]].
 
-## How do you meet fewer players?
-You cannot switch PvP off, but you can lower the odds: queue solo so matchmaking looks for other solos, keep the [[stealth-meter]] white, and offer a truce on the Ping Wheel [[src-westie-dmz-ama-recap-2026-10-11]] [[src-activision-dmz-guide-part1-2026-10-05]]. Aggressive players are marked: four player kills make an Operator Wanted, and nearby Operators are alerted when one comes close [[src-activision-dmz-guide-part2-2026-10-09]]. A solo guide adds: stay out of Critical and Extreme areas early on [[src-conquestcapped-dmz-solo-2026-10-26]]. See [[dmz-solo-guide]] and [[bounty-system]].
+## How do you meet fewer players in Contested lobbies and X01?
+PvP stays on there, but you can lower the odds: queue solo so matchmaking looks for other solos, keep the [[stealth-meter]] white, and offer a truce on the Ping Wheel [[src-westie-dmz-ama-recap-2026-10-11]] [[src-activision-dmz-guide-part1-2026-10-05]]. Aggressive players are marked: four player kills make an Operator Wanted, and nearby Operators are alerted when one comes close [[src-activision-dmz-guide-part2-2026-10-09]]. A solo guide adds: stay out of Critical and Extreme areas early on [[src-conquestcapped-dmz-solo-2026-10-26]]. See [[dmz-solo-guide]] and [[bounty-system]].
 <!-- human:end -->

@@ -497,3 +497,15 @@
 - id: g166
   question: What does each DMZ Order ask for, including the chapter pages?
   must_retrieve: [dmz-orders-pages]
+- id: g167
+  question: When does Season 1 Reloaded come out and what does it add to DMZ?
+  must_retrieve: [season-1]
+- id: g168
+  question: Can you play DMZ in PvE without other players shooting you?
+  must_retrieve: [does-dmz-have-a-pve-mode]
+- id: g169
+  question: What are the rewards for the Deathstalker Threat Briefing?
+  must_retrieve: [threat-briefing-deathstalker]
+- id: g170
+  question: When is the next DMZ free trial?
+  must_retrieve: [dmz-free-trial]

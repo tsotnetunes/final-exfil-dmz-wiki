@@ -1,11 +1,11 @@
 ---
 type: faq
 title: "What post-launch support is planned for DMZ?"
-description: "Season 1 on 6 Nov 2026 adds the X01 Black Site, new bosses, Threat Briefing events and a Battle Pass. The developers plan a Russian area for Season 2 and more maps, without firm dates."
+description: "Season 1 (since 6 Nov 2026) brought X01, new bosses and events; Season 1 Reloaded on 2 Dec adds PvE lobbies on Hajin. Developers plan a Russian area for Season 2 and more maps, no firm dates."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-announcement-2026-10-28, src-westie-dmz-ama-recap-2026-10-11, src-gamespot-from-the-ward-ep7-2026-10-05, src-destructoid-dmz-interview-2026-06-06, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18, src-callofduty-x-thanksgiving-double-xp-2026-11-25]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-westie-dmz-ama-recap-2026-10-11, src-gamespot-from-the-ward-ep7-2026-10-05, src-destructoid-dmz-interview-2026-06-06, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18, src-callofduty-x-thanksgiving-double-xp-2026-11-25]
 aliases: ["DMZ roadmap", "DMZ future", "will DMZ be supported", "DMZ Season 2", "post-launch support MW4", "MW4 DMZ roadmap", "DMZ new maps"]
 ---
 <!-- generated:start -->
@@ -13,13 +13,13 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-Seasons. Season 1 starts at midnight ET on 6 Nov 2026 and brings DMZ a new location, X01, new bosses, Threat Briefing events and a Battle Pass, with a mid-season update and more DMZ events to follow [[src-activision-season-1-announcement-2026-10-28]]. Further out, the developers have said a Russian area of Hajin opens in Season 2 with its own story, missions and Dynamic Ops (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]] [clm_12a1524f7169].
+Seasons. Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ a new location, X01, new bosses, Threat Briefing events and a Battle Pass [[src-activision-season-1-announcement-2026-10-28]]. Its mid-season update, Season 1 Reloaded, goes live on 2 Dec 2026 at 9 AM PT with a choice of PvE or PvP lobbies on Hajin and more events [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Further out, the developers have said a Russian area of Hajin opens in Season 2 with its own story, missions and Dynamic Ops (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]] [clm_12a1524f7169].
 
 ## What is confirmed for Season 1?
 - The X01 Black Site, with the bosses The Captain, Wheelson, Tae-Hyun and Chol-Min [[src-activision-season-1-announcement-2026-10-28]].
-- Threat Briefings (Battle Tank, The Captain) and the Resupply Run, with more Threat Briefings later in the season [[src-activision-season-1-announcement-2026-10-28]].
+- Threat Briefings (Battle Tank, The Captain, then the Deathstalker from 3 to 15 Dec 2026) and the Resupply Run, with a second run in X01 from 15 Dec [[src-activision-season-1-announcement-2026-10-28]] [[src-activision-season-1-reloaded-announcement-2026-12-01]].
 - A Battle Pass and Store Station at the FOB, and BlackCell items at the Vendor [[src-activision-season-1-announcement-2026-10-28]].
-- Season 1 Reloaded at mid-season [[src-activision-season-1-announcement-2026-10-28]]; Infinity Ward said on 25 Nov 2026 that it comes the next week [[src-callofduty-x-thanksgiving-double-xp-2026-11-25]]; two sites expect it on 3 Dec 2026 (2 Dec at 10 PM PT) and expect more DMZ Orders, Threat Briefings and FOB upgrades, none of it announced yet [[src-detonated-season-1-reloaded-date-2026-11-18]] [[src-gamelevate-season-1-reloaded-date-2026-11-18]] (reported).
+- Season 1 Reloaded on 2 Dec 2026 at 9 AM PT: Neutral (PvE) or Contested (PvP) lobbies on Hajin, a Christmas Truce, Seasonal Contraband and a free trial from 18 to 21 Dec [[src-activision-season-1-reloaded-announcement-2026-12-01]]; see [[does-dmz-have-a-pve-mode]]. Infinity Ward had said on 25 Nov 2026 that it would come that week [[src-callofduty-x-thanksgiving-double-xp-2026-11-25]]. Two sites had also expected FOB upgrades (reported) [[src-detonated-season-1-reloaded-date-2026-11-18]] [[src-gamelevate-season-1-reloaded-date-2026-11-18]]; the post names none [[src-activision-season-1-reloaded-announcement-2026-12-01]].
 
 Full detail: [[season-1]].
 

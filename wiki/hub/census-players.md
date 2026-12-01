@@ -108,7 +108,8 @@ Every subject in the players' area (FAQ, glossary, events, guides and the mechan
 | Joint Fire (every Friday from 13 Nov 2026) | [[joint-fire]] | [[src-infinityward-x-joint-fire-live-2026-11-13]] | published |
 | Natural Concealment camo event (live since 16 Nov 2026) | [[natural-concealment]] | [[src-infinityward-x-natural-concealment-2026-11-16]] | published |
 | War Chest leaderboard event (live since 19 Nov 2026) | [[leaderboard-war-chest]] | [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-infinityward-x-war-chest-live-2026-11-19]] | published |
-| More Threat Briefings, Season 1 Reloaded (later in Season 1) | row in [[events]] | [[src-activision-season-1-announcement-2026-10-28]] | published |
+| Season 1 Reloaded (2 Dec 2026): Neutral or Contested lobbies, Christmas Truce, Seasonal Contraband, Resupply Run: X01, free trial 18 to 21 Dec | [[season-1]], [[does-dmz-have-a-pve-mode]], rows in [[events]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] | published |
+| Threat Briefing: Deathstalker (3 to 15 Dec 2026) | [[threat-briefing-deathstalker]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] | published |
 
 ## Glossary
 | Member | Codex page | Sources | State |

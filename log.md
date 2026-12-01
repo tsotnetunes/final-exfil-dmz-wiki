@@ -1617,3 +1617,7 @@
 ## [2026-11-30 22:47 EST] render | 8 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 8, claims 1, evidence 1, index.md 1
 - run: r-20261201-034737-9069
+
+## [2026-12-01 17:47 EST] ingest | Season 1 Reloaded (2 Dec 2026, 9 AM PT) from Activision's 1 Dec post: Neutral PvE or Contested PvP lobbies on Hajin, Threat Briefing: Deathstalker, December events and the 18-21 Dec free trial; pages that said no PvE or no date rewritten
+- changed: .kac 1, evals 1, index 12, index.md 1, raw 1, wiki 17
+- run: r-20261201-174711-eb4c

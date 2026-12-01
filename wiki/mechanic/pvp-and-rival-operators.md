@@ -1,11 +1,11 @@
 ---
 type: mechanic
 title: "PvP and rival Operators"
-description: "Up to 60 players share Hajin, and other squads are the biggest threat: why to fight them, what it costs, truces, UAVs, exfil ambushes, combat rules and the PvP changes since launch."
+description: "Up to 60 players share Hajin, and other squads are the biggest threat (from 2 Dec 2026 only in Contested lobbies and X01): why to fight them, truces, UAVs, exfil ambushes and PvP changes."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-dmz-deep-dive-2026-06, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-westie-dmz-ama-recap-2026-10-11, src-gamingtrend-dmz-interview-2026-06-06, src-mw4-launch-patch-notes-2026-10-29, src-activision-security-enforcement-policy-2026-07-31, src-gamerfuzion-dmz-60-players-2026-10-12]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-dmz-deep-dive-2026-06, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-westie-dmz-ama-recap-2026-10-11, src-gamingtrend-dmz-interview-2026-06-06, src-mw4-launch-patch-notes-2026-10-29, src-activision-security-enforcement-policy-2026-07-31, src-gamerfuzion-dmz-60-players-2026-10-12]
 aliases: ["PvP", "player versus player", "PvPvE", "rival Operators", "rival squads", "enemy players", "other players", "third party", "exfil camping", "camping", "UAV spam", "UAVs", "griefing"]
 ---
 <!-- generated:start -->
@@ -13,7 +13,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-DMZ pits you against other players as well as the AI: up to 60 players in 20 squads share Hajin, and every other squad is a possible threat or ally [[src-westie-dmz-ama-recap-2026-10-11]] [[src-activision-dmz-deep-dive-2026-06]]. There is no PvE-only playlist at launch: the single-squad option seen in a screenshot was an internal test playlist [[src-gamerfuzion-dmz-60-players-2026-10-12]] ([[matchmaking]]).
+DMZ pits you against other players as well as the AI: up to 60 players in 20 squads share Hajin, and every other squad is a possible threat or ally [[src-westie-dmz-ama-recap-2026-10-11]] [[src-activision-dmz-deep-dive-2026-06]]. There was no PvE-only playlist at launch: the single-squad option seen in a screenshot was an internal test playlist [[src-gamerfuzion-dmz-60-players-2026-10-12]] ([[matchmaking]]). From Season 1 Reloaded on 2 Dec 2026 you can choose a Neutral lobby on Hajin, where Operator combat is off; Contested lobbies and every X01 deployment keep PvP [[src-activision-season-1-reloaded-announcement-2026-12-01]] ([[does-dmz-have-a-pve-mode]]).
 
 ## Why fight other players?
 
