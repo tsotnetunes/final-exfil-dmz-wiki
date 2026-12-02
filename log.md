@@ -1621,3 +1621,7 @@
 ## [2026-12-01 17:47 EST] ingest | Season 1 Reloaded (2 Dec 2026, 9 AM PT) from Activision's 1 Dec post: Neutral PvE or Contested PvP lobbies on Hajin, Threat Briefing: Deathstalker, December events and the 18-21 Dec free trial; pages that said no PvE or no date rewritten
 - changed: .kac 1, evals 1, index 12, index.md 1, raw 1, wiki 17
 - run: r-20261201-174711-eb4c
+
+## [2026-12-01 21:19 EST] edit | community sweep 2026-12-01: DMZHub 1 Dec revisions (Medical Box effect, Weapons Grade Isotope stacks 2, Irradiated Container also in military lockers, Deployment Kit Ultra and not loot, 34 Weapon Manuals), reported; codmunity not fetched
+- changed: .kac 1, index 6, index.md 1, raw 1, wiki 8
+- run: r-20261201-211946-7e9f

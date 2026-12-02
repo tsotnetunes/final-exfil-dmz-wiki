@@ -1,7 +1,7 @@
 ---
 type: hub
 title: "Census: items"
-description: "Every items subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 24 Nov 2026."
+description: "Every items subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 1 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
@@ -27,7 +27,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Hazmat Box (X01) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-08]] [[src-dmzhub-items-2026-11-10]] | published (reported) |
 | Key: Archive Closet (X01) | section in [[keys]] | [[src-dmzhub-items-2026-11-09]] | published (reported) |
 | Consumable Box (Season 1) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-09]] | published (reported; effect not known) |
-| Medical Box (Season 1) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-09]] | published (reported; effect not known) |
+| Medical Box (Season 1) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-09]] [[src-dmzhub-items-2026-12-01]] | published (reported) |
 | Utility Box (Season 1) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-09]] | published (reported; effect not known) |
 | Survivor Box (Season 1) | row in [[field-upgrades]] | [[src-dmzhub-items-2026-11-23]] [[src-dmzhub-recipes-2026-11-23]] | published (reported; effect not known) |
 | SR-16 Bio Agent Sample (Season 1 ingredient) | notes in [[field-upgrades]] and [[recipes]] | [[src-dmzhub-items-2026-11-23]] | published (reported) |
@@ -52,7 +52,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | R-18 Grade 3 Bio-Toxin (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | Gilded Guardian of Allegiance (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | Gilded Medal of Absolute Loyalty (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
-| Weapons Grade Isotope (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
+| Weapons Grade Isotope (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] [[src-dmzhub-items-2026-12-01]] | published (reported) |
 | Human Trial Records: R-18 (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | Gilded Maritime Relic (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | R-4 Bio-Compound (Season 1) | row in [[valuables]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
@@ -172,7 +172,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Alternator | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
 | Tank Alternator | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
 | Tank Water Pump | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
-| Irradiated Container | row in [[mission-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-11-19]] | draft |
+| Irradiated Container | row in [[mission-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-11-19]] [[src-dmzhub-items-2026-12-01]] | draft |
 | Encrypted Drive | row in [[mission-items]] | [[src-fpsjp-dynamic-ops-trailer-2026-10-07]] [[src-codmunity-dmz-items-2026-10-26]] | draft |
 | Encrypted Voice Logs | row in [[mission-items]] | [[src-mw4-launch-patch-notes-2026-10-29]] | draft |
 | K9 Battery Cores | row in [[mission-items]] | [[src-conquestcapped-dmz-keys-2026-10-28]] | draft (reported) |
@@ -260,7 +260,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Loot placement | [[loot-placement]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-keengamer-best-loot-2026-10-22]] | published |
 | Tank looting | [[main-nk-battle-tank]] ([[tank-looting]] retired 31 Oct 2026 as a duplicate) | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-conquestcapped-dmz-bosses-2026-10-28]] [[src-gamingpromax-dmz-boss-locations-2026-10-23]] | published |
 | Crafting ingredients (26) and Resources (4) | crafting area (material pages, e.g. [[reactive-metals]]) | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | other area |
-| Weapon Manuals (32) | [[weapon-manuals]] (weapons area) | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | other area |
+| Weapon Manuals (34) | [[weapon-manuals]] (weapons area) | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-12-01]] | other area |
 | Dog Tag Case (item dropped by Lieutenants) | [[dog-tags]], [[dog-tag-case]] (progression area) | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-activision-dmz-guide-part2-2026-10-09]] | other area |
 | Contraband and barter items | not in MW4 DMZ: the 3D Printer replaced barters; see [[valuables]] |  | missing (no MW4 source lists them) |
 <!-- human:end -->

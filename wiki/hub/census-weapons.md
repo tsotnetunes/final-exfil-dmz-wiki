@@ -106,7 +106,7 @@ All are rows in the Manual table of [[weapon-manuals]], listed by a community da
 | Weapon Vendor | [[weapon-vendor]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-codmunity-dmz-progression-2026-10-19]] | published |
 | Vendor Item Upgrade I and II | rows in [[weapon-vendor]] | [[src-dmzhub-upgrades-2026-10-31]] [[src-codmunity-dmz-progression-2026-10-19]] | published (reported) |
 | Firing Range | [[firing-range]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-activision-mw4-launch-weapons-2026-10-19]] | published |
-| Weapon Manuals | [[weapon-manuals]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-conquestcapped-dmz-weapon-manuals-2026-10-28]] [[src-dmzhub-weapon-manuals-2026-10-31]] | published (total of 28 or 32 not settled) |
+| Weapon Manuals | [[weapon-manuals]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-conquestcapped-dmz-weapon-manuals-2026-10-28]] [[src-dmzhub-weapon-manuals-2026-10-31]] [[src-dmzhub-items-2026-12-01]] | published (FOB board 28; one database lists 34) |
 | Weapon customization, rarity, Shared Attachments, Optic Rail Placement, Weapon Prestige | [[weapon-customization]] | [[src-activision-mw4-launch-weapons-2026-10-19]] [[src-codmunity-dmz-guide-2026-10-24]] | published (slots per rarity not confirmed) |
 | DMZ weapon tuning and the 28 Oct changes | [[movement-and-tuning]] | [[src-mw4-launch-patch-notes-2026-10-29]] [[src-westie-dmz-ama-recap-2026-10-11]] | published |
 | Time to Kill | [[time-to-kill]], alias on [[movement-and-tuning]] | [[src-mw4-launch-patch-notes-2026-10-29]] | retired (no DMZ facts of its own) |
