@@ -5,7 +5,7 @@ description: "Retired: the PvE question is answered, with sources, on does-dmz-h
 status: deprecated
 brain_status: retired
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, clm_0ca13c53f4e0, clm_3b3023c1075c]
+sources: [clm_0ca13c53f4e0, clm_3b3023c1075c, src-activision-season-1-reloaded-announcement-2026-12-01]
 ---
 <!-- generated:start -->
 A PvE mode is a requested gameplay option for DMZ in Modern Warfare 4. Adding this feature would allow players to participate in matches without competing against other human opponents.
