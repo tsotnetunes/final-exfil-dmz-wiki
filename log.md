@@ -1633,3 +1633,7 @@
 ## [2026-12-01 22:47 EST] render | 14 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 14, claims 1, evidence 1, index.md 1
 - run: r-20261202-034734-0ba4
+
+## [2026-12-02 08:32 EST] ingest | DLSS with ray tracing: new FAQ (DLSS and XeSS greyed out with the VRRT Denoiser since launch; Infinity Ward's Trello says a fix with NVIDIA is due in an upcoming patch, none in notes to 23 Nov); four press sources; PC lines corrected
+- changed: .kac 1, evals 1, index 13, index.md 1, raw 4, wiki 7
+- run: r-20261202-083221-7f6d

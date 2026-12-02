@@ -509,3 +509,6 @@
 - id: g170
   question: When is the next DMZ free trial?
   must_retrieve: [dmz-free-trial]
+- id: g171
+  question: Does DLSS work with ray tracing in MW4 DMZ, and is a fix coming?
+  must_retrieve: [does-dlss-work-with-ray-tracing-in-dmz]

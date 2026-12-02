@@ -5,7 +5,7 @@ description: "DMZ's launch week brought server crashes and disconnects that cost
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_fd065cd2a969, clm_ca6990fa1a25, clm_6458fc835c19, clm_3cb352a2f22e, clm_1d86cd054a17, src-codupdates-x-loadout-loss-2026-11-15, src-gfinity-dmz-tech-issues-2026-10-22, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-gamerfuzion-dmz-60-players-2026-10-12, src-activision-pc-specs-2026-09-29, src-activision-known-issues-2026-11-30]
+sources: [clm_fd065cd2a969, clm_ca6990fa1a25, clm_6458fc835c19, clm_3cb352a2f22e, clm_1d86cd054a17, src-codupdates-x-loadout-loss-2026-11-15, src-gfinity-dmz-tech-issues-2026-10-22, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-gamerfuzion-dmz-60-players-2026-10-12, src-activision-pc-specs-2026-09-29, src-activision-known-issues-2026-11-30, src-neuralboost-mw4-known-issues-2026-11-19]
 aliases: ["server crash", "server crashes", "crash", "crashes", "disconnect", "disconnects", "disconnected", "lost loot", "loot loss", "lost gear after crash", "rejoin", "reconnect", "lag", "performance", "120 FPS", "VRR", "Performance Mode", "network error", "Visibility and Graphics", "graphics", "Server and performance problems", "Security System Exit Glitch", "stuck in security cameras", "stuck holding X camera"]
 ---
 <!-- generated:start -->
@@ -55,5 +55,5 @@ Unless marked, from the launch patch notes [[src-mw4-launch-patch-notes-2026-10-
 ## Which settings affect performance?
 
 - PS5 and Xbox Series X|S: DMZ's Performance Mode needs a display with Variable Refresh Rate [clm_bf0928b1d51a], and players add that 120 FPS also needs a 120 Hz display (reported) [clm_31dd8c9184fe].
-- PC: DMZ supports ray tracing and the DLSS 4.5, FSR Redstone and XeSS 3 upscalers [[src-activision-pc-specs-2026-09-29]]. Requirements and security settings: [[modern-warfare-4]] and [[ricochet-anti-cheat]].
+- PC: DMZ supports ray tracing and the DLSS 4.5, FSR Redstone and XeSS 3 upscalers [[src-activision-pc-specs-2026-09-29]], but turning ray tracing on greys out DLSS and XeSS until a promised fix lands (reported) [[src-neuralboost-mw4-known-issues-2026-11-19]]; see [[does-dlss-work-with-ray-tracing-in-dmz]]. Requirements and security settings: [[modern-warfare-4]] and [[ricochet-anti-cheat]].
 <!-- human:end -->

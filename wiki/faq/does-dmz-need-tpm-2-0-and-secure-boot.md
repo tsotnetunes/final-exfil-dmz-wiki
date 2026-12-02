@@ -5,7 +5,7 @@ description: "Yes. Modern Warfare 4 on PC requires TPM 2.0 and Secure Boot, an I
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-pc-specs-2026-09-29, src-westie-dmz-ama-recap-2026-10-11]
+sources: [src-activision-pc-specs-2026-09-29, src-westie-dmz-ama-recap-2026-10-11, src-neuralboost-mw4-known-issues-2026-11-19]
 aliases: ["TPM 2.0 DMZ", "Secure Boot DMZ", "DMZ PC requirements", "DMZ PC specs", "can my PC run DMZ", "MW4 system requirements", "DMZ minimum specs"]
 ---
 <!-- generated:start -->
@@ -25,7 +25,7 @@ Yes. Every PC player of Modern Warfare 4 needs TPM 2.0 and Secure Boot enabled, 
 All figures from Activision's PC post [[src-activision-pc-specs-2026-09-29]]. Every tier needs 115 GB on an SSD plus room for updates, DirectX 12 and broadband; only Intel or AMD processors with the AVX instruction set are supported, and Intel Arc cards need Resizable BAR [[src-activision-pc-specs-2026-09-29]]. Minimum is Windows 10 64-bit; recommended is Windows 11 64-bit [[src-activision-pc-specs-2026-09-29]].
 
 ## Does DMZ support ray tracing and upscaling?
-Yes: ray tracing works in Campaign, Multiplayer and DMZ, with DLSS 4.5, FSR Redstone, XeSS 3 and Filmic SMAA T2X for upscaling, and there is a built-in benchmark [[src-activision-pc-specs-2026-09-29]].
+Yes: ray tracing works in Campaign, Multiplayer and DMZ, the upscalers are DLSS 4.5, FSR Redstone, XeSS 3 and Filmic SMAA T2X, and there is a built-in benchmark [[src-activision-pc-specs-2026-09-29]]. Since launch, though, turning ray tracing on greys out DLSS and XeSS and leaves Filmic SMAA T2X; Infinity Ward lists it as a known issue with a fix planned for an upcoming patch (reported) [[src-neuralboost-mw4-known-issues-2026-11-19]]. Details: [[does-dlss-work-with-ray-tracing-in-dmz]].
 
 ## Which PC stores sell it?
 Battle.net, Steam and Xbox on PC; the full game unlocked at midnight local time on 23 Oct 2026 [[src-activision-pc-specs-2026-09-29]]. Other platforms: [[what-platforms-is-dmz-on]].
