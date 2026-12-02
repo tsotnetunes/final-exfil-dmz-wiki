@@ -1625,3 +1625,7 @@
 ## [2026-12-01 21:19 EST] edit | community sweep 2026-12-01: DMZHub 1 Dec revisions (Medical Box effect, Weapons Grade Isotope stacks 2, Irradiated Container also in military lockers, Deployment Kit Ultra and not loot, 34 Weapon Manuals), reported; codmunity not fetched
 - changed: .kac 1, index 6, index.md 1, raw 1, wiki 8
 - run: r-20261201-211946-7e9f
+
+## [2026-12-01 22:47 EST] render | 0 pages rendered, 1000 claims, 1000 evidence
+- changed: wiki 0, claims 1, evidence 1, index.md 1
+- run: r-20261202-034702-0122
