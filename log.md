@@ -1645,3 +1645,7 @@
 ## [2026-12-02 20:41 EST] render | 9 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 9, claims 1, evidence 1, index.md 1
 - run: r-20261203-014123-e8f8
+
+## [2026-12-03 08:33 EST] edit | DLSS with ray tracing still not fixed: the Season 1 Reloaded notes of 2 Dec 2026 do not mention it; card and fix paragraph updated
+- changed: index 4, index.md 1, wiki 1
+- run: r-20261203-083313-611b
