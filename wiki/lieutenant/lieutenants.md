@@ -98,4 +98,6 @@ Guides agree on every gun but the Chemist's [[src-gfinity-dmz-lieutenants-2026-1
 - 30 Oct: intel can be bought again; the fault had blocked the Information Power Order.
 
 All from [[src-mw4-launch-patch-notes-2026-10-29]].
+
+Since 2 Dec 2026 [[the-warden]], [[jin-tae]] and [[the-chemist-abu-nassar]] no longer sometimes drop no weapon, and in Contested (PvP) lobbies Lieutenant weapons, Lieutenant keys and Lieutenant Crates pay out more than in Neutral ones [[src-mw4-season-1-patch-notes-2026-11-05]] ([[does-dmz-have-a-pve-mode]]).
 <!-- human:end -->

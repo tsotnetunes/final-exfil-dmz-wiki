@@ -41,4 +41,5 @@ One guide lists three signs: no vultures circle above the body, its plates canno
 
 ## Which Possum bugs were fixed?
 Two arrived with the Season 1 notes of 5 Nov 2026: Possum sometimes failed to bring an Operator back to full health after the revive, and a player who died inside an exfil helicopter with Possum could be left hanging in the air [[src-mw4-season-1-patch-notes-2026-11-05]]. Since 23 Nov 2026 Possum and Possum Pro no longer stack; before that fix the two could work together, which the developers treated as a bug [[src-mw4-season-1-patch-notes-2026-11-05]] ([[possum-pro]]).
+Season 1 Reloaded on 2 Dec 2026 fixed four more: dying while spectating a teammate's extraction could leave a black screen instead of the MIA sequence, a player waiting under Possum could still give off a thermal signature, a player revived by a teammate could stay dead if Assimilation happened after death, and an enemy's voice chat could carry across any distance after a Possum self-revive [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

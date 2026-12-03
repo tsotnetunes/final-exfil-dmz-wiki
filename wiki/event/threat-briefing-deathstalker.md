@@ -5,7 +5,7 @@ description: "DMZ event on Hajin from 3 to 15 Dec 2026: down the Deathstalker, t
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["Deathstalker Threat Briefing", "Threat Briefing Deathstalker", "Deathstalker event", "Deathstalker briefing", "Agentic Targeting Core", "Agentic Targeting Cores"]
 date: "2026-12-03"
 ---
@@ -14,7 +14,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-Threat Briefing: Deathstalker is the third Threat Briefing event of DMZ's Season 1, after [[threat-briefing-battle-tank]] and [[threat-briefing-the-captain]]. Activision's Season 1 Reloaded post of 1 Dec 2026 puts it on Hajin from 3 to 15 Dec 2026, without start or end times [[src-activision-season-1-reloaded-announcement-2026-12-01]].
+Threat Briefing: Deathstalker is the third Threat Briefing event of DMZ's Season 1, after [[threat-briefing-battle-tank]] and [[threat-briefing-the-captain]]. Activision's Season 1 Reloaded post of 1 Dec 2026 puts it on Hajin from 3 to 15 Dec 2026, without start or end times [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The patch notes of 2 Dec 2026 list it as coming on Thursday, which is 3 Dec, and repeat the goal: down the Deathstalker Commander and exfil Agentic Targeting Cores [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## What do you do?
 Bring down the [[deathstalker]], the Commander that flies, with launchers and heavy weapons, search its wreck for an Agentic Targeting Core and exfil with it. Progress adds up over several deployments [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Ways to down it, captured SAM sites included, are on [[deathstalker]].
@@ -31,5 +31,5 @@ Bring down the [[deathstalker]], the Commander that flies, with launchers and he
 From the announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The Season 1 post said one squad member extracting a Commander part credits the whole squad [[src-activision-season-1-announcement-2026-10-28]]; the Reloaded post does not repeat this for the Deathstalker.
 
 ## Can you do it in a PvE lobby?
-The post does not say. From 2 Dec 2026 you choose a Neutral (PvE) or Contested (PvP) lobby for every Hajin deployment, and the briefing runs on Hajin [[src-activision-season-1-reloaded-announcement-2026-12-01]]; see [[does-dmz-have-a-pve-mode]]. All events: [[events]] and [[are-there-events-in-dmz]].
+Neither the post nor the patch notes say. Since 2 Dec 2026 you choose a Neutral (PvE) or Contested (PvP) lobby for every Hajin deployment, and the briefing runs on Hajin [[src-activision-season-1-reloaded-announcement-2026-12-01]]; see [[does-dmz-have-a-pve-mode]]. All events: [[events]] and [[are-there-events-in-dmz]].
 <!-- human:end -->

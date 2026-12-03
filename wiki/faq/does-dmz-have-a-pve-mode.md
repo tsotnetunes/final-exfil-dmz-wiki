@@ -1,11 +1,11 @@
 ---
 type: faq
 title: "Does DMZ have a PvE mode?"
-description: "From Season 1 Reloaded (2 Dec 2026, 9 AM PT), yes on Hajin: choose a Neutral lobby with Operator combat off, or Contested for PvP plus bonus XP and loot. X01 always stays PvP."
+description: "Yes, on Hajin since Season 1 Reloaded (2 Dec 2026): Neutral lobbies (PvE, Story Missions included) or Contested (PvP, bonus XP, cash and loot). X01 always stays PvP."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["PvE mode", "DMZ PvE", "PvE only DMZ", "PvE lobbies", "single squad mission", "DMZ without PvP", "PvE mode DMZ MW4", "Neutral lobby", "Contested lobby", "Neutral PvE lobby", "Contested PvP lobby", "turn off PvP in DMZ", "Danger Pay"]
 ---
 <!-- generated:start -->
@@ -13,7 +13,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-From Season 1 Reloaded, yes, on Hajin. The update goes live on 2 Dec 2026 at 9 AM PT on all platforms, and from then on, when you sign up for a deployment to Hajin, you choose a Neutral (PvE) lobby or a Contested (PvP) lobby [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Before it, every DMZ deployment, Story Missions included, put you in Hajin with rival Operators as well as AI enemies, and there was no PvE-only playlist [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5925122b4bac].
+Yes, on Hajin, since Season 1 Reloaded went live on 2 Dec 2026 at 9 AM PT on all platforms: when you sign up for a deployment to Hajin, you choose a Neutral (PvE) lobby or a Contested (PvP) lobby [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]]. Before it, every DMZ deployment, Story Missions included, put you in Hajin with rival Operators as well as AI enemies, and there was no PvE-only playlist [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5925122b4bac].
 
 ## How do Neutral and Contested lobbies differ?
 | Lobby | Neutral (PvE) | Contested (PvP) |
@@ -22,7 +22,7 @@ From Season 1 Reloaded, yes, on Hajin. The update goes live on 2 Dec 2026 at 9 A
 | What the post lists | Story Missions, DMZ Orders and AI enemies; Dynamic Operations and Free Roam | DMZ Orders, Bounties and AI enemies; Dynamic Operations and Free Roam |
 | Extra rewards | none | +20% Player and Weapon XP, Danger Pay (bonus cash each match), more rare loot in containers, more Lieutenant weapon and key drops |
 
-All from Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. It lists Story Missions only for Neutral lobbies and Bounties only for Contested ones, and does not say whether Story Missions can still be played in a Contested lobby; check in game.
+From Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The patch notes of 2 Dec 2026 list the same split: Neutral lobbies offer Story Missions, Dynamic Ops and Free Roam, Contested lobbies Dynamic Ops and Free Roam, and the Contested bonuses match the table [[src-mw4-season-1-patch-notes-2026-11-05]]. Neither source lists Story Missions for Contested lobbies, so plan to run them in a Neutral lobby.
 
 ## Is X01 PvE too?
 No. Every X01 deployment is PvP, and if you go into X01 through Hajin from a Neutral lobby, PvP switches back on inside X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[x01]].

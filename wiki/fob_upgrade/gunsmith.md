@@ -67,4 +67,8 @@ From the official notes [[src-mw4-launch-patch-notes-2026-10-29]]:
 
 Gunny suggests a close-range, balanced or long-range build from the parts you own [[src-activision-mw4-launch-weapons-2026-10-19]] [[src-dmzradar-gunsmith-2026-10-20]]. You can also prestige a fully levelled weapon here, which relocks its attachments for exclusive camos [[src-activision-mw4-launch-weapons-2026-10-19]] [[src-dmzradar-gunsmith-2026-10-20]]. Several DMZ Orders send you here: fit a suppressor (page 4), buy a gun and build one with three or more attachments (page 11), and build a sniper rifle with five or more (page 24) (reported) [[src-dmzhub-orders-2026-10-31]] ([[dmz-orders]]). How attachments, rarity and builds work: [[weapon-customization]].
 Since 6 Nov 2026 you can no longer try to re-equip attachments you have lost in the DMZ Gunsmith, reticles preview correctly, and a warning appears when a Receiver change may alter a gun [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+## What changed with Season 1 Reloaded?
+
+Since 2 Dec 2026 Optic Tuning works in DMZ, the Gunsmith shows what a discount takes off the price, and reticle changes made after testing at the Firing Range save properly [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

@@ -126,7 +126,7 @@ Four DMZ fixes went out on the evening of 25 Nov 2026, ahead of the Thanksgiving
 - Consumables: cancelling a consumable while mantling no longer makes it vanish ([[medical-items]]).
 - Backpack: swapping weapons in the Backpack ([[backpacks]]) no longer shows the wrong attachment capacity.
 
-Season 1 Reloaded follows on 2 Dec 2026 at 9 AM PT, with Neutral (PvE) or Contested (PvP) lobbies on Hajin [[src-activision-season-1-reloaded-announcement-2026-12-01]] ([[season-1]]).
+Season 1 Reloaded followed on 2 Dec 2026 at 9 AM PT, with Neutral (PvE) or Contested (PvP) lobbies on Hajin and its own block on the same notes page [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]]; see [[what-changed-in-dmz-in-season-1-reloaded]].
 
 ## What went wrong on day one?
 On 6 Nov 2026 the official DMZ account began investigating a failed move from Hajin into [[x01]] that can cost some players their Operator, loadout and Backpack, and a crash at launch on Steam after the update (verify the game files, then reinstall as a last resort) [[src-cod-x-season-1-live-2026-11-06]]. Neither has a fix date yet.

@@ -34,7 +34,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Ceramic Pup of Loyalty (X01) | row in [[valuables]] | [[src-dmzhub-items-2026-11-07]] | published (reported) |
 | Rex's Goggles (Season 1, Hajin) | row in [[valuables]] | [[src-dmzhub-items-2026-11-10]] | published (reported) |
 | 3.5-Plate Armor Vest (Season 1) | row in [[armor-vests]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
-| Argonaut Armor (Season 1, X01) | note in [[fire-support]] and [[x01-deep-vault]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
+| Argonaut Armor (Season 1, X01) | [[argonaut-armor]] | [[src-dmzhub-items-2026-11-12]] [[src-infinityward-x-captain-threat-briefing-2026-11-24]] [[src-mw4-season-1-patch-notes-2026-11-05]] | published |
 | Specter Fabric Sample (Season 1) | row in [[materials]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | Staff Emergency Exfil Keycard (X01) | note in [[keys]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |
 | Key: Executive Room (X01) | row in [[keys]] | [[src-dmzhub-items-2026-11-12]] | published (reported) |

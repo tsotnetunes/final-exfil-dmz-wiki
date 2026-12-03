@@ -5,7 +5,7 @@ description: "Lieutenant at the 14th Political Prison: a riot-shield boss in a b
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-dmz-guide-part1-2026-10-05, src-allthingshow-warden-2026-10-21, src-xboxplay-warden-2026-10-23, src-allthingshow-dmz-bosses-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-gamingpromax-dmz-boss-locations-2026-10-23, src-gfinity-dmz-lieutenants-2026-10-22, src-dmzhub-bosses-2026-10-31, src-dmzhub-keys-2026-10-31]
+sources: [src-activision-dmz-guide-part1-2026-10-05, src-allthingshow-warden-2026-10-21, src-xboxplay-warden-2026-10-23, src-allthingshow-dmz-bosses-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-gamingpromax-dmz-boss-locations-2026-10-23, src-gfinity-dmz-lieutenants-2026-10-22, src-dmzhub-bosses-2026-10-31, src-dmzhub-keys-2026-10-31, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["Warden", "Kang", "Kang's Dog Tag", "riot shield boss", "Incarcerator", "prison boss", "Citadel boss", "Kang's Arms Incinerator"]
 weapon: riot shield and X-58 NYX SMG
 location: 14th Political Prison mess hall, or the Citadel
@@ -43,4 +43,5 @@ No guide has found a Warden loot room yet (reported) [[src-conquestcapped-dmz-bo
 ## What did the field report say?
 
 The 5 Oct guide's story "Gone to the Dogs" has a squad kill the Warden in the northern hills and use his key on a sealed room beneath [[nurigo-mall]] guarded by robotic K9s [[src-activision-dmz-guide-part1-2026-10-05]]. That was fiction: in the game he sits in the prison, and no guide has matched a Warden key to that room yet [[src-allthingshow-warden-2026-10-21]] [[src-conquestcapped-dmz-bosses-2026-10-28]]. All Lieutenants: [[lieutenants]].
+Since 2 Dec 2026 the Warden always drops a weapon when defeated; before the fix the weapon sometimes did not drop [[src-mw4-season-1-patch-notes-2026-11-05]]. In Contested (PvP) lobbies, Lieutenant weapons and keys drop more often than in Neutral ones [[src-mw4-season-1-patch-notes-2026-11-05]] ([[does-dmz-have-a-pve-mode]]).
 <!-- human:end -->

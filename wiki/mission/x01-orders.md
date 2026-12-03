@@ -53,6 +53,8 @@ A page pays once every Order on it is done, as on the other Order pages [[src-dm
 
 Pages 1 to 4: [[src-dmzhub-orders-2026-11-11]] [[src-dmzhub-orders-2026-11-13]] [[src-dmzguides-orders-2026-11-13]]. Page 5: [[src-dmzguides-orders-2026-11-13]] [[src-gamerfuzion-x01-orders-page-5-2026-11-18]]. A solo player's guides show the same payouts for pages 1, 2 and 5, with page 2 paying the Consumable Box and Medical Box recipes rather than the boxes [[src-gamerfuzion-x01-orders-page-1-2026-11-18]] [[src-gamerfuzion-x01-orders-page-2-2026-11-18]] [[src-gamerfuzion-x01-orders-page-5-2026-11-18]]; rewards that do not fit in a full stash go to its overflow row [[src-gamerfuzion-x01-orders-page-1-2026-11-18]] (reported). For the backpacks see [[backpacks]], for the vest [[armor-vests]], for the keycards [[keys]], and for the boxes [[field-upgrades]].
 
+Two Orders were fixed on 2 Dec 2026. The Medical Wing Order on page 3 can no longer be completed by dropping healing items and picking them up again: loot ten different ones. The final Order, Source Code, now says plainly that you must interact with every code and then exfil for the progress to count. The same update fixed Order progress that sometimes did not update in the match or in the After Action Report [[src-mw4-season-1-patch-notes-2026-11-05]].
+
 ## Tips
 
 - Page 2 sends you to the X01 printer and an encoder station, so it pairs well with the Encodable Blank Keycards that page 1 pays out; see [[x01]] for the layout.

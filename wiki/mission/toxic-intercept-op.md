@@ -5,7 +5,7 @@ description: "Dynamic Op: decrypt a stolen drive, call in fuel at a UAV Tower, t
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_3da0ec9f7cc5, src-mw4-launch-patch-notes-2026-10-29, src-codcentral-dmz-dynamic-ops-2026-10-21, src-dmzmap-dynamic-ops-2026-10-31, src-dmzcodex-com-operations-2026-10-31, src-dmztracker-dynamic-side-ops-2026-10-20]
+sources: [clm_3da0ec9f7cc5, src-mw4-launch-patch-notes-2026-10-29, src-codcentral-dmz-dynamic-ops-2026-10-21, src-dmzmap-dynamic-ops-2026-10-31, src-dmzcodex-com-operations-2026-10-31, src-dmztracker-dynamic-side-ops-2026-10-20, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["Toxic Intercept", "Operation Toxic Intercept", "fuel tanker op", "Defend the Bomb"]
 mission_kind: dynamic_op
 steps: "6 steps"
@@ -42,4 +42,5 @@ Enemies push the decryption tent while you defend it, and the tanker drive cross
 ## Known bugs and fixes
 
 On 21 Oct 2026 Infinity Ward fixed the Op failing after players had completed its Defend the Bomb objective [[src-mw4-launch-patch-notes-2026-10-29]] [clm_3da0ec9f7cc5]. The guides do not list a bomb step, so some runs of this Op may include one that has not been written up yet; check in game.
+Since 2 Dec 2026 vehicles no longer pile up and stick at the edge of the map during this Op, a fault that left players unable to finish it [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

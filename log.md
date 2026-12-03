@@ -1637,3 +1637,7 @@
 ## [2026-12-02 08:32 EST] ingest | DLSS with ray tracing: new FAQ (DLSS and XeSS greyed out with the VRRT Denoiser since launch; Infinity Ward's Trello says a fix with NVIDIA is due in an upcoming patch, none in notes to 23 Nov); four press sources; PC lines corrected
 - changed: .kac 1, evals 1, index 13, index.md 1, raw 4, wiki 7
 - run: r-20261202-083221-7f6d
+
+## [2026-12-02 19:47 EST] edit | daily update 2026-12-02: Season 1 Reloaded patch notes (2 Dec) into the Codex: new FAQ, Argonaut Armor page, PvE lobby split confirmed, X01, Stash 200 fix, Possum, Lieutenant, vehicle and Gunsmith fixes
+- changed: .kac 1, evals 1, index 7, index.md 1, raw 1, wiki 30
+- run: r-20261202-194739-e654

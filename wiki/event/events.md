@@ -44,12 +44,12 @@ Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ's first events: [[
 | from 23 Nov | Thanksgiving Duty Roster [[src-mw4-season-1-patch-notes-2026-11-05]] | kills in every mode score leaderboard points, a DMZ kill only 2; the "Bird Call" Astaroth .57 blueprint among the rewards | [[thanksgiving-duty-roster]] |
 | from 24 Nov, afternoon ET | Threat Briefing: The Captain [[src-infinityward-x-captain-threat-briefing-2026-11-24]] | kill The Captain in X01 for a guaranteed Prototype Helmet, find more in X01 and exfil them; Argonaut Armor and Large Backpacks among the rewards | [[threat-briefing-the-captain]] |
 | 25 Nov to 30 Nov, 10 AM PT | Thanksgiving Double Level XP and Double Weapon XP [[src-callofduty-x-thanksgiving-double-xp-2026-11-25]] | DMZ not named in the posts; weapon XP is shared with DMZ | [[double-xp-tokens]] |
+| 2 Dec, 9 AM PT | Season 1 Reloaded [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]] | choose a Neutral (PvE) or Contested (PvP) lobby for Hajin; X01 stays PvP; JAK 12 and ZLR Talonhawk in the War on Christmas event pass | [[what-changed-in-dmz-in-season-1-reloaded]] |
 
 ## What is coming?
 | Date | Event | For DMZ | Page |
 | --- | --- | --- | --- |
-| 2 Dec 2026, 9 AM PT | Season 1 Reloaded [[src-activision-season-1-reloaded-announcement-2026-12-01]] | choose a Neutral (PvE) or Contested (PvP) lobby for Hajin; X01 stays PvP | [[does-dmz-have-a-pve-mode]] |
-| 3 to 15 Dec | Threat Briefing: Deathstalker [[src-activision-season-1-reloaded-announcement-2026-12-01]] | down the Deathstalker on Hajin and exfil the Agentic Targeting Core from its wreck; an Advanced SERE Kit after ten exfils | [[threat-briefing-deathstalker]] |
+| 3 to 15 Dec (from Thursday 3 Dec, per the patch notes) | Threat Briefing: Deathstalker [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]] | down the Deathstalker on Hajin and exfil the Agentic Targeting Core from its wreck; an Advanced SERE Kit after ten exfils | [[threat-briefing-deathstalker]] |
 | 7 Dec | DMZ Christmas Truce [[src-activision-season-1-reloaded-announcement-2026-12-01]] | two squads exfil on the same helicopter, each with an Operator holding a Lieutenant Dog Tag, for a gift | [[season-1]] |
 | 11 Dec | Seasonal Contraband [[src-activision-season-1-reloaded-announcement-2026-12-01]] | valuables to exfil and turn into high-value gear at the 3D Printer | [[3d-printer]] |
 | 15 Dec to 5 Jan 2027 | Resupply Run: X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]] | trade supplies found in X01 for high-value items; an Advanced SERE Kit for finishing every Order | [[resupply-run-event]] |

@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [clm_c6c24118f956, clm_79b096fd2360, src-codupdates-x-semi-auto-delay-2026-11-11, src-mw4-season-1-patch-notes-2026-11-05, src-westie-dmz-ama-recap-2026-10-11, src-activision-pc-specs-2026-09-29, src-mw4-launch-patch-notes-2026-10-29, src-activision-dmz-guide-part2-2026-10-09, src-wzstats-dmz-meta-2026-10-31]
-aliases: ["Tac sprint", "Tactical sprint", "Damage tuning", "AP rounds", "Time to Kill", "TTK", "Bullet Velocity", "bullet speed", "weapon tuning", "DMZ tuning", "28 Oct nerfs", "weapon nerfs"]
+aliases: ["Tac sprint", "Tactical sprint", "Damage tuning", "AP rounds", "Time to Kill", "TTK", "Bullet Velocity", "bullet speed", "weapon tuning", "DMZ tuning", "28 Oct nerfs", "weapon nerfs", "semi-auto weapon fire delay", "semi-auto delay"]
 ---
 <!-- generated:start -->
 Movement, stamina and weapon tuning covers basic traversal and gear systems in Modern Warfare, including Tac Sprint. Understanding these mechanics helps players navigate combat effectively.
@@ -62,7 +62,10 @@ In Modern Warfare 4 a shot leaves from the weapon's barrel instead of landing at
 Since 11 Nov 2026 every bullet weapon hits instantly, with no travel time, out to 3.91 times the old distance. Infinity Ward puts the new true hitscan range at about 35 meters on average, 288% further than at launch, so close fights register more directly. Past that range bullets still travel, but a new long-range simulation makes them connect 34 ms sooner, which should make rifle fights at mid and long range feel steadier. The change is listed under Global, so it applies in DMZ as well as Multiplayer and Warzone [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## Is there a problem with semi-auto weapons?
-Yes, for now. On the evening of 11 Nov 2026 Activision said it is investigating intermittent delays when firing semi-automatic weapons in Modern Warfare 4 and Warzone; no fix date or workaround was given [[src-codupdates-x-semi-auto-delay-2026-11-11]].
+Probably not any more. On the evening of 11 Nov 2026 Activision said it was investigating intermittent delays when firing semi-automatic weapons in Modern Warfare 4 and Warzone [[src-codupdates-x-semi-auto-delay-2026-11-11]]. The Season 1 Reloaded notes of 2 Dec 2026 list a fix for those delays, pistols included, under Multiplayer bug fixes; they do not say whether it also applies in DMZ, so report it if the delay still happens there [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+## Did Season 1 Reloaded retune DMZ weapons?
+No. The weapon tuning of 2 Dec 2026 (the Axion, Hyeon Burst and its Hyeon Auto Apex, Cronen Squall, Oden, Patriot XMR, CSG-35, X-58 Nyx, Warlord, Rezi 12 and others) is listed under Multiplayer only, while the DMZ section adds Optic Tuning and no damage changes, so the DMZ values of 23 Nov still stand [[src-mw4-season-1-patch-notes-2026-11-05]].
 ## Did diving change on 2 Nov 2026?
 
 Yes, in every mode: Infinity Ward removed a temporary exploit fix, which gives back the 23% of dive speed it had cost, and closed a way to stand up from prone with no animation. Small visual bugs remain until a later update [[src-mw4-launch-patch-notes-2026-10-29]].

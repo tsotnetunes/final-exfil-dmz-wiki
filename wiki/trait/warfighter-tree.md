@@ -59,7 +59,7 @@ Minor Traits fill rows 1, 2, 4, 5, 7 and 8. Guides report that they come from on
 | Plate Speed | armor plates go in faster | | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] [[src-dexerto-best-operator-traits-2026-10-31]] |
 | Popcorn Tacticals | AI struck by your Tacticals are likelier to drop Tacticals | | [[src-codmunity-dmz-traits-2026-10-30]] [[src-codcentral-dmz-traits-2026-10-23]] [[src-dmzhub-traits-2026-10-31]] |
 | Popcorn Lethals | AI struck by your Lethals are likelier to drop Lethals | | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] [[src-allthingshow-dmz-traits-2026-10-21]] |
-| Hostile Ammo | AI you kill leave one more ammo pack | | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] [[src-codcentral-dmz-traits-2026-10-23]] |
+| Hostile Ammo | AI you kill leave one more ammo pack; since 2 Dec 2026 the in-game text says these packs hold double ammo [[src-mw4-season-1-patch-notes-2026-11-05]] | | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] [[src-codcentral-dmz-traits-2026-10-23]] |
 | Quick Knife | gun melee is swapped for a knife strike | Survivalist | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] [[src-codcentral-dmz-traits-2026-10-23]] |
 | Combat Scavenger | AI you kill sometimes drop a printer ingredient or a valuable | Scout | [[src-dmzmap-skill-tree-2026-10-29]] [[src-dexerto-best-operator-traits-2026-10-31]] [[src-codcentral-dmz-traits-2026-10-23]] |
 | Metabolism | health lost to the tourniquet slowly comes back | Survivalist | [[src-dmzmap-skill-tree-2026-10-29]] [[src-codcentral-dmz-traits-2026-10-23]] |

@@ -5,7 +5,7 @@ description: "Critical-threat Story Mission in The Grid: take two code halves (o
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_2027c90004df, src-codmunity-dmz-missions-2026-10-31, src-allthingshow-dmz-story-missions-2026-10-31, src-gamingpromax-dmz-story-missions-2026-10-23, src-altchar-dmz-story-missions-2026-10-22, src-codcentral-dmz-orders-2026-10-21, src-dmztracker-dynamic-side-ops-2026-10-20, src-dmzhub-missions-2026-10-31, src-dmzhub-orders-2026-10-31]
+sources: [clm_2027c90004df, src-codmunity-dmz-missions-2026-10-31, src-allthingshow-dmz-story-missions-2026-10-31, src-gamingpromax-dmz-story-missions-2026-10-23, src-altchar-dmz-story-missions-2026-10-22, src-codcentral-dmz-orders-2026-10-21, src-dmztracker-dynamic-side-ops-2026-10-20, src-dmzhub-missions-2026-10-31, src-dmzhub-orders-2026-10-31, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["Grid Assault", "DBN Headquarters mission", "kill code", "kill switch", "drone tower mission", "Kill Roze", "hash key"]
 mission_kind: story
 steps: "6 HUD steps"
@@ -39,4 +39,8 @@ Killing Roze also completes a free Kill Roze side op [[src-allthingshow-dmz-stor
 ## What are the rewards?
 
 The card lists 25,000 DMZ Cash, Roze's Highrise Armory Key and a Helicopter, which unlocks the helicopter insertion ([[paid-infil]]) [[src-altchar-dmz-story-missions-2026-10-22]] [[src-gamingpromax-dmz-story-missions-2026-10-23]] [[src-codmunity-dmz-missions-2026-10-31]]. One early-access summary paid 5,000 for the mission, 500 for the side op and 10,000 for a first Lieutenant takedown [[src-allthingshow-dmz-story-missions-2026-10-31]] (reported).
+
+## Known bugs and fixes
+
+Since 2 Dec 2026 the objective marker no longer lands on an enemy who is not the Lieutenant you are meant to kill [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

@@ -5,7 +5,7 @@ description: "The Chemist: Lieutenant inside the radiation at Haneul Nuclear Rea
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_39752e0219e7, src-allthingshow-chemist-2026-10-21, src-allthingshow-dmz-bosses-2026-10-21, src-allthingshow-boss-board-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-gamingpromax-dmz-boss-locations-2026-10-23, src-gfinity-dmz-lieutenants-2026-10-22, src-activision-dmz-guide-part1-2026-10-05, src-dmzhub-bosses-2026-10-31, src-conquestcapped-dmz-keys-2026-10-28]
+sources: [clm_39752e0219e7, src-allthingshow-chemist-2026-10-21, src-allthingshow-dmz-bosses-2026-10-21, src-allthingshow-boss-board-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-gamingpromax-dmz-boss-locations-2026-10-23, src-gfinity-dmz-lieutenants-2026-10-22, src-activision-dmz-guide-part1-2026-10-05, src-dmzhub-bosses-2026-10-31, src-conquestcapped-dmz-keys-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["The Chemist", "Chemist", "Chemist's Dog Tag", "Abu Nassar (name not confirmed)", "Revenant", "reactor boss", "Chimist", "The Chemist's Secure Armory"]
 weapon: not settled (Oris 8.6 or Kastov 762); named version Revenant, a marksman rifle
 location: Haneul Nuclear Reactor warehouse, inside the radiation
@@ -55,4 +55,5 @@ Guides disagree on his gun. Two give an Oris 8.6, a marksman rifle, one of them 
 ## Is his name Abu Nassar?
 
 Not confirmed. An X post on 30 Oct 2026 called him Abu Nassar and an upcoming boss [clm_39752e0219e7], but no official text or launch guide uses that name, and the Boss Board has listed the Chemist since early access [[src-allthingshow-boss-board-2026-10-21]] [[src-allthingshow-chemist-2026-10-21]]. He also appears in the Operation Fallen Ember story mission at the reactor [[src-allthingshow-chemist-2026-10-21]]. All Lieutenants: [[lieutenants]].
+Since 2 Dec 2026 the Chemist always drops a weapon when defeated; before the fix the weapon sometimes did not drop [[src-mw4-season-1-patch-notes-2026-11-05]]. In Contested (PvP) lobbies, Lieutenant weapons and keys drop more often than in Neutral ones [[src-mw4-season-1-patch-notes-2026-11-05]] ([[does-dmz-have-a-pve-mode]]).
 <!-- human:end -->

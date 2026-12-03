@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [clm_fe49071395d4, clm_52ae1fb94e2f, clm_972cffa0bd29, clm_cd43cdd0d14f, clm_1d5b2eabae74, clm_112b93b311ed, clm_4fd0c7201984, clm_9ac6093a89c7, src-activision-dmz-deep-dive-2026-06, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-dmzhub-upgrades-2026-10-31, src-mw4-launch-patch-notes-2026-10-29, src-mw4-season-1-patch-notes-2026-11-05, src-activision-known-issues-2026-11-30]
-aliases: ["Stash/Loadout", "Loadout", "stash space", "stash size", "how big is the stash", "Overflow Stash", "stash upgrade", "weapon stash", "Stash Weapon III", "Stash Weapon Upgrade resets"]
+aliases: ["Stash/Loadout", "Loadout", "stash space", "stash size", "how big is the stash", "Overflow Stash", "stash upgrade", "weapon stash", "Stash Weapon III", "Stash Weapon Upgrade resets", "stash limit", "stash 200 limit", "stash cap"]
 station: stash
 unlock: start
 ---
@@ -51,7 +51,7 @@ One player reported on 1 Nov 2026 that Stash Weapon Upgrade III comes back after
 
 ## Is there a hidden 200 item cap?
 
-Several players report that the Stash stops taking items once items and weapons together reach about 200, even when the counters still show free slots and every upgrade is bought; our issue tracker counted three separate players by 29 Nov 2026 (reported, unverified). Neither the patch notes nor Activision's known issues page dated 25 Nov 2026 mention a cap like this [[src-activision-known-issues-2026-11-30]]. If your Stash refuses items near that total, sell or use some before you deploy. Some players also tie it to [[dev-error-0x26fec466]].
+There was a fault, now fixed. Players reported that the Stash stopped taking items once items and weapons together reached about 200, even with free slots showing and every upgrade bought; our issue tracker counted three separate players by 29 Nov 2026. Activision's known issues page of 25 Nov 2026 did not list it [[src-activision-known-issues-2026-11-30]], but the Season 1 Reloaded notes of 2 Dec 2026 fixed inventory management problems that appeared when your combined Stash and weapon count reached 200 [[src-mw4-season-1-patch-notes-2026-11-05]]. If your Stash still refuses items near that total after the update, that is a new report worth making. Some players also tied the fault to [[dev-error-0x26fec466]].
 
 ## What happens to duplicated items?
 

@@ -512,3 +512,9 @@
 - id: g171
   question: Does DLSS work with ray tracing in MW4 DMZ, and is a fix coming?
   must_retrieve: [does-dlss-work-with-ray-tracing-in-dmz]
+- id: g172
+  question: What did the Season 1 Reloaded patch change in DMZ?
+  must_retrieve: [what-changed-in-dmz-in-season-1-reloaded]
+- id: g173
+  question: Where do you get Argonaut Armor in DMZ?
+  must_retrieve: [argonaut-armor]
