@@ -7,7 +7,6 @@ brain_status: published
 sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01]
 aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ"]
-stale_after: 2027-01-15
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._

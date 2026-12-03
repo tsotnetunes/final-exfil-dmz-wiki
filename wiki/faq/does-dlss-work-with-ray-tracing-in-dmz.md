@@ -7,7 +7,6 @@ brain_status: published
 sensitivity: public
 sources: [src-neuralboost-mw4-known-issues-2026-11-19, src-insider-gaming-mw4-known-issues-2026-10-22, src-gamegpu-mw4-ray-tracing-blocks-upscalers-2026-10-17, src-raytracedb-mw4-ray-tracing-tested-2026-10-23, src-mw4-season-1-patch-notes-2026-11-05, src-activision-known-issues-2026-11-30, src-activision-pc-specs-2026-09-29]
 aliases: ["DLSS ray tracing", "DLSS greyed out", "DLSS not working with ray tracing", "ray tracing DLSS MW4", "VRRT Denoiser", "Resolution Scaling Technique greyed out", "upscaling with ray tracing", "DLSS ray tracing fix"]
-stale_after: 2026-12-16
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._

@@ -7,7 +7,6 @@ brain_status: published
 sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-infinityward-x-captain-threat-briefing-2026-11-24, src-dmzhub-items-2026-11-12]
 aliases: ["Argonaut", "Argonaut armor", "Argonaut Killstreak", "Argonaut crate", "Juggernaut armor DMZ", "heavy armor DMZ"]
-stale_after: 2027-01-15
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
