@@ -24,6 +24,8 @@ Yes, on Hajin, since Season 1 Reloaded went live on 2 Dec 2026 at 9 AM PT on all
 
 From Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The patch notes of 2 Dec 2026 list the same split: Neutral lobbies offer Story Missions, Dynamic Ops and Free Roam, Contested lobbies Dynamic Ops and Free Roam, and the Contested bonuses match the table [[src-mw4-season-1-patch-notes-2026-11-05]]. Neither source lists Story Missions for Contested lobbies, so plan to run them in a Neutral lobby.
 
+Fixes on the evening of 2 Dec 2026 widened the gap: Lieutenant Dog Tags now pay less cash on exfil in Neutral lobbies (no figure given), and Lieutenant Keys drop at the intended rate in Contested ones. Enemy SAM sites in Neutral lobbies now fire at player helicopters, so flying is no safer there. The lobby choice screen now shows the Contested bonuses clearly [[src-mw4-season-1-patch-notes-2026-11-05]].
+
 ## Is X01 PvE too?
 No. Every X01 deployment is PvP, and if you go into X01 through Hajin from a Neutral lobby, PvP switches back on inside X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[x01]].
 

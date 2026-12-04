@@ -1649,3 +1649,7 @@
 ## [2026-12-03 08:33 EST] edit | DLSS with ray tracing still not fixed: the Season 1 Reloaded notes of 2 Dec 2026 do not mention it; card and fix paragraph updated
 - changed: index 4, index.md 1, wiki 1
 - run: r-20261203-083313-611b
+
+## [2026-12-03 19:45 EST] edit | daily update 2026-12-03: evening fixes of 2 Dec into the Codex (lower PvE Lieutenant tag cash, PvE SAM sites vs helicopters, PvP Lieutenant key drops, Orders partial progress, lobby bonus screen); Battle Pass auto-claim answered
+- changed: .kac 1, index 1, raw 1, wiki 7
+- run: r-20261203-194511-b682

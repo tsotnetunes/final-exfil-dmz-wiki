@@ -1,12 +1,12 @@
 ---
 type: faq
 title: "What changed in DMZ with Season 1 Reloaded?"
-description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning in DMZ, a new Deep Vault exit, harder Supply Depot shocks and 50+ fixes."
+description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, a new Deep Vault exit, 50+ fixes, then lower PvE Lieutenant tag cash that evening."
 status: stable
 brain_status: published
 sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01]
-aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ"]
+aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
@@ -38,6 +38,15 @@ All from the notes [[src-mw4-season-1-patch-notes-2026-11-05]]. X01 stays PvP fo
 - Screens: the Gunsmith shows what a discount takes off, and the Extraction Summary shows items used up on exfil ([[after-action-report]]).
 
 All from [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+## What did the evening fixes of 2 Dec change?
+That evening a small update added a second 2 Dec block above the Reloaded notes, with more fixes promised over the following days [[src-mw4-season-1-patch-notes-2026-11-05]]:
+- Neutral (PvE) lobbies: [[lieutenants]] tags pay less cash on exfil than before; the notes give no figure ([[dog-tags]]). Enemy SAM sites now fire at player helicopters there, as they already did in Contested lobbies ([[vehicles]]).
+- Contested (PvP) lobbies: Lieutenant Keys drop at the intended rate again, and the lobby choice screen now spells out the PvP bonuses ([[does-dmz-have-a-pve-mode]]).
+- [[dmz-orders]]: partial progress on some Orders no longer resets between deployments.
+- PC: pink or purple sky and scenery on some AMD graphics cards is listed as recently fixed.
+
+There is no weapon tuning in it. Live problems are tracked on Infinity Ward's Trello board [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## Which events come with it?
 The notes list [[threat-briefing-deathstalker]] from Thursday 3 Dec and [[joint-fire]] on Fridays. The JAK 12 shotgun and the ZLR Talonhawk axe are free rewards of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]. The rest of December is on [[events]].

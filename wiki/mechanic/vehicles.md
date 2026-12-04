@@ -77,7 +77,7 @@ Descriptions: the official guide [[src-activision-dmz-guide-part1-2026-10-05]]. 
 
 ## What should pilots watch out for?
 
-SAM sites shoot at aircraft. codmunity advises avoiding the ones downtown and at Chang-san Air Base, and any another player has taken over, and firing your flares as the missile launches because it hits almost at once (reported) [[src-codmunity-dmz-guide-2026-10-24]].
+SAM sites shoot at aircraft, in Neutral (PvE) lobbies too since a fix on the evening of 2 Dec 2026, before which they ignored player helicopters there [[src-mw4-season-1-patch-notes-2026-11-05]]. codmunity advises avoiding the ones downtown and at Chang-san Air Base, and any another player has taken over, and firing your flares as the missile launches because it hits almost at once (reported) [[src-codmunity-dmz-guide-2026-10-24]].
 
 ## Which enemy vehicles will you meet?
 

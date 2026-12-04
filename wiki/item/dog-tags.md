@@ -53,7 +53,7 @@ Every Lieutenant drops a Lieutenant Dog Tag Case [[src-activision-dmz-guide-part
 
 | What | DMZ Cash | Sources |
 | --- | --- | --- |
-| Extracting with a Lieutenant's Dog Tag | 25,000, paid into your Bank; since 16 Nov 2026 every squad member gets it, not only the carrier [[src-mw4-season-1-patch-notes-2026-11-05]] | [[src-allthings-how-solo-money-2026-10-21]] [[src-allthingshow-the-doctor-2026-10-21]] |
+| Extracting with a Lieutenant's Dog Tag | 25,000, paid into your Bank; since 16 Nov 2026 every squad member gets it, not only the carrier. Since the evening of 2 Dec 2026 a tag pays less in Neutral (PvE) lobbies; the notes give no new figure [[src-mw4-season-1-patch-notes-2026-11-05]] | [[src-allthings-how-solo-money-2026-10-21]] [[src-allthingshow-the-doctor-2026-10-21]] |
 | The first takedown of each Lieutenant | 10,000 more, on a First Lieutenant Takedowns line of the extraction summary and as that Lieutenant's [[boss-board]] reward | [[src-allthingshow-dmz-story-missions-2026-10-31]] [[src-allthingshow-boss-board-2026-10-21]] |
 | The first kill of each Commander | 50,000, the reward on the Boss Board's Commanders tab | [[src-allthingshow-dmz-dynamic-ops-2026-10-31]] [[src-gamingpromax-dmz-boss-locations-2026-10-23]] |
 
