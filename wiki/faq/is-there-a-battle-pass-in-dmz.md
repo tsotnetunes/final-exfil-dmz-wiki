@@ -1,12 +1,12 @@
 ---
 type: faq
 title: "Is there a Battle Pass in DMZ?"
-description: "From Season 1 (6 Nov 2026): the Battle Pass (1,100 COD Points) opens from a new FOB station and includes DMZ Survival Kits; BlackCell adds DMZ Vendor items, and the Vault Edition includes it."
+description: "From Season 1 (6 Nov 2026): the Battle Pass (1,100 COD Points) opens from a FOB station and includes DMZ Survival Kits; since 2 Dec, eight bonus Operator Skins after tier 100."
 status: stable
 brain_status: published
 sensitivity: public
 sources: [src-activision-support-battle-pass-2026-11-10, src-activision-season-1-announcement-2026-10-28, src-activision-pc-specs-2026-09-29, src-activision-dmz-guide-part2-2026-10-09, src-mw4-season-1-patch-notes-2026-11-05]
-aliases: ["turn off Battle Pass auto-claim", "Battle Pass auto claim", "Battle Pass DMZ", "Battle Pass auto-claim", "auto claim Battle Pass rewards", "Tier Skip Tokens", "Battle Pass cross-platform", "BlackCell", "BlackCell DMZ", "DMZ Survival Kits battle pass", "DMZ season pass", "Battle Pass and Store Station"]
+aliases: ["Battle Pass Bonus Rewards", "Battle Pass bonus skins", "turn off Battle Pass auto-claim", "Battle Pass auto claim", "Battle Pass DMZ", "Battle Pass auto-claim", "auto claim Battle Pass rewards", "Tier Skip Tokens", "Battle Pass cross-platform", "BlackCell", "BlackCell DMZ", "DMZ Survival Kits battle pass", "DMZ season pass", "Battle Pass and Store Station"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
@@ -19,6 +19,7 @@ Yes, from Season 1. The Battle Pass opens from a new Battle Pass and Store Stati
 - 1,100 COD Points, or 2,400 as a bundle; 100 tiers with over 100 rewards [[src-activision-season-1-announcement-2026-10-28]].
 - Instant rewards include a 10% Battle Pass XP boost and a DMZ Survival Kit; finishing it gives another DMZ Survival Kit, 200 COD Points and the Tier 100 Bellum Mosin-Nagant Blueprint [[src-activision-season-1-announcement-2026-10-28]].
 - If you buy late, you receive every reward up to the season's current day, as far as day 50 [[src-activision-season-1-announcement-2026-10-28]].
+- Since Season 1 Reloaded on 2 Dec 2026, owners of the paid pass who finish all 100 tiers unlock Bonus Rewards: eight Operator Skins, one each for Blix, Velikan, Min-Hee, Oh-Ji, Simone, Luca, Valen and Dallas, taken in any order. On 3 Dec 2026 a fix stopped Tiers 2 and 7 from listing the same reward twice [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## Does the Battle Pass claim rewards by itself?
 Partly. If you own the paid pass, tiers 1 to 50 are guaranteed: one tier unlocks on its own each day of the season until day 50, unless you are already at or past that day's tier [[src-activision-support-battle-pass-2026-11-10]]. Tier Skip Tokens from the Battle Pass Bundle (20 of them) let you take a reward up to 10 tiers ahead of your position, or 20 with BlackCell, without moving your position; any tokens you have not spent when the season ends are used for you on your lowest unclaimed rewards and do not carry over [[src-activision-support-battle-pass-2026-11-10]]. Activision's support article does not mention a setting that turns these automatic unlocks off, and we have not found one in any other source.

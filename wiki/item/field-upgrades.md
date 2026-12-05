@@ -29,7 +29,7 @@ A Field Upgrade is the deployable gadget in your loadout's Field Upgrade slot [[
 | Smoke Wall | Uncommon | a fast rocket that leaves a long wall of smoke | printable |
 | Rebreather | Uncommon | lets you breathe underwater | printable |
 | DDOS | Rare | briefly jams electronics and enemy sensors nearby; since 6 Nov 2026 it also destroys Screamer Mines already placed [[src-mw4-season-1-patch-notes-2026-11-05]] | printable |
-| Recon Drone | Rare | remote drone that marks targets by hand or by itself; one per slot, card value 300 (reported) [[src-dmzhub-items-2026-11-11]] | Recon Equipment Kit |
+| Recon Drone | Rare | remote drone that marks targets by hand or by itself; one per slot, card value 300 (reported) [[src-dmzhub-items-2026-11-11]]. Since 2 Dec 2026 a drone that fails to launch stays in your inventory, and a DDOS hit while you pilot it no longer leaves you stuck [[src-mw4-season-1-patch-notes-2026-11-05]] | Recon Equipment Kit |
 | SAM Airburst Turret | Rare | portable turret that shoots down air threats | printable |
 | Trophy System | Rare | destroys up to three incoming projectiles | printable |
 | Defibrillator | Uncommon (official) | revives a downed Operator at once | DMZ level 67; see [[medical-items]] |

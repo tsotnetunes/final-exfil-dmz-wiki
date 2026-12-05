@@ -43,4 +43,6 @@ An Operator killed in a deployment comes back from MIA without their gear, vest 
 ## What was fixed in Season 1?
 
 From 6 Nov 2026 swapping to a lower-rarity vest no longer costs you the plates you wear, and auto-picked plates no longer fill empty Secure Case slots [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+Since 2 Dec 2026 an ordinary Armor Vest no longer keeps the self-refilling plates of a Ballistic Gel vest you swapped out of it; before that fix the gel effect could carry over to the new vest. The same update let Radiation Blockers work again while you wear [[argonaut-armor]] [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->
