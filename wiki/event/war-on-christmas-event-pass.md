@@ -8,7 +8,6 @@ sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-codupdates-x-event-track-fix-2026-12-05, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01]
 aliases: ["War on Christmas", "War on Christmas: Scheduled Ops", "War on Christmas Scheduled Ops Event Pass", "Christmas event pass", "Event Track", "War on Christmas Event Track", "Klaus"]
 date: 2026-12-02
-stale_after: 2026-12-31
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._

@@ -9,7 +9,6 @@ sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-annou
 aliases: ["ZLR Talonhawk", "Talonhawk", "Talon hawk", "survival axe", "combat axe", "axe"]
 class: "Melee"
 manual_source: "War on Christmas Event Pass (free track)"
-stale_after: 2026-12-31
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
