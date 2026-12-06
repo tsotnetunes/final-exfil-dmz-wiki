@@ -518,3 +518,12 @@
 - id: g173
   question: Where do you get Argonaut Armor in DMZ?
   must_retrieve: [argonaut-armor]
+- id: g174
+  question: Does DMZ XP count toward the War on Christmas event pass?
+  must_retrieve: [war-on-christmas-event-pass]
+- id: g175
+  question: What is the JAK 12 fully automatic shotgun's magazine size and fire rate?
+  must_retrieve: [jak-12-shotgun]
+- id: g176
+  question: How do you get the ZLR Talonhawk survival axe?
+  must_retrieve: [zlr-talonhawk-combat-axe]

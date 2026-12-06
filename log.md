@@ -1665,3 +1665,7 @@
 ## [2026-12-04 22:47 EST] render | 5 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 5, claims 1, evidence 1, index.md 1
 - run: r-20261205-034725-631d
+
+## [2026-12-05 19:45 EST] edit | daily update 2026-12-05: War on Christmas Event Pass, JAK 12 and ZLR Talonhawk pages written and published (DMZ XP counts, DMZ kits, 5 Dec track-rate fix); 5 Dec FOB Survival Pack freeze fix on survival-kits; no Ask question answerable from today's sources
+- changed: .kac 1, evals 1, index 12, index.md 1, raw 4, wiki 10
+- run: r-20261205-194530-c1c8

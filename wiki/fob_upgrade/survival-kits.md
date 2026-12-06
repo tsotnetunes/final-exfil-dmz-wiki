@@ -5,7 +5,7 @@ description: "Bundles of supplies (Triage, Armor, Equipment, Restock, SERE kits)
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_d79723694987, clm_49f22644ec29, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-dmzhub-items-2026-10-31, src-dmzhub-items-2026-11-12, src-dmzhub-items-2026-11-19, src-dmzhub-items-2026-11-20, src-dmzcodex-advanced-triage-kit-2026-11-20]
+sources: [clm_d79723694987, clm_49f22644ec29, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-dmzhub-items-2026-10-31, src-dmzhub-items-2026-11-12, src-dmzhub-items-2026-11-19, src-dmzhub-items-2026-11-20, src-dmzcodex-advanced-triage-kit-2026-11-20, src-activision-season-1-reloaded-announcement-2026-12-01, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-fob-survival-pack-fix-2026-12-05]
 aliases: ["DMZ Survival Kits", "DMZ Survival Kit", "Survival Kit", "Triage Kit", "SERE Kit", "Restock Kit", "Armor Kit", "Recon Equipment Kit", "Explosives Equipment Kit", "Deployment Kit", "Vault Edition bonus"]
 station: survival-kits
 unlock: start
@@ -71,6 +71,14 @@ A community database added more kit entries from 8 Nov 2026 (reported) [[src-dmz
 | Blackcell Kit | not given | a Season 1 kit of mixed items and rarities; it shares its name with the BlackCell pass ([[is-there-a-battle-pass-in-dmz]]), but how it is granted is not stated |
 
 The same database rates the Triage Kit Epic, matching the official post, and the Deployment Kit Ultra. Two community sites agree that the Advanced Triage Kit comes with the Season 1 BlackCell upgrade and is opened here like any other kit (reported) [[src-dmzhub-items-2026-11-20]] [[src-dmzcodex-advanced-triage-kit-2026-11-20]]. The Ballistic Gel Armor Kit's level 54 fits the official level table, which lists an unnamed Epic consumable at that level [[src-activision-ready-for-launch-progression-2026-10-19]].
+
+## Which kits come from the War on Christmas Event Pass?
+
+Since 2 Dec 2026 the War on Christmas Event Pass gives a DMZ Survival Kit on its free track and a DMZ SERE Kit on its paid Premium Track [[src-activision-season-1-reloaded-announcement-2026-12-01]]; XP from DMZ fills the pass (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]]. More on [[war-on-christmas-event-pass]]. The same post lists a SERE Kit in the Mrs. Klaus Ultra Skin Bundle and a Ballistic Gel Armor Kit with the Mirage Mastercraft tracer pack in the Store [[src-activision-season-1-reloaded-announcement-2026-12-01]].
+
+## Why could I not move in the FOB after a reward?
+
+Since 5 Dec 2026 this is fixed: an Operator could stay frozen in the FOB while a Survival Pack reward notice was still waiting to be shown [[src-codupdates-x-fob-survival-pack-fix-2026-12-05]]. If it still happens, it is a new report worth sending to Activision.
 
 ## What is the Vault Edition Deployment Kit?
 

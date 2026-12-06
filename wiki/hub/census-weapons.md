@@ -1,7 +1,7 @@
 ---
 type: hub
 title: "Census: weapons"
-description: "Every weapons subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 28 Nov 2026."
+description: "Every weapons subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 5 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
@@ -49,7 +49,8 @@ Launch weapons (33) and their Apex Attachments come from the official launch gui
 | FSS Carbon Edge 1095 | row in [[weapons]] | [[src-activision-mw4-launch-weapons-2026-10-19]] [[src-codmunity-dmz-items-2026-10-26]] | published (row) |
 | Cronen Osprey (Season 1) | [[cronen-osprey-assault-rifle]] | [[src-activision-season-1-announcement-2026-10-28]] [[src-dmzhub-items-2026-11-07]] | published (out 6 Nov; Manual listed, reported) |
 | CSG-35 (Season 1) | [[csg-35-smg]] | [[src-activision-season-1-announcement-2026-10-28]] [[src-dmzhub-items-2026-11-07]] | published (out 6 Nov; Manual listed, reported) |
-| JAK 12, ZLR Talonhawk (Season 1) | rows in [[weapons]] | [[src-activision-season-1-announcement-2026-10-28]] | published (rows; later in Season 1) |
+| JAK 12 (Season 1 Reloaded) | [[jak-12-shotgun]] | [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] | published (5 Dec; thin: no DMZ price or unlock) |
+| ZLR Talonhawk (Season 1 Reloaded) | [[zlr-talonhawk-combat-axe]] | [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] | published (5 Dec; thin: no DMZ price or unlock) |
 
 ## Variants and Blueprints
 
