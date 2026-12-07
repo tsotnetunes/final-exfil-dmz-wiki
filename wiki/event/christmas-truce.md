@@ -8,7 +8,6 @@ sensitivity: public
 sources: [src-activision-season-1-reloaded-announcement-2026-12-01]
 aliases: ["DMZ Christmas Truce", "Christmas Truce event", "Christmas truce DMZ", "holiday truce", "shared exfil event", "two squads one helicopter"]
 date: "2026-12-07"
-stale_after: 2026-12-21
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
