@@ -527,3 +527,6 @@
 - id: g176
   question: How do you get the ZLR Talonhawk survival axe?
   must_retrieve: [zlr-talonhawk-combat-axe]
+- id: g177
+  question: What do you need to do for the DMZ Christmas Truce event?
+  must_retrieve: [christmas-truce]
