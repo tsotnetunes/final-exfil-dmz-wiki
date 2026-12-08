@@ -8,7 +8,6 @@ sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01]
 aliases: ["DMZ Christmas Truce", "Christmas Truce event", "Christmas truce DMZ", "holiday truce", "shared exfil event", "two squads one helicopter", "Printed Weapon Camo", "Christmas Truce reward", "Christmas Truce camo"]
 date: "2026-12-07"
-stale_after: 2026-12-31
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
