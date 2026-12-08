@@ -530,3 +530,6 @@
 - id: g177
   question: What do you need to do for the DMZ Christmas Truce event?
   must_retrieve: [christmas-truce]
+- id: g178
+  question: What is the reward for the Christmas Truce event in DMZ?
+  must_retrieve: [christmas-truce]

@@ -1685,3 +1685,7 @@
 ## [2026-12-06 20:41 EST] render | 8 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 8, claims 1, evidence 1, index.md 1
 - run: r-20261207-014118-09d9
+
+## [2026-12-07 19:42 EST] edit | daily update 2026-12-07: Christmas Truce live since 7 Dec per patch notes (DMZ PvP, both squads earn the Printed Weapon Camo, runs to end of Season 1 Reloaded); patch notes source and events row updated; no other DMZ changes
+- changed: .kac 1, evals 1, index 5, index.md 1, raw 1, wiki 3
+- run: r-20261207-194249-fc75
