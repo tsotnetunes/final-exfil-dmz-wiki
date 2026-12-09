@@ -1693,3 +1693,7 @@
 ## [2026-12-07 22:47 EST] render | 4 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 4, claims 1, evidence 1, index.md 1
 - run: r-20261208-034733-edd3
+
+## [2026-12-08 19:44 EST] edit | daily update 2026-12-08: Silent Ledger casino camera soft-lock fixed 8 Dec (official), new source page; 7 empty Brain mission stubs retired as duplicates or camo challenges with aliases; missions census refreshed
+- changed: .kac 1, index 11, index.md 1, raw 1, wiki 12
+- run: r-20261208-194401-1ead

@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [clm_3a8e17bcc079, clm_23d4f9bb7b2b, clm_f1b717014ef6, clm_e85655747a23, clm_d7f7ed624ff4, clm_e31370beac8b, clm_7be12d197052, clm_d0991c0c7966, clm_ea0c5a1cdac4, clm_2b05fa148d3c, clm_e153c3eb028f, clm_e48247d4fe41, src-cod-x-camo-tracking-2026-11-07, src-activision-ready-for-launch-progression-2026-10-19, src-westie-dmz-ama-recap-2026-10-11, src-activision-dmz-guide-part2-2026-10-09, src-mw4-launch-patch-notes-2026-10-29, src-mw4-season-1-patch-notes-2026-11-05, src-infinityward-x-natural-concealment-2026-11-16, src-infinityward-x-thanksgiving-fixes-2026-11-25]
-aliases: ["Camo grind", "Serpentine camo", "Mastery camos", "Chiral", "Ripple Tide", "Helio", "DMZ Mastery", "DMZ calling cards", "Divergence"]
+aliases: ["Camo grind", "Serpentine camo", "Mastery camos", "Chiral", "Ripple Tide", "Helio", "DMZ Mastery", "DMZ calling cards", "Divergence", "Harmonic Break", "Road to Ripple Tide", "Road to Ripetide"]
 ---
 <!-- generated:start -->
 DMZ camos and the camo hunt involve weapon skin progression objectives that require a dedicated grind across matches. Players can camo grind during DMZ Early Access, as confirmed on 18 Oct 2026, and in the standard DMZ mode.

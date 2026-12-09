@@ -1,7 +1,7 @@
 ---
 type: hub
 title: "Census: missions"
-description: "Every missions subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 11 Nov 2026."
+description: "Every missions subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 8 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
@@ -11,7 +11,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-Story Missions, DMZ Orders, Dynamic Operations and Side Ops as of 11 Nov 2026. Order pages are listed one row per page, with the names of their three Orders.
+Story Missions, DMZ Orders, Dynamic Operations and Side Ops as of 8 Dec 2026 (Season 1 Reloaded added no new Story Missions or Orders) [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Order pages are listed one row per page, with the names of their three Orders.
 
 | Member | Codex page | Sources | State |
 | --- | --- | --- | --- |
@@ -75,4 +75,7 @@ Story Missions, DMZ Orders, Dynamic Operations and Side Ops as of 11 Nov 2026. O
 | Broken Supply | [[broken-supply]] | [[src-mw4-launch-patch-notes-2026-10-29]] | retired (duplicate name of Broken Resupply) |
 | DMZ mission involving a cart | [[dmz-mission-involving-a-cart]] | [[src-allthingshow-dmz-story-missions-2026-10-31]] | retired (a player description, probably Critical Extraction) |
 | Stranded | [[stranded]] | [[src-codmunity-dmz-missions-2026-10-31]] | retired (Campaign mission 10, not DMZ) |
+| Silent Ledger, Fallen Ember | [[silent-ledger]], [[fallen-ember]] | [[src-codmunity-dmz-missions-2026-10-31]] [[src-dmzhub-missions-2026-10-31]] | retired 8 Dec 2026 (empty duplicates of the Operation pages) |
+| Story mission, Story mission MM, weekly story quest | [[story-mission]], [[story-mission-mm]], [[weekly-story-quest]] | [[src-codmunity-dmz-missions-2026-10-31]] [[src-allthingshow-dmz-story-missions-2026-10-31]] | retired 8 Dec 2026 (empty duplicates of Story Missions) |
+| Harmonic Break, Road to Ripetide | [[harmonic-break]], [[road-to-ripetide]] | [[src-activision-ready-for-launch-progression-2026-10-19]] | retired 8 Dec 2026 (camo challenges, covered on [[dmz-camos]]) |
 <!-- human:end -->
