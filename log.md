@@ -1705,3 +1705,7 @@
 ## [2026-12-09 08:42 EST] edit | UAV Upgrade: since 6 Nov 2026 boosted UAVs and towers show direction but miss Thermal Padding and Inhaler players (only the AUAV item finds them), FOB text clarified; the 10 Nov UAV cut was X01 only (fire-support, recipe, pvp, prestige, Season 1 FAQ and event fixed)
 - changed: index 5, index.md 1, wiki 7
 - run: r-20261209-084247-1b12
+
+## [2026-12-09 12:22 EST] edit | Thermal Padding Pro: the 6 Nov FOB text change is a clarification whose wording the notes do not give (no claim that the effect is unchanged)
+- changed: wiki 1
+- run: r-20261209-122241-888d
