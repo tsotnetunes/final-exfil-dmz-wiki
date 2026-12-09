@@ -32,5 +32,5 @@ The Avionics Order (page 19 of [[dmz-orders]]) asks you to print or extract five
 
 ## What about the Advanced UAV?
 
-A separate Legendary recipe found in Hajin: 2 Comms Modules, 3 Nitro Compounds and 5 Electronic Sensors [[src-destructoid-3d-printer-recipes-2026-10-21]] [[src-codcentral-3d-printer-recipes-2026-10-20]]. The Scout Trait UAV Upgrade turns your UAV into an Advanced UAV with longer range and duration [[src-activision-dmz-guide-part2-2026-10-09]].
+A separate Legendary recipe found in Hajin: 2 Comms Modules, 3 Nitro Compounds and 5 Electronic Sensors [[src-destructoid-3d-printer-recipes-2026-10-21]] [[src-codcentral-3d-printer-recipes-2026-10-20]]. The Scout Trait [[uav-upgrade]] gives your UAV longer range and duration and shows enemy direction, but since 6 Nov 2026 it does not make it an Advanced UAV: only this item sees players hidden by Thermal Padding or a Sedative Inhaler [[src-activision-dmz-guide-part2-2026-10-09]] [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

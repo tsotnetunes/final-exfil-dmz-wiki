@@ -1701,3 +1701,7 @@
 ## [2026-12-08 20:41 EST] render | 2 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 2, claims 1, evidence 1, index.md 1
 - run: r-20261209-014109-eba8
+
+## [2026-12-09 08:42 EST] edit | UAV Upgrade: since 6 Nov 2026 boosted UAVs and towers show direction but miss Thermal Padding and Inhaler players (only the AUAV item finds them), FOB text clarified; the 10 Nov UAV cut was X01 only (fire-support, recipe, pvp, prestige, Season 1 FAQ and event fixed)
+- changed: index 5, index.md 1, wiki 7
+- run: r-20261209-084247-1b12

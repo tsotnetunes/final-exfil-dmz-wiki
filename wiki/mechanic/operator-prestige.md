@@ -58,7 +58,7 @@ There are 12, all Pro versions of Major Traits [[src-dmztracker-operator-prestig
 | Warfighter | [[quick-fix]] Pro | health starts coming back at once after a kill |
 | Warfighter | [[viper-sense]] Pro | a warning when an enemy Operator aims at you |
 | Scout | Overwatch Pro | UAV towers you activate never expire and reach farther |
-| Scout | UAV Upgrade Pro | a bigger minimap on top of the Advanced UAV |
+| Scout | UAV Upgrade Pro | a zoomed-out minimap (1.5 times since 16 Nov 2026) on top of the stronger UAVs |
 | Scout | Thermal Padding Pro | the vehicle you are in is hidden from UAVs |
 | Scout | Field Crafting Pro | field crafting at half the resource cost |
 | Survivalist | Free Revive Pro | you can use a tourniquet while Wounded |

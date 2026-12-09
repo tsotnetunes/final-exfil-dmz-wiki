@@ -43,7 +43,7 @@ All from [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## What did the 6 Nov update change?
 - UAVs: [[thermal-padding]], Thermal Padding Pro and the Sedative Inhaler ([[medical-items]]) now also hide you from UAV Towers that a rival has upgraded with [[uav-upgrade]]; the AUAV fire support still sees you ([[fire-support]], [[uav-towers]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
-- FOB Trait descriptions made clearer for Auto Fill, Impact Smokes Pro, Thermal Padding Pro, UAV Upgrade and UAV Upgrade Pro, with no change to what they do [[src-mw4-season-1-patch-notes-2026-11-05]].
+- FOB Trait descriptions clarified for Auto Fill, Impact Smokes Pro, Thermal Padding Pro, UAV Upgrade and UAV Upgrade Pro; the notes do not give the new wording. The same day UAVs and towers boosted by UAV Upgrade stopped showing players with Thermal Padding or a Sedative Inhaler ([[uav-upgrade]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
 - Progression: Story Missions in Hajin now count for the Upper Class Order ([[dmz-orders-pages]]); looted Lieutenant and player Backpacks count toward the Packing Calling Card Challenge; BlackCell Daily Rewards and exfils toward the BlackCell Operator Challenges now pay out ([[is-there-a-battle-pass-in-dmz]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
 - More exploits closed, and DMZ Gunsmith fixes for Rocket Launcher Blueprints and one Apex cost display ([[apex-attachments]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
 
@@ -56,7 +56,7 @@ All from [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## What did the 10 Nov update change?
 - Failed exfils now pay something: if you die or fail to get out, you receive cash worked out from the value of what you looted and how long you were deployed. Story Missions are left out, and the notes give no formula ([[death-and-loss]], [[dmz-cash]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
-- UAVs and Advanced UAVs from [[fire-support]] now last a much shorter time and cover a much smaller area, with no figures given. The official post called it X01 tuning; later the same day both were switched off in [[x01]] altogether [[src-mw4-season-1-patch-notes-2026-11-05]].
+- In [[x01]], UAVs and Advanced UAVs from [[fire-support]] were cut to a much shorter time and a much smaller area (no figures given), then switched off there altogether the same day; outside X01 they did not change [[src-mw4-season-1-patch-notes-2026-11-05]].
 - The Mini Tracker Minor Trait has a slightly smaller radius ([[scout-tree]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
 - Fixes: the Crude Diethyl Ether no longer floats in [[chemical-denial]]; AI no longer stays stuck in a passenger seat ([[vehicles]]); explosions under a departing helicopter no longer hurt players already aboard ([[exfil]]); in [[x01]] the crank gate elevator shaft exfil in the Power Generators area works again, the Vault Elevator no longer traps players on an upper floor, and bodies no longer drop through the Deep Vault floor; the Wheelson Commander's turret stops tracking after a DDoS ([[commander-threats]]) [[src-mw4-season-1-patch-notes-2026-11-05]].
 - Camos and menus: Platinum challenges for the Cronen Osprey and CSG-35 track, Sniper BlackCell headshots count, and Map Voting works when only two maps are offered ([[dmz-camos]]) [[src-mw4-season-1-patch-notes-2026-11-05]].

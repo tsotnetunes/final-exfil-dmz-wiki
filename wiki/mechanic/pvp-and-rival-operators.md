@@ -37,7 +37,7 @@ Ask for a truce or to join up through the Ping Wheel or proximity chat, though a
 
 ## How do UAVs affect PvP?
 
-UAV Towers are one of the Side Ops on the map [[src-activision-dmz-guide-part1-2026-10-05]] ([[uav-towers]]). Several Traits shape the fight over them: Overwatch keeps the towers you activate running for good, [[air-superiority]] makes towers and SAM sites last longer, UAV Upgrade turns your UAVs into Advanced UAVs, and Thermal Padding hides you from UAVs [[src-activision-dmz-guide-part2-2026-10-09]]. Since 23 Oct 2026 you can take a UAV Tower back from enemy control [[src-mw4-launch-patch-notes-2026-10-29]] [clm_ae67c70adc88]. Some players complain of too many UAVs and want Overwatch removed (reported) [clm_9bddae4cc5ea].
+UAV Towers are one of the Side Ops on the map [[src-activision-dmz-guide-part1-2026-10-05]] ([[uav-towers]]). Several Traits shape the fight over them: Overwatch keeps the towers you activate running for good, [[air-superiority]] makes towers and SAM sites last longer, [[uav-upgrade]] makes your UAVs and the towers you activate show which way enemies move, and Thermal Padding hides you from UAVs, those boosted ones included since Season 1 fixes [[src-activision-dmz-guide-part2-2026-10-09]] [[src-mw4-season-1-patch-notes-2026-11-05]]. Since 23 Oct 2026 you can take a UAV Tower back from enemy control [[src-mw4-launch-patch-notes-2026-10-29]] [clm_ae67c70adc88]. Some players complain of too many UAVs and want Overwatch removed (reported) [clm_9bddae4cc5ea].
 
 ## Which combat rules matter?
 
