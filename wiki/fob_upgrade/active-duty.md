@@ -5,7 +5,7 @@ description: "The Operators station: two Active Duty slots, a third at DMZ level
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_eee0a1ff7205, clm_fe6a53c7c828, clm_79918077e55d, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-activision-mw4-launch-weapons-2026-10-19, src-cod-dmz-progression-video-2026-10-07, src-activision-dmz-deep-dive-2026-06, src-activision-campaign-early-access-live-2026-10-16, src-westie-dmz-ama-recap-2026-10-11, src-xbox-wire-dmz-operator-guide-2026-10-20, src-mw4-launch-patch-notes-2026-10-29, src-codmunity-dmz-progression-2026-10-19]
+sources: [clm_eee0a1ff7205, clm_fe6a53c7c828, clm_79918077e55d, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-activision-mw4-launch-weapons-2026-10-19, src-cod-dmz-progression-video-2026-10-07, src-activision-dmz-deep-dive-2026-06, src-activision-campaign-early-access-live-2026-10-16, src-westie-dmz-ama-recap-2026-10-11, src-xbox-wire-dmz-operator-guide-2026-10-20, src-mw4-launch-patch-notes-2026-10-29, src-codmunity-dmz-progression-2026-10-19, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["Operators", "Operators station", "Campaign Operators", "Operator unlocks", "which Operators unlock", "Active Duty Operator", "Operator slots", "how many operators", "fourth Operator slot", "dismiss an Operator", "recruit an Operator"]
 station: active-duty
 unlock: start
@@ -39,6 +39,7 @@ You recruit an Operator into a slot and they stay there until you dismiss them; 
 
 ## Known problems
 
+- Fixed 7 Dec 2026: the 3D Printer could not use materials stored on your other Active Duty Operators [[src-mw4-season-1-patch-notes-2026-11-05]].
 - Fixed 2 Nov 2026: retired Active Duty Operators did not always save [[src-mw4-launch-patch-notes-2026-10-29]].
 - Fixed 20 Oct 2026: an Active Duty Operator could not be put in your Showcase, and selling starting equipment or dismissing an Operator who wore it before the first deployment could soft lock the game [[src-mw4-launch-patch-notes-2026-10-29]].
 - Fixed 24 Oct 2026: a Party Leader could remove squadmates from DMZ without asking, which left their Operators MIA [[src-mw4-launch-patch-notes-2026-10-29]].

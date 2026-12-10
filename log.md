@@ -1709,3 +1709,7 @@
 ## [2026-12-09 12:22 EST] edit | Thermal Padding Pro: the 6 Nov FOB text change is a clarification whose wording the notes do not give (no claim that the effect is unchanged)
 - changed: wiki 1
 - run: r-20261209-122241-888d
+
+## [2026-12-09 19:49 EST] edit | daily update 2026-12-09: 9 Dec minor update (official) and the 3 and 7 Dec DMZ fixes written into 11 pages; new source page for the 9 Dec update
+- changed: .kac 1, index 6, index.md 1, raw 1, wiki 12
+- run: r-20261209-194930-89a9

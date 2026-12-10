@@ -5,7 +5,7 @@ description: "Season 1 Reloaded event pass from 2 Dec 2026, filled with XP from 
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-codupdates-x-event-track-fix-2026-12-05, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01]
+sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-codupdates-x-event-track-fix-2026-12-05, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["War on Christmas", "War on Christmas: Scheduled Ops", "War on Christmas Scheduled Ops Event Pass", "Christmas event pass", "Event Track", "War on Christmas Event Track", "Klaus"]
 date: 2026-12-02
 ---
@@ -33,7 +33,7 @@ The XP each reward needs and the premium price were not printed anywhere we coul
 
 ## Was progress slow at first?
 
-Yes. Since 5 Dec 2026 the Event Track fills at its intended rate: Activision said it had fixed a wrong progression rate and gave affected players some extra Event Track XP to catch them up [[src-codupdates-x-event-track-fix-2026-12-05]]. If your track still looks behind, finish a match and check again before reporting it.
+Yes. Since 5 Dec 2026 the Event Track fills at its intended rate: Activision said it had fixed a wrong progression rate and gave affected players some extra Event Track XP to catch them up [[src-codupdates-x-event-track-fix-2026-12-05]]. If your track still looks behind, finish a match and check again before reporting it. A second fix came on 9 Dec 2026: War on Christmas and Wager Mastery Challenges now count toward Event Mastery Camo progress, which they did not before [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 ## Which DMZ events run alongside it?
 

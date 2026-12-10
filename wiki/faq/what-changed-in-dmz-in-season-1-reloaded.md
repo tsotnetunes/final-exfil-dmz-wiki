@@ -1,11 +1,11 @@
 ---
 type: faq
 title: "What changed in DMZ with Season 1 Reloaded?"
-description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, a new Deep Vault exit, 50+ fixes, then lower PvE Lieutenant tag cash that evening."
+description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, a new Deep Vault exit, 50+ fixes, then more fixes on 2, 3, 7 and 9 Dec."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01]
+sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf"]
 ---
 <!-- generated:start -->
@@ -47,6 +47,17 @@ That evening a small update added a second 2 Dec block above the Reloaded notes,
 - PC: pink or purple sky and scenery on some AMD graphics cards is listed as recently fixed.
 
 There is no weapon tuning in it. Live problems are tracked on Infinity Ward's Trello board [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+## What did the fixes of 3, 7 and 9 Dec change?
+Smaller updates kept adding fixes after the launch day.
+
+| Date | DMZ fixes |
+| --- | --- |
+| 3 Dec 2026 | Survival Kits can be claimed at the FOB station again ([[survival-kits]]); a second Stim taken after the first wore off no longer drains most of an active [[argonaut-armor]]'s health in [[x01]]; weapon loot cards now show Apex Attachments next to normal Attachments and Augments. |
+| 7 Dec 2026 | Random Story Mission fixes (lost progress, wrong reward text, menu trouble; see [[story-missions]]); the 3D Printer can use materials held by your other Active Duty Operators ([[active-duty]]); some Backpacks can be stowed inside the equipped one again; the Philanthropist Order is no longer blank ([[dmz-orders-pages]]); Proximity Chat carries as far as intended; the FOB dog is no longer heard from far away. The [[christmas-truce]] also began that day. |
+| 9 Dec 2026 | Irradiated containers open their loot menu without a hitch ([[radiation-storm]]); the [[operation-silent-ledger]] camera soft lock is fixed; neutral vehicles no longer hurt players in Neutral deployments ([[does-dmz-have-a-pve-mode]]); [[joint-fire]] Event XP is earned in DMZ; the FOB Battle Pass no longer jumps to the BlackCell tab ([[is-there-a-battle-pass-in-dmz]]); the Survival Kit buy prompt goes away at the daily limit; some exploits closed. |
+
+The 3 and 7 Dec rows are from the patch notes page [[src-mw4-season-1-patch-notes-2026-11-05]]; the 9 Dec row is from Activision's update post [[src-codupdates-x-dmz-minor-update-2026-12-09]]. None of them changes weapon damage in DMZ.
 
 ## Which events come with it?
 The notes list [[threat-briefing-deathstalker]] from Thursday 3 Dec and [[joint-fire]] on Fridays. The JAK 12 shotgun and the ZLR Talonhawk axe are free rewards of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]. The rest of December is on [[events]].

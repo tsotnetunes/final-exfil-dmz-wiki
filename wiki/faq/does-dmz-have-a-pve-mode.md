@@ -5,7 +5,7 @@ description: "Yes, on Hajin since Season 1 Reloaded (2 Dec 2026): Neutral lobbie
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26, src-mw4-season-1-patch-notes-2026-11-05]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["PvE mode", "DMZ PvE", "PvE only DMZ", "PvE lobbies", "single squad mission", "DMZ without PvP", "PvE mode DMZ MW4", "Neutral lobby", "Contested lobby", "Neutral PvE lobby", "Contested PvP lobby", "turn off PvP in DMZ", "Danger Pay"]
 ---
 <!-- generated:start -->
@@ -24,7 +24,7 @@ Yes, on Hajin, since Season 1 Reloaded went live on 2 Dec 2026 at 9 AM PT on all
 
 From Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The patch notes of 2 Dec 2026 list the same split: Neutral lobbies offer Story Missions, Dynamic Ops and Free Roam, Contested lobbies Dynamic Ops and Free Roam, and the Contested bonuses match the table [[src-mw4-season-1-patch-notes-2026-11-05]]. Neither source lists Story Missions for Contested lobbies, so plan to run them in a Neutral lobby.
 
-Fixes on the evening of 2 Dec 2026 widened the gap: Lieutenant Dog Tags now pay less cash on exfil in Neutral lobbies (no figure given), and Lieutenant Keys drop at the intended rate in Contested ones. Enemy SAM sites in Neutral lobbies now fire at player helicopters, so flying is no safer there. The lobby choice screen now shows the Contested bonuses clearly [[src-mw4-season-1-patch-notes-2026-11-05]].
+Fixes on the evening of 2 Dec 2026 widened the gap: Lieutenant Dog Tags now pay less cash on exfil in Neutral lobbies (no figure given), and Lieutenant Keys drop at the intended rate in Contested ones. Enemy SAM sites in Neutral lobbies now fire at player helicopters, so flying is no safer there. The lobby choice screen now shows the Contested bonuses clearly [[src-mw4-season-1-patch-notes-2026-11-05]]. Since 9 Dec 2026, neutral vehicles can no longer damage or kill players in Neutral deployments [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 ## Is X01 PvE too?
 No. Every X01 deployment is PvP, and if you go into X01 through Hajin from a Neutral lobby, PvP switches back on inside X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[x01]].

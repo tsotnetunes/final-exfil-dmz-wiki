@@ -5,7 +5,7 @@ description: "Medium-threat Story Mission at the Heavenly Luck Casino: restore p
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_9eae7e022413, clm_cc5286446ac5, src-codmunity-dmz-missions-2026-10-31, src-allthingshow-dmz-story-missions-2026-10-31, src-gamingpromax-dmz-story-missions-2026-10-23, src-altchar-dmz-story-missions-2026-10-22, src-codcentral-dmz-orders-2026-10-21, src-game8-dmz-orders-2026-10-31, src-gamingtrend-dmz-interview-2026-06-06, src-dmzhub-missions-2026-10-31, src-dmzhub-orders-2026-10-31, src-fpsjp-story-missions-trailer-2026-10-09, src-allthingshow-dmz-dynamic-ops-2026-10-31, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-silent-ledger-camera-fix-2026-12-08]
+sources: [clm_9eae7e022413, clm_cc5286446ac5, src-codmunity-dmz-missions-2026-10-31, src-allthingshow-dmz-story-missions-2026-10-31, src-gamingpromax-dmz-story-missions-2026-10-23, src-altchar-dmz-story-missions-2026-10-22, src-codcentral-dmz-orders-2026-10-21, src-game8-dmz-orders-2026-10-31, src-gamingtrend-dmz-interview-2026-06-06, src-dmzhub-missions-2026-10-31, src-dmzhub-orders-2026-10-31, src-fpsjp-story-missions-trailer-2026-10-09, src-allthingshow-dmz-dynamic-ops-2026-10-31, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-silent-ledger-camera-fix-2026-12-08, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["Silent Ledger", "casino mission", "casino heist", "casino vault", "Heavenly Luck Casino mission", "printing plates", "cash bags"]
 mission_kind: story
 steps: "8 HUD steps"
@@ -42,6 +42,6 @@ The card lists 25,000 DMZ Cash, a Gold Bar, the Counting Room Vault Key and the 
 
 ## Known bugs and fixes
 
-- Since 8 Dec 2026, going in and out of the casino security cameras several times no longer leaves you stuck; before the fix, opening and closing the camera view again and again (the camera is used at step 3 above) could lock the player in place [[src-codupdates-x-silent-ledger-camera-fix-2026-12-08]].
+- Since 8 Dec 2026, going in and out of the casino security cameras several times no longer leaves you stuck; before the fix, opening and closing the camera view again and again (the camera is used at step 3 above) could lock the player in place. Activision first called it resolved on 8 Dec, then listed it again in the minor update of 9 Dec [[src-codupdates-x-silent-ledger-camera-fix-2026-12-08]] [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 - Since 6 Nov 2026, Cash Duffel Bags no longer make boarding the exfil helicopter hard [[src-mw4-season-1-patch-notes-2026-11-05]].
 <!-- human:end -->

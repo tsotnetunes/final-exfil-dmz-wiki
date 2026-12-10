@@ -5,7 +5,7 @@ description: "Bundles of supplies (Triage, Armor, Equipment, Restock, SERE kits)
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_d79723694987, clm_49f22644ec29, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-dmzhub-items-2026-10-31, src-dmzhub-items-2026-11-12, src-dmzhub-items-2026-11-19, src-dmzhub-items-2026-11-20, src-dmzcodex-advanced-triage-kit-2026-11-20, src-activision-season-1-reloaded-announcement-2026-12-01, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-fob-survival-pack-fix-2026-12-05]
+sources: [clm_d79723694987, clm_49f22644ec29, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-dmzhub-items-2026-10-31, src-dmzhub-items-2026-11-12, src-dmzhub-items-2026-11-19, src-dmzhub-items-2026-11-20, src-dmzcodex-advanced-triage-kit-2026-11-20, src-activision-season-1-reloaded-announcement-2026-12-01, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-fob-survival-pack-fix-2026-12-05, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["DMZ Survival Kits", "DMZ Survival Kit", "Survival Kit", "Triage Kit", "SERE Kit", "Restock Kit", "Armor Kit", "Recon Equipment Kit", "Explosives Equipment Kit", "Deployment Kit", "Vault Edition bonus"]
 station: survival-kits
 unlock: start
@@ -78,7 +78,7 @@ Since 2 Dec 2026 the War on Christmas Event Pass gives a DMZ Survival Kit on its
 
 ## Why could I not move in the FOB after a reward?
 
-Since 5 Dec 2026 this is fixed: an Operator could stay frozen in the FOB while a Survival Pack reward notice was still waiting to be shown [[src-codupdates-x-fob-survival-pack-fix-2026-12-05]]. If it still happens, it is a new report worth sending to Activision.
+Since 5 Dec 2026 this is fixed: an Operator could stay frozen in the FOB while a Survival Pack reward notice was still waiting to be shown [[src-codupdates-x-fob-survival-pack-fix-2026-12-05]]. If it still happens, it is a new report worth sending to Activision. Two more station fixes followed: since 3 Dec 2026 kits can be claimed from the station again after a fault that blocked it [[src-mw4-season-1-patch-notes-2026-11-05]], and since 9 Dec the buy again prompt for DMZ Survival Kits no longer stays on screen, unusable, once you hit the daily purchase limit [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 ## What is the Vault Edition Deployment Kit?
 

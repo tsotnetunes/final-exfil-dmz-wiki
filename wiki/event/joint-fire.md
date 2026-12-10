@@ -5,7 +5,7 @@ description: "Season 1 event live since 13 Nov 2026, 24 hours every Friday: part
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-infinityward-x-joint-fire-live-2026-11-13, src-activision-season-1-announcement-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05]
+sources: [src-infinityward-x-joint-fire-live-2026-11-13, src-activision-season-1-announcement-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-dmz-minor-update-2026-12-09]
 aliases: ["Joint Fire", "Joint fire", "Joint Fire Event", "Friday XP event", "party XP boost"]
 date: "2026-11-13"
 ---
@@ -27,4 +27,7 @@ A Weapon Blueprint, Charms, 2XP Tokens and a DMZ Survival Kit [[src-infinityward
 
 ## How does it fit with other events?
 It runs beside [[wager-match]], [[resupply-run-event]], [[threat-briefing-battle-tank]] and, since 19 Nov 2026, the [[leaderboard-war-chest]] [[src-infinityward-x-war-chest-live-2026-11-19]]. Its first Friday overlapped a Double XP weekend, 13 to 16 Nov 2026 [[src-callofduty-x-double-xp-weekend-2026-11-13]]. Every dated event: [[events]].
+
+## Known bugs and fixes
+Since 9 Dec 2026, DMZ matches award Joint Fire Event XP as intended; before that fix some players earned none in DMZ [[src-codupdates-x-dmz-minor-update-2026-12-09]]. If your Friday progress did not move in DMZ before then, that was the cause.
 <!-- human:end -->
