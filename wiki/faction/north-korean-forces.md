@@ -5,8 +5,8 @@ description: "The AI enemy in Hajin, officially the 100 Spirits NK Faction: four
 status: stable
 brain_status: published
 sensitivity: public
-sources: [clm_580e04417c3f, clm_88179a380fbb, clm_5e6b181a2f4d, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-deep-dive-2026-06, src-activision-season-1-announcement-2026-10-28, src-mw4-launch-patch-notes-2026-10-29, src-gamespark-tokyo-media-event-2026-10-01, src-dexerto-dmz-enemy-types-2026-10-31, src-codmunity-dmz-guide-2026-10-24, src-allthingshow-chemist-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-dmzhub-orders-2026-10-31]
-aliases: ["100 Spirits", "100 Spirits NK Faction", "Hundred Spirits", "NK forces", "Korean People's Army", "AI enemies", "AI tiers", "Tier 1", "Tier 2", "Tier 3", "Tier 4", "K9", "robot dog", "drone swarm", "LMG drone", "convoy", "hazmat soldiers"]
+sources: [clm_580e04417c3f, clm_88179a380fbb, clm_5e6b181a2f4d, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-deep-dive-2026-06, src-activision-season-1-announcement-2026-10-28, src-mw4-launch-patch-notes-2026-10-29, src-gamespark-tokyo-media-event-2026-10-01, src-dexerto-dmz-enemy-types-2026-10-31, src-codmunity-dmz-guide-2026-10-24, src-allthingshow-chemist-2026-10-21, src-conquestcapped-dmz-bosses-2026-10-28, src-dmzhub-orders-2026-10-31, src-gamerfuzion-gold-bar-route-2026-10-29]
+aliases: ["100 Spirits", "100 Spirits NK Faction", "Hundred Spirits", "NK forces", "Korean People's Army", "AI enemies", "AI tiers", "Tier 1", "Tier 2", "Tier 3", "Tier 4", "K9", "robot dog", "drone swarm", "LMG drone", "convoy", "hazmat soldiers", "bots with riot shields", "riot shield AI"]
 ---
 <!-- generated:start -->
 North Korean forces are an enemy faction operating within the northern Exclusion Zone. On 28 Oct 2026, it was confirmed that North Korean forces have occupied the former Russian facility codenamed X01 in the northern Exclusion Zone.
@@ -37,6 +37,7 @@ The official Season 1 post of 28 Oct 2026 names it the 100 Spirits NK Faction [[
 | Hazmat troops | soldiers in hazmat suits, mostly in irradiated areas, such as the Chemist's guards | [[src-allthingshow-chemist-2026-10-21]] [[src-dmzhub-orders-2026-10-31]] |
 | Drones | autonomous drone swarms and LMG drones; four drone types in all, the [[deathstalker]] among them | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-activision-dmz-guide-part2-2026-10-09]] |
 | K9s | robotic four-legged units, mostly underground; explosive ones guard [[jang-ui]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-conquestcapped-dmz-bosses-2026-10-28]] |
+| Riot shield troops | heavy soldiers carrying riot shields that stop fire from the front, for example at the NuriGO West bank branch (reported) | [[src-gamerfuzion-gold-bar-route-2026-10-29]] |
 | Patrols | attack helicopters and road convoys | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-dexerto-dmz-enemy-types-2026-10-31]] |
 
 Soldiers come in different ranks and equipment [[src-activision-dmz-guide-part1-2026-10-05]], and some wear helmets: since 30 Oct 2026 the hit marker turns blue when you damage a helmet without breaking it [[src-mw4-launch-patch-notes-2026-10-29]]. Players report heavily armoured soldiers on rooftops and drone swarms hovering around buildings [clm_5e6b181a2f4d] [clm_45a3d3d59bfc] (reported). DMZ Orders also name Combat Drones and Heavy Combat Drones, K9s carrying battery cores under NuriGO Mall, and convoys that drop Chemical Components (reported) [[src-dmzhub-orders-2026-10-31]].

@@ -1717,3 +1717,7 @@
 ## [2026-12-09 22:47 EST] render | 4 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 4, claims 1, evidence 1, index.md 1
 - run: r-20261210-034729-7a9b
+
+## [2026-12-10 19:43 EST] edit | daily update 2026-12-10: quiet day, no new patch or official DMZ news; 7 empty Brain enemy stubs retired as duplicates with aliases (Juggernaut, Ghost, gatling gun NPC, riot shield AI); riot shield troops row on North Korean forces
+- changed: index 6, index.md 1, wiki 11
+- run: r-20261210-194312-7886

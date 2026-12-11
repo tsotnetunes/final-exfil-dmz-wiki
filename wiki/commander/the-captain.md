@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [src-infinityward-x-captain-threat-briefing-2026-11-24, src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-announcement-2026-10-28, src-gamingdeputy-x01-deep-vault-2026-11-07, src-gamerfuzion-x01-orders-page-4-2026-11-19, src-lfcarry-x01-guide-2026-11-19, src-dmzhub-items-2026-11-12]
-aliases: ["Captain", "X01 boss", "X01 Commander", "Captain helmet", "Threat Briefing The Captain", "Captain keycard", "where is The Captain", "Bio Lab boss"]
+aliases: ["Captain", "X01 boss", "X01 Commander", "Captain helmet", "Threat Briefing The Captain", "Captain keycard", "where is The Captain", "Bio Lab boss", "X01 Juggernaut"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._

@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [src-dmzhub-orders-2026-11-13, src-dmzcodex-x01-orders-guide-2026-11-13, src-dmzguides-orders-2026-11-13, src-dmzhub-orders-2026-11-11, src-dmzhub-items-2026-11-10, src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-announcement-2026-10-28, src-gamerfuzion-x01-orders-page-1-2026-11-18, src-gamerfuzion-x01-orders-page-2-2026-11-18, src-gamerfuzion-x01-orders-page-3-2026-11-18, src-gamerfuzion-x01-orders-page-5-2026-11-18]
-aliases: ["X01 chapter", "Chapter: X01", "X01 Black Site Orders", "X01 DMZ Orders", "Season 1 Orders", "Ghost Orders", "Fresh Start", "Sight Seeing", "First Win", "Explorer", "Crafting Material", "Video Footage", "Streaming Service", "Streaming Service Ep. 1", "Streaming Service Ep. 2", "Streaming Service Ep. 3", "Racing the Hour", "The Vault (X01)", "Complete Defusal", "Door Opener", "Water Wading", "Source Code"]
+aliases: ["X01 chapter", "Chapter: X01", "X01 Black Site Orders", "X01 DMZ Orders", "Season 1 Orders", "Ghost Orders", "Fresh Start", "Sight Seeing", "First Win", "Explorer", "Crafting Material", "Video Footage", "Streaming Service", "Streaming Service Ep. 1", "Streaming Service Ep. 2", "Streaming Service Ep. 3", "Racing the Hour", "The Vault (X01)", "Complete Defusal", "Door Opener", "Water Wading", "Source Code", "Ghost", "Ghost the Watcher", "Watcher"]
 mission_kind: order
 steps: "5 pages, 15 Orders"
 ---
