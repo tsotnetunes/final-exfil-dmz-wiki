@@ -51,7 +51,7 @@ Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ's first events: [[
 | --- | --- | --- | --- |
 | 3 to 15 Dec (from Thursday 3 Dec, per the patch notes) | Threat Briefing: Deathstalker [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]] | down the Deathstalker on Hajin and exfil the Agentic Targeting Core from its wreck; an Advanced SERE Kit after ten exfils | [[threat-briefing-deathstalker]] |
 | 7 Dec to end of Season 1 Reloaded | DMZ Christmas Truce [[src-mw4-season-1-patch-notes-2026-11-05]] | in DMZ PvP, your squad and an enemy squad exfil on one helicopter, both carrying a Lieutenant Dog Tag case; both earn the Printed Weapon Camo | [[christmas-truce]] |
-| 11 Dec | Seasonal Contraband [[src-activision-season-1-reloaded-announcement-2026-12-01]] | valuables to exfil and turn into high-value gear at the 3D Printer | [[3d-printer]] |
+| From 11 Dec (live; no end date given) | Seasonal Contraband [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-infinityward-x-seasonal-contraband-live-2026-12-11]] | holiday gift drops in PvP and PvE lobbies; exfil their valuables and print Legendary gear such as Parachutes, 3-Plate Armor Vests and Large Backpacks at the 3D Printer; Joint Fire XP raised the same day | [[seasonal-contraband]] |
 | 15 Dec to 5 Jan 2027 | Resupply Run: X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]] | trade supplies found in X01 for high-value items; an Advanced SERE Kit for finishing every Order | [[resupply-run-event]] |
 | 18 Dec, 10 AM PT, to 21 Dec, 10 AM PT | Free trial [[src-activision-season-1-reloaded-announcement-2026-12-01]] | the full DMZ, PvE lobbies included, for anyone | [[dmz-free-trial]] |
 

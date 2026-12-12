@@ -5,7 +5,7 @@ description: "How cheating is fought in DMZ: TPM 2.0 and Secure Boot on PC, Serv
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-tpm-secure-boot-2026-10-21, src-activision-security-enforcement-policy-2026-07-31, src-activision-pc-specs-2026-09-29, src-shanethegamer-ricochet-bans-2026-09-29, src-gosugamers-ricochet-bans-2026-10-31, src-gameriv-ricochet-dma-2026-10-24, src-dexerto-server-culling-2026-10-02, src-westie-dmz-ama-recap-2026-10-11]
+sources: [src-activision-tpm-secure-boot-2026-10-21, src-activision-security-enforcement-policy-2026-07-31, src-activision-pc-specs-2026-09-29, src-shanethegamer-ricochet-bans-2026-09-29, src-gosugamers-ricochet-bans-2026-10-31, src-gameriv-ricochet-dma-2026-10-24, src-dexerto-server-culling-2026-10-02, src-westie-dmz-ama-recap-2026-10-11, src-callofduty-x-anti-cheat-faq-2026-12-11]
 aliases: ["Ricochet", "anti-cheat", "anticheat", "cheating", "cheaters", "hackers", "hacking", "bans", "ban", "hardware ban", "DMA Detection", "DMA cheats", "Stronger Hardware Bans", "TPM 2.0", "Secure Boot", "attestation", "Failed Attestation Status", "Secure Attestation Wizard", "Cronus", "XIM"]
 ---
 <!-- generated:start -->
@@ -35,6 +35,10 @@ On a Windows PC, yes. MW4 refuses every online mode, DMZ included, until both ar
 ## How many cheaters have been banned?
 
 Before launch Team RICOCHET said it had issued more than 70,000 new hardware bans, that bans already in place would carry into MW4, and that about 5,000 accounts had been banned for cheating with input devices [[src-shanethegamer-ricochet-bans-2026-09-29]] [[src-gosugamers-ricochet-bans-2026-10-31]]. Activision gave no ban count with the DMA detections [[src-gameriv-ricochet-dma-2026-10-24]], and no DMZ-only figure had been published by 31 Oct 2026.
+
+## How does Team RICOCHET decide to ban someone?
+
+On 11 Dec 2026 the team explained its process in a set of answers to common questions [[src-callofduty-x-anti-cheat-faq-2026-12-11]]. One report, clip or statistic is never enough. It combines detections of unapproved software or hardware touching the game, play patterns across many matches, telemetry, account and hardware data, player reports, and manual review with replay tools. With enough combined evidence it bans permanently; with less it may warn, mitigate, ban for a time or keep watching. Skill alone does not count as proof, because some cheaters switch their cheats on only at key moments to blend in, so the team judges the pattern over time. An account ban removes the account and its progress, and hardware bans together with TPM 2.0, Secure Boot and remote attestation make a fresh account on the same machine far less useful. The same answers confirm that the DMA detections went out before DMZ launched and will keep changing, and that detection rules and thresholds stay private [[src-callofduty-x-anti-cheat-faq-2026-12-11]].
 
 ## What gets you banned?
 

@@ -262,5 +262,5 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Crafting ingredients (26) and Resources (4) | crafting area (material pages, e.g. [[reactive-metals]]) | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | other area |
 | Weapon Manuals (34) | [[weapon-manuals]] (weapons area) | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-12-01]] | other area |
 | Dog Tag Case (item dropped by Lieutenants) | [[dog-tags]], [[dog-tag-case]] (progression area) | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-activision-dmz-guide-part2-2026-10-09]] | other area |
-| Contraband and barter items | not in MW4 DMZ: the 3D Printer replaced barters; see [[valuables]] |  | missing (no MW4 source lists them) |
+| Seasonal Contraband valuables (holiday event, from 11 Dec 2026) | [[seasonal-contraband]]; barter items are still not in MW4 DMZ, the 3D Printer replaced them ([[valuables]]) | [[src-infinityward-x-seasonal-contraband-live-2026-12-11]] | published; item names and print costs missing |
 <!-- human:end -->

@@ -1729,3 +1729,7 @@
 ## [2026-12-10 22:47 EST] render | 4 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 4, claims 1, evidence 1, index.md 1
 - run: r-20261211-034728-c93d
+
+## [2026-12-11 19:43 EST] edit | daily update 2026-12-11: Seasonal Contraband live 11 Dec (new event page, 3D Printer, events, Joint Fire XP raise), RICOCHET ban process from 11 Dec Q&A, Christmas loot stub retired
+- changed: .kac 1, evals 1, index 8, index.md 1, raw 2, wiki 11
+- run: r-20261211-194309-b904

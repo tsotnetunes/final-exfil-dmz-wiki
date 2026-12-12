@@ -533,3 +533,6 @@
 - id: g178
   question: What is the reward for the Christmas Truce event in DMZ?
   must_retrieve: [christmas-truce]
+- id: g179
+  question: How does the Seasonal Contraband holiday event work in DMZ?
+  must_retrieve: [seasonal-contraband]
