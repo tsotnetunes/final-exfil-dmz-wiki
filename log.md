@@ -1741,3 +1741,7 @@
 ## [2026-12-11 22:47 EST] render | 1 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 1, claims 1, evidence 1, index.md 1
 - run: r-20261212-034731-29e4
+
+## [2026-12-12 14:37 EST] lint | maintenance 12 Dec: launch notes source card under 200 characters; Bale proposal removed (applied: Bale is filed as a Lieutenant)
+- changed: index 5, index.md 1, proposals 1, wiki 1
+- run: r-20261212-143715-8924

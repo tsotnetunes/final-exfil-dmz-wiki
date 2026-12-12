@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Modern Warfare 4 launch patch notes, DMZ lines of 28 Oct to 2 Nov 2026"
-description: "The official living launch patch notes page, read 3 Nov 2026: Possum limits, Backpack fixes, the 30 Oct cash for Ops, and on 2 Nov fewer UAV Towers, a longer Sedative Inhaler and a shorter Truce Flag cooldown."
+description: "Official living launch patch notes, read 3 Nov 2026: Possum limits, Backpack fixes, 30 Oct cash for Ops; on 2 Nov fewer UAV Towers, a longer Sedative Inhaler, a shorter Truce Flag cooldown."
 status: stable
 brain_status: draft
 sensitivity: public
