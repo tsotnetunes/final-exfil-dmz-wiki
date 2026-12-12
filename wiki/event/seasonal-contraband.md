@@ -8,7 +8,6 @@ sensitivity: public
 sources: [src-infinityward-x-seasonal-contraband-live-2026-12-11, src-activision-season-1-reloaded-announcement-2026-12-01]
 aliases: ["Seasonal Contraband event", "Christmas loot event", "holiday gift drops", "DMZ gift drops", "holiday deliveries", "Seasonal Contraband valuables", "Christmas gift drops DMZ", "contraband"]
 date: "2026-12-11"
-stale_after: 2026-12-31
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
