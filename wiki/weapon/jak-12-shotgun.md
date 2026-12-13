@@ -5,7 +5,7 @@ description: "Fully automatic shotgun added 2 Dec 2026, the last free reward of 
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-announcement-2026-10-28, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01]
+sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-announcement-2026-10-28, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01, src-dotesports-jak-12-unlock-2026-12-12]
 aliases: ["JAK 12", "JAK-12", "JAK12", "JAK Barrage", "Blixem", "auto shotgun", "full auto shotgun"]
 class: "Shotgun"
 manual_source: "War on Christmas Event Pass (free track)"
@@ -15,7 +15,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-The JAK 12 is a fully automatic shotgun that came with Season 1 Reloaded on 2 Dec 2026. It is a free reward of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]; two guides list it as the tenth and last free reward, so you have to finish the whole free track (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]]. Details of the pass: [[war-on-christmas-event-pass]].
+The JAK 12 is a fully automatic shotgun that came with Season 1 Reloaded on 2 Dec 2026. It is a free reward of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]; two guides list it as the tenth and last free reward, so you have to finish the whole free track (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] [[src-dotesports-jak-12-unlock-2026-12-12]]. One guide gives the event window as 2 Dec 2026 to 5 Jan 2027, so plan to finish the track before then (reported) [[src-dotesports-jak-12-unlock-2026-12-12]]. When that guide was last updated, on 3 Dec 2026, no Store bundle sold it (reported) [[src-dotesports-jak-12-unlock-2026-12-12]]. Details of the pass: [[war-on-christmas-event-pass]].
 
 ## What are its numbers?
 

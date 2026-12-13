@@ -1745,3 +1745,7 @@
 ## [2026-12-12 14:37 EST] lint | maintenance 12 Dec: launch notes source card under 200 characters; Bale proposal removed (applied: Bale is filed as a Lieutenant)
 - changed: index 5, index.md 1, proposals 1, wiki 1
 - run: r-20261212-143715-8924
+
+## [2026-12-12 19:43 EST] edit | daily update 2026-12-12: quiet day (no patch, no new claims); official Talonhawk card and Dot Esports guides added to Talonhawk, JAK 12 and War on Christmas pass (end 5 Jan 2027 reported, premium price)
+- changed: .kac 1, index 6, index.md 1, raw 3, wiki 7
+- run: r-20261212-194344-e89e

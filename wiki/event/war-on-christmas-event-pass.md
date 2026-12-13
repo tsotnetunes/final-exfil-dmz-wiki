@@ -5,7 +5,7 @@ description: "Season 1 Reloaded event pass from 2 Dec 2026, filled with XP from 
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-codupdates-x-event-track-fix-2026-12-05, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09]
+sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-codupdates-x-event-track-fix-2026-12-05, src-gamingcy-war-on-christmas-event-pass-2026-12-01, src-timesaver-war-on-christmas-event-pass-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09, src-dotesports-jak-12-unlock-2026-12-12, src-dotesports-zlr-talonhawk-unlock-2026-12-12]
 aliases: ["War on Christmas", "War on Christmas: Scheduled Ops", "War on Christmas Scheduled Ops Event Pass", "Christmas event pass", "Event Track", "War on Christmas Event Track", "Klaus"]
 date: 2026-12-02
 ---
@@ -14,11 +14,11 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-The War on Christmas: Scheduled Ops Event Pass is the holiday event pass of Season 1 Reloaded. It opened with the update on 2 Dec 2026 and fills as you earn XP; its free track gives two new weapons, the JAK 12 shotgun ([[jak-12-shotgun]]) and the ZLR Talonhawk axe ([[zlr-talonhawk-combat-axe]]), and a paid Premium Track adds the Klaus Operator and more cosmetics [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-activision-season-1-reloaded-announcement-2026-12-01]]. No end date has been published.
+The War on Christmas: Scheduled Ops Event Pass is the holiday event pass of Season 1 Reloaded. It opened with the update on 2 Dec 2026 and fills as you earn XP; its free track gives two new weapons, the JAK 12 shotgun ([[jak-12-shotgun]]) and the ZLR Talonhawk axe ([[zlr-talonhawk-combat-axe]]), and a paid Premium Track adds the Klaus Operator and more cosmetics [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Activision has not printed an end date; one guide gives 5 Jan 2027 (reported) [[src-dotesports-jak-12-unlock-2026-12-12]].
 
 ## Does DMZ count?
 
-Yes, by two guides: XP from Multiplayer, DMZ and Warzone all moves the pass forward (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]]. The official notes only say it is earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]].
+Yes, by three guides: XP from Multiplayer, DMZ and Warzone all moves the pass forward (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] [[src-dotesports-jak-12-unlock-2026-12-12]]. The official notes only say it is earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## What is in it for DMZ?
 
@@ -29,7 +29,7 @@ The free track holds a DMZ Survival Kit and the Premium Track a DMZ SERE Kit [[s
 | Free (10) | ZLR Talonhawk (4th), DMZ Survival Kit (5th), M16 Burst Apex for the M4 (8th), a one-hour Double XP Token (9th), JAK 12 (10th, the last) (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] |
 | Premium (9) | Klaus Operator (1st), DMZ SERE Kit (2nd), a JAK 12 blueprint that carries the JAK Barrage Apex (3rd), an M4 blueprint with the M16 Burst Apex (5th) (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]] |
 
-The XP each reward needs and the premium price were not printed anywhere we could read (reported) [[src-gamingcy-war-on-christmas-event-pass-2026-12-01]] [[src-timesaver-war-on-christmas-event-pass-2026-12-01]].
+The XP each reward needs was not printed anywhere we could read. One guide puts the Premium Track at 1,100 CoD Points (reported) [[src-dotesports-zlr-talonhawk-unlock-2026-12-12]].
 
 ## Was progress slow at first?
 
