@@ -7,7 +7,7 @@ brain_status: published
 sensitivity: public
 sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-dmz-deep-dive-2026-06, src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-westie-dmz-ama-recap-2026-10-11, src-fpsjp-dynamic-ops-trailer-2026-10-07, src-gamespot-from-the-ward-ep7-2026-10-05, src-dotesports-hajin-warzone-season-1-2026-10-16, src-activision-season-1-announcement-2026-10-28, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-dmztracker-level-up-fast-2026-10-22, src-detonated-dmz-story-matchmaking-2026-10-29, src-codmunity-dmz-progression-2026-10-19, src-dmztracker-fulton-drop-marker-2026-10-15, src-dmzhub-upgrades-2026-10-31, src-nintendolife-df-switch-2-2026-10-30, src-dexerto-mw4-crossplay-2026-10-31, src-mw4-launch-patch-notes-2026-10-29, src-dmzhub-bosses-2026-10-31, clm_2738483c8aa0, clm_06c3db0d22f9, src-activision-warzone-season-1-blog-2026-11-02, src-mw4-season-1-patch-notes-2026-11-05]
 aliases: ["unknowns", "what we don't know about DMZ", "unanswered DMZ questions"]
-stale_after: 2026-11-13
+stale_after: 2027-01-12
 ---
 <!-- generated:start -->
 Questions players asked on Final Exfil's Ask that the wiki cannot fully answer yet, most asked first. Each one leaves this list when its answer reaches the wiki and the answer card updates itself.
@@ -18,7 +18,7 @@ _Generated from Ask's open questions: none open._
 <!-- generated:end -->
 
 <!-- human:start -->
-What the Codex cannot answer yet, as of 5 Nov 2026. When one of these is settled, the answer goes on its page and the line leaves this list.
+What the Codex cannot answer yet, re-checked on 13 Dec 2026. When one of these is settled, the answer goes on its page and the line leaves this list.
 
 ## Progress and persistence
 - **The Season 1 level reset.** Player Level resets on 6 Nov across modes, and neither the post nor the Season 1 patch notes say the 1 to 70 DMZ level or its unlocks move [[src-activision-warzone-season-1-blog-2026-11-02]] [[src-mw4-season-1-patch-notes-2026-11-05]]. See [[does-your-level-reset-in-season-1]].
@@ -27,7 +27,6 @@ What the Codex cannot answer yet, as of 5 Nov 2026. When one of these is settled
 - **Active Duty slots.** The level of the third slot is only reported (15) [[src-codmunity-dmz-progression-2026-10-19]]; whether a fourth slot exists is not confirmed. See [[how-to-get-more-active-duty-slots]].
 - **Lifetime DMZ stats.** No source shows a DMZ K/D or extraction rate in the game ([[how-to-check-your-stats-in-dmz]]).
 - **Bank cap at the start.** Community data begins at Bank Upgrade I (250,000) [[src-dmzhub-upgrades-2026-10-31]]; the cap before any upgrade was reported as 100,000 before launch (reported) [clm_06c3db0d22f9]. See [[is-there-a-bank-limit-in-dmz]].
-- **Level 37 vest for early players.** On 29 Oct Activision was still working on granting the 3-Plate Armor Vest to players who passed level 37 before the fix [[src-mw4-launch-patch-notes-2026-10-29]].
 - **Prestige rewards and the bug.** Prestiging several Operators earns calling cards and other rewards the 9 Oct guide keeps secret, and since Activision listed the Prestige bug as resolved on 6 Nov 2026 it is still unknown whether players who lost gear or DMZ Cash get it back ([[operator-prestige]]).
 
 ## Items
@@ -43,11 +42,11 @@ What the Codex cannot answer yet, as of 5 Nov 2026. When one of these is settled
 
 ## Season 1 and beyond
 - **UAV Tower count.** Towers are 40% rarer since 2 Nov 2026, but no new total is published [[src-mw4-launch-patch-notes-2026-10-29]]; see [[uav-towers]]. **X01 entrance:** the elevator is reported by one outlet only ([[x01]]).
-- **Season 1 gaps.** X01's enemy types and items, what its 3D Printer makes, the new FOB recipes and the official list of BlackCell benefits for DMZ are all kept back [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]]. The Season 1 Reloaded post of 1 Dec 2026 does not say whether Story Missions can be played in Contested lobbies, what the Christmas Truce gift is or what Resupply Run: X01 asks for [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[season-1]] and [[does-dmz-have-a-pve-mode]].
+- **Season 1 gaps.** X01's enemy types and items, what its 3D Printer makes, the new FOB recipes and the official list of BlackCell benefits for DMZ are all kept back [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]]. Neither the Season 1 Reloaded post of 1 Dec 2026 nor the patch notes list Story Missions for Contested lobbies, only for Neutral ones; whether they can be started in a Contested lobby is still not stated [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-mw4-season-1-patch-notes-2026-11-05]]. See [[season-1]] and [[does-dmz-have-a-pve-mode]]. The Christmas Truce reward and the Resupply Run: X01 rewards are now known ([[christmas-truce]], [[resupply-run-event]]).
 - **Map area.** Developers say Hajin becomes the largest Call of Duty map when its Russian area opens in Season 2 [[src-westie-dmz-ama-recap-2026-10-11]]; no area figure yet.
 - **Long-term support.** Developers plan to support and evolve DMZ without commitments beyond the early seasons [[src-westie-dmz-ama-recap-2026-10-11]]. See [[what-post-launch-support-is-planned-for-dmz]].
 
 ## Enemies and PvP
 - **Hunters and their own Bounty.** The June intel said that going after bounty targets can make you less of a target yourself; the 9 Oct guide does not say whether killing a Wanted player lowers your own Bounty ([[bounty-system]]).
-- **The hooded Lieutenant.** The 9 Oct guide shows a hooded Lieutenant with a sniper rifle without naming her; community databases list a Lieutenant named Iskra (reported) [[src-dmzhub-bosses-2026-10-31]], but no official text names her ([[lieutenants]]).
+- **The hooded Lieutenant.** The 9 Oct guide shows a hooded Lieutenant with a sniper rifle without naming her [[src-activision-dmz-guide-part2-2026-10-09]]. Community accounts call her Iskra, but in the game [[iskra]] fights with a shotgun and [[roze]] is the rooftop sniper, so who the image shows is still open [[src-allthingshow-dmz-bosses-2026-10-21]] [[src-allthingshow-roze-2026-10-21]].
 <!-- human:end -->

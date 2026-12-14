@@ -37,7 +37,7 @@ Every subject in the players' area (FAQ, glossary, events, guides and the mechan
 | Does DMZ need TPM 2.0 and Secure Boot on PC? | [[does-dmz-need-tpm-2-0-and-secure-boot]] | [[src-activision-pc-specs-2026-09-29]] | published |
 | Does DMZ progress count in Multiplayer and Warzone? | [[does-dmz-progress-carry-to-multiplayer]] | [[src-activision-dmz-guide-part2-2026-10-09]] | published |
 | Does DMZ wipe? | [[does-dmz-wipe]] | [[src-activision-season-1-announcement-2026-10-28]] | published |
-| Does Double XP speed up Operator Dog Tag levels? | [[does-double-xp-work-on-operator-dog-tags]] | [[src-activision-dmz-guide-part2-2026-10-09]] | draft |
+| Does Double XP speed up Operator Dog Tag levels? | [[does-double-xp-work-on-operator-dog-tags]] | [[src-activision-dmz-guide-part2-2026-10-09]] | published |
 | Does the Campaign unlock anything for DMZ? | [[does-the-campaign-unlock-anything-for-dmz]] | [[src-activision-campaign-early-access-live-2026-10-16]] | published |
 | How long is a DMZ match? | [[how-long-is-a-dmz-match]] | [[src-activision-dmz-guide-part1-2026-10-05]] | published |
 | How many players are in a DMZ squad and in a match? | [[how-many-players-in-a-dmz-squad]] | [[src-activision-dmz-guide-part2-2026-10-09]] | published |

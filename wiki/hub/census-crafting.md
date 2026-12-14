@@ -1,11 +1,11 @@
 ---
 type: hub
 title: "Census: crafting"
-description: "Every crafting subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 24 Nov 2026."
+description: "Every crafting subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 13 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
-stale_after: 2026-12-07
+stale_after: 2027-01-12
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._

@@ -1753,3 +1753,7 @@
 ## [2026-12-12 22:47 EST] render | 2 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 2, claims 1, evidence 1, index.md 1
 - run: r-20261213-034734-1e73
+
+## [2026-12-13 19:43 EST] edit | daily update 2026-12-13: quiet day (no patch, no new claims, no official posts); stale hubs open-questions, census-traits and census-crafting re-checked; Double XP and Traits answer added
+- changed: index 3, index.md 1, wiki 5
+- run: r-20261213-194354-a77b
