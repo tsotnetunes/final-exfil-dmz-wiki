@@ -1,12 +1,12 @@
 ---
 type: mechanic
 title: "Movement, stamina and weapon tuning"
-description: "Tac sprint is always on in DMZ, and weapons have DMZ-only tuning: since 23 Nov 2026 rifles, SMGs and LMGs deal 4 to 15% less, the Signal 50 more. 11 Nov: hitscan range 3.91x in all modes."
+description: "Tac sprint is always on in DMZ, and weapons have DMZ-only tuning: 23 Nov 2026 cut rifles, SMGs and LMGs 4 to 15% and raised the Signal 50; 14 Dec cut the JAK 12 from 100 to 46 max damage."
 status: stable
 brain_status: published
 sensitivity: public
 sources: [clm_c6c24118f956, clm_79b096fd2360, src-codupdates-x-semi-auto-delay-2026-11-11, src-mw4-season-1-patch-notes-2026-11-05, src-westie-dmz-ama-recap-2026-10-11, src-activision-pc-specs-2026-09-29, src-mw4-launch-patch-notes-2026-10-29, src-activision-dmz-guide-part2-2026-10-09, src-wzstats-dmz-meta-2026-10-31]
-aliases: ["Tac sprint", "Tactical sprint", "Damage tuning", "AP rounds", "Time to Kill", "TTK", "Bullet Velocity", "bullet speed", "weapon tuning", "DMZ tuning", "28 Oct nerfs", "weapon nerfs", "semi-auto weapon fire delay", "semi-auto delay"]
+aliases: ["Tac sprint", "Tactical sprint", "Damage tuning", "AP rounds", "Time to Kill", "TTK", "Bullet Velocity", "bullet speed", "weapon tuning", "DMZ tuning", "28 Oct nerfs", "14 Dec nerfs", "December 14 weapon changes DMZ", "Hybrid AR Scope", "weapon nerfs", "semi-auto weapon fire delay", "semi-auto delay"]
 ---
 <!-- generated:start -->
 Movement, stamina and weapon tuning covers basic traversal and gear systems in Modern Warfare, including Tac Sprint. Understanding these mechanics helps players navigate combat effectively.
@@ -42,6 +42,10 @@ On 23 Nov 2026 Infinity Ward added the first weapon tuning section for DMZ to th
 
 Shotguns, pistols, marksman rifles and the other snipers had no line. Each weapon page has its table.
 
+## Which DMZ weapon changed on 14 Dec 2026?
+
+Only the [[jak-12-shotgun]]: its max damage in DMZ went from 100 to 46 and its max damage range from 3.3 to 2.54 m, with smaller cuts further out [[src-mw4-season-1-patch-notes-2026-11-05]]. The same notes tune the Cronen Osprey, Han 86, CSG-35, Striga, X-58 Nyx, Warlord, Rezi 12, FiNN LMG, Mosin-Nagant and MAR-9 or their Apex Attachments under Multiplayer only, so in DMZ those guns keep the values of 23 Nov [[src-mw4-season-1-patch-notes-2026-11-05]]. A scope fix is listed for all modes: the Hybrid AR Scope had the wrong zoom and slowed aiming by the wrong amount [[src-mw4-season-1-patch-notes-2026-11-05]].
+
 ## Did the 28 Oct weapon changes reach DMZ?
 
 Not as far as anyone can show. The 28 Oct notes list 65 changed values across 15 weapons under Multiplayer only, as a first broad pass to even out damage by hit location for a more consistent time to kill; the DMZ section that day has no weapon tuning [[src-mw4-launch-patch-notes-2026-10-29]]. Five days earlier the developers had said they were looking at weapon tuning for the following week and reminded players that the two modes are tuned separately [[src-mw4-launch-patch-notes-2026-10-29]], and the DMZ damage figures published on 23 Nov 2026 are not the Multiplayer ones [[src-mw4-season-1-patch-notes-2026-11-05]]. One stats site marked the Han 86 as nerfed and the M4, ISO Nightshade, Kastov 762 and PPSh-41 as buffed on its DMZ page, without saying it measured DMZ [[src-wzstats-dmz-meta-2026-10-31]]. Each gun's changes: [[weapons]].
@@ -65,7 +69,7 @@ Since 11 Nov 2026 every bullet weapon hits instantly, with no travel time, out t
 Probably not any more. On the evening of 11 Nov 2026 Activision said it was investigating intermittent delays when firing semi-automatic weapons in Modern Warfare 4 and Warzone [[src-codupdates-x-semi-auto-delay-2026-11-11]]. The Season 1 Reloaded notes of 2 Dec 2026 list a fix for those delays, pistols included, under Multiplayer bug fixes; they do not say whether it also applies in DMZ, so report it if the delay still happens there [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## Did Season 1 Reloaded retune DMZ weapons?
-No. The weapon tuning of 2 Dec 2026 (the Axion, Hyeon Burst and its Hyeon Auto Apex, Cronen Squall, Oden, Patriot XMR, CSG-35, X-58 Nyx, Warlord, Rezi 12 and others) is listed under Multiplayer only, while the DMZ section adds Optic Tuning and no damage changes, so the DMZ values of 23 Nov still stand [[src-mw4-season-1-patch-notes-2026-11-05]].
+No. The weapon tuning of 2 Dec 2026 (the Axion, Hyeon Burst and its Hyeon Auto Apex, Cronen Squall, Oden, Patriot XMR, CSG-35, X-58 Nyx, Warlord, Rezi 12 and others) is listed under Multiplayer only, while the DMZ section adds Optic Tuning and no damage changes, so the DMZ values of 23 Nov stayed in place until the JAK 12 cut of 14 Dec (above) [[src-mw4-season-1-patch-notes-2026-11-05]].
 ## Did diving change on 2 Nov 2026?
 
 Yes, in every mode: Infinity Ward removed a temporary exploit fix, which gives back the 23% of dive speed it had cost, and closed a way to stand up from prone with no animation. Small visual bugs remain until a later update [[src-mw4-launch-patch-notes-2026-10-29]].

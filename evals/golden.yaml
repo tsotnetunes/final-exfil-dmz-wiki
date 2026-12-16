@@ -536,3 +536,15 @@
 - id: g179
   question: How does the Seasonal Contraband holiday event work in DMZ?
   must_retrieve: [seasonal-contraband]
+- id: g180
+  question: How do you score points in the Resolution Kill leaderboard event?
+  must_retrieve: [resolution-kill]
+- id: g181
+  question: Where do you find an Irradiated Container and how do you decontaminate it?
+  must_retrieve: [irradiated-container]
+- id: g182
+  question: How much was the JAK 12 nerfed in DMZ on 14 December?
+  must_retrieve: [jak-12-shotgun]
+- id: g183
+  question: Which items do you trade in Resupply Run X01?
+  must_retrieve: [resupply-run-event]

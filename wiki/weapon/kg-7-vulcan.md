@@ -5,7 +5,7 @@ description: "Fast-cycling bolt-action sniper rifle, rated A by most DMZ tier li
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-mw4-launch-weapons-2026-10-19, src-conquestcapped-mw4-weapons-2026-10-26, src-dmzcodex-gunsmith-2026-10-29, src-dmzhub-weapon-manuals-2026-10-31, src-allthingshow-gun-store-key-2026-10-22, src-destructoid-dmz-weapons-tier-list-2026-10-22, src-playhub-dmz-tier-list-2026-10-21, src-wzstats-dmz-meta-2026-10-31, src-codmunity-dmz-tier-list-2026-10-28, src-activision-season-1-announcement-2026-10-28, src-activision-dmz-guide-part2-2026-10-09]
+sources: [src-activision-mw4-launch-weapons-2026-10-19, src-conquestcapped-mw4-weapons-2026-10-26, src-dmzcodex-gunsmith-2026-10-29, src-dmzhub-weapon-manuals-2026-10-31, src-allthingshow-gun-store-key-2026-10-22, src-destructoid-dmz-weapons-tier-list-2026-10-22, src-playhub-dmz-tier-list-2026-10-21, src-wzstats-dmz-meta-2026-10-31, src-codmunity-dmz-tier-list-2026-10-28, src-activision-season-1-announcement-2026-10-28, src-activision-dmz-guide-part2-2026-10-09, src-mw4-season-1-patch-notes-2026-11-05, src-mw4-launch-patch-notes-2026-10-29]
 aliases: ["KG-7", "KG7", "KG-7 Vulcan sniper", "Vulcan", "KG-7 Drillcharge sniper", "Manual: KG-7 Vulcan"]
 class: "Sniper rifle"
 manual_source: "Weapon Manual, looted in Hajin"
@@ -27,7 +27,7 @@ Its Weapon Manual is on the community list of Manuals [[src-dmzhub-weapon-manual
 
 ## What is its Apex Attachment?
 
-**KG-7 Drillcharge:** rounds loaded from the side that drill into a surface, then explode [[src-activision-mw4-launch-weapons-2026-10-19]]. Players report that the Drillcharge rounds cannot be refilled during a DMZ match (reported) [clm_e384ad820ccc]. The notes of 2 Nov 2026 list a fix to an Apex they name KG-9 Drill Charge without saying what changed; the official weapon list has only the KG-7 Drillcharge, so this is most likely the same Apex [[src-mw4-launch-patch-notes-2026-10-29]]. See [[apex-attachments]].
+**KG-7 Drillcharge:** rounds loaded from the side that drill into a surface, then explode [[src-activision-mw4-launch-weapons-2026-10-19]]. Players report that the Drillcharge rounds cannot be refilled during a DMZ match (reported) [clm_e384ad820ccc]. The notes of 2 Nov 2026 list a fix to an Apex they name KG-9 Drill Charge without saying what changed; the official weapon list has only the KG-7 Drillcharge, so this is most likely the same Apex [[src-mw4-launch-patch-notes-2026-10-29]]. Since 14 Dec 2026 its rounds damage AI enemies in Neutral (PvE) deployments as intended; before that they could fail to [[src-mw4-season-1-patch-notes-2026-11-05]]. See [[apex-attachments]].
 
 ## What comes in Season 1?
 

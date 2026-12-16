@@ -1765,3 +1765,7 @@
 ## [2026-12-14 22:47 EST] render | 6 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 6, claims 1, evidence 1, index.md 1
 - run: r-20261215-034731-1cf3
+
+## [2026-12-15 19:47 EST] edit | daily update 2026-12-15: 14 Dec patch (JAK 12 cut to 46 max damage in DMZ, KG-7 Apex and vehicle fixes), Resupply Run X01 live with its six trades, Resolution: Kill and Irradiated Container pages published
+- changed: .kac 1, evals 1, index 15, index.md 1, raw 5, wiki 37
+- run: r-20261215-194719-41b5

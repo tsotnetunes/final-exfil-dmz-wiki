@@ -1,12 +1,12 @@
 ---
 type: faq
 title: "What changed in DMZ with Season 1 Reloaded?"
-description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, a new Deep Vault exit, 50+ fixes, then more fixes on 2, 3, 7 and 9 Dec."
+description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, 50+ fixes; small updates on 3, 7, 9 and 14 Dec, the last cutting JAK 12 damage."
 status: stable
 brain_status: published
 sensitivity: public
 sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09]
-aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf"]
+aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf", "14 Dec patch DMZ", "December 14 update DMZ", "December 14 patch notes"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
@@ -24,7 +24,7 @@ Season 1 Reloaded went live on 2 Dec 2026 at 9 AM PT. Its notes were added to th
 | Optic Tuning | now switched on for DMZ weapons ([[gunsmith]]) |
 | [[x01]] | a new way out of the [[x01-deep-vault]] with new steps once the Core Room is breached; stronger electric shocks in the Supply Depot; new visuals in the Underwater Lab Room |
 
-All from the notes [[src-mw4-season-1-patch-notes-2026-11-05]]. X01 stays PvP for everyone [[src-activision-season-1-reloaded-announcement-2026-12-01]]. There is no DMZ weapon damage tuning this time: the tuning tables are listed under Multiplayer, and DMZ keeps the values from 23 Nov ([[movement-and-tuning]]).
+All from the notes [[src-mw4-season-1-patch-notes-2026-11-05]]. X01 stays PvP for everyone [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The 2 Dec notes hold no DMZ weapon damage tuning: the tables are listed under Multiplayer, and DMZ kept the values from 23 Nov until the JAK 12 cut of 14 Dec ([[movement-and-tuning]]).
 
 ## Which fixes matter most?
 - Stash: inventory trouble once your Stash and weapons together reached 200 ([[stash]]).
@@ -48,16 +48,17 @@ That evening a small update added a second 2 Dec block above the Reloaded notes,
 
 There is no weapon tuning in it. Live problems are tracked on Infinity Ward's Trello board [[src-mw4-season-1-patch-notes-2026-11-05]].
 
-## What did the fixes of 3, 7 and 9 Dec change?
-Smaller updates kept adding fixes after the launch day.
+## What did the updates of 3, 7, 9 and 14 Dec change?
+Smaller updates kept coming after the launch day. The newest, on 14 Dec 2026, is the only one that changes weapon damage in DMZ.
 
 | Date | DMZ fixes |
 | --- | --- |
 | 3 Dec 2026 | Survival Kits can be claimed at the FOB station again ([[survival-kits]]); a second Stim taken after the first wore off no longer drains most of an active [[argonaut-armor]]'s health in [[x01]]; weapon loot cards now show Apex Attachments next to normal Attachments and Augments. |
 | 7 Dec 2026 | Random Story Mission fixes (lost progress, wrong reward text, menu trouble; see [[story-missions]]); the 3D Printer can use materials held by your other Active Duty Operators ([[active-duty]]); some Backpacks can be stowed inside the equipped one again; the Philanthropist Order is no longer blank ([[dmz-orders-pages]]); Proximity Chat carries as far as intended; the FOB dog is no longer heard from far away. The [[christmas-truce]] also began that day. |
 | 9 Dec 2026 | Irradiated containers open their loot menu without a hitch ([[radiation-storm]]); the [[operation-silent-ledger]] camera soft lock is fixed; neutral vehicles no longer hurt players in Neutral deployments ([[does-dmz-have-a-pve-mode]]); [[joint-fire]] Event XP is earned in DMZ; the FOB Battle Pass no longer jumps to the BlackCell tab ([[is-there-a-battle-pass-in-dmz]]); the Survival Kit buy prompt goes away at the daily limit; some exploits closed. |
+| 14 Dec 2026 | [[jak-12-shotgun]] max damage cut from 100 to 46, with a shorter range; vehicles no longer appear with the wrong health or fuel ([[vehicles]]); the [[kg-7-vulcan]] Apex rounds damage AI in Neutral lobbies; more exploits closed. The notes also list the 9 Dec fixes again. |
 
-The 3 and 7 Dec rows are from the patch notes page [[src-mw4-season-1-patch-notes-2026-11-05]]; the 9 Dec row is from Activision's update post [[src-codupdates-x-dmz-minor-update-2026-12-09]]. None of them changes weapon damage in DMZ.
+The 3, 7 and 14 Dec rows are from the patch notes page [[src-mw4-season-1-patch-notes-2026-11-05]]; the 9 Dec row is from Activision's update post [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 ## Which events come with it?
 The notes list [[threat-briefing-deathstalker]] from Thursday 3 Dec and [[joint-fire]] on Fridays. The JAK 12 shotgun and the ZLR Talonhawk axe are free rewards of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]. The rest of December is on [[events]].

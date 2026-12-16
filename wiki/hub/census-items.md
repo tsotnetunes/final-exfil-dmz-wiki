@@ -172,7 +172,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 | Alternator | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
 | Tank Alternator | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
 | Tank Water Pump | row in [[repair-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] | draft (uses not confirmed) |
-| Irradiated Container | row in [[mission-items]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-11-19]] [[src-dmzhub-items-2026-12-01]] | draft |
+| Irradiated Container | [[irradiated-container]] | [[src-dmzhub-items-2026-10-31]] [[src-codmunity-dmz-items-2026-10-26]] [[src-dmzhub-items-2026-11-19]] [[src-dmzhub-items-2026-12-01]] | published |
 | Encrypted Drive | row in [[mission-items]] | [[src-fpsjp-dynamic-ops-trailer-2026-10-07]] [[src-codmunity-dmz-items-2026-10-26]] | draft |
 | Encrypted Voice Logs | row in [[mission-items]] | [[src-mw4-launch-patch-notes-2026-10-29]] | draft |
 | K9 Battery Cores | row in [[mission-items]] | [[src-conquestcapped-dmz-keys-2026-10-28]] | draft (reported) |

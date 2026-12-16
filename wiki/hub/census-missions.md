@@ -1,7 +1,7 @@
 ---
 type: hub
 title: "Census: missions"
-description: "Every missions subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 8 Dec 2026."
+description: "Every missions subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 15 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
@@ -11,7 +11,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-Story Missions, DMZ Orders, Dynamic Operations and Side Ops as of 8 Dec 2026 (Season 1 Reloaded added no new Story Missions or Orders) [[src-activision-season-1-reloaded-announcement-2026-12-01]]. Order pages are listed one row per page, with the names of their three Orders.
+Story Missions, DMZ Orders, Dynamic Operations and Side Ops as of 15 Dec 2026. Season 1 Reloaded added no new Story Missions or Orders [[src-activision-season-1-reloaded-announcement-2026-12-01]], and the notes of 14 Dec 2026 name none [[src-mw4-season-1-patch-notes-2026-11-05]]. Order pages are listed one row per page, with the names of their three Orders.
 
 | Member | Codex page | Sources | State |
 | --- | --- | --- | --- |

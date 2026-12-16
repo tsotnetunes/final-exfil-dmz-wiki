@@ -23,5 +23,5 @@ The official card gives 46 weapon levels and no attachment types [[src-callofdut
 
 ## How does it reach DMZ?
 
-Not confirmed as of 12 Dec 2026. Neither the official weapon guide nor any guide we could read says whether the Talonhawk is sold at the [[weapon-vendor]] or needs a Weapon Manual in DMZ. Players who own it should check the Gunsmith and Loadout stations; a report of what they find would let this page say more. Other melee options and every weapon class: [[weapons]].
+Not confirmed as of 15 Dec 2026. Neither the official weapon guide nor any guide we could read says whether the Talonhawk is sold at the [[weapon-vendor]] or needs a Weapon Manual in DMZ. Players who own it should check the Gunsmith and Loadout stations; a report of what they find would let this page say more. Other melee options and every weapon class: [[weapons]].
 <!-- human:end -->

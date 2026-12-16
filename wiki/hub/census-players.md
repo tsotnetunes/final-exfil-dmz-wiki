@@ -109,7 +109,9 @@ Every subject in the players' area (FAQ, glossary, events, guides and the mechan
 | Natural Concealment camo event (live since 16 Nov 2026) | [[natural-concealment]] | [[src-infinityward-x-natural-concealment-2026-11-16]] | published |
 | War Chest leaderboard event (live since 19 Nov 2026) | [[leaderboard-war-chest]] | [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-infinityward-x-war-chest-live-2026-11-19]] | published |
 | Season 1 Reloaded (2 Dec 2026): Neutral or Contested lobbies, Christmas Truce, Seasonal Contraband, Resupply Run: X01, free trial 18 to 21 Dec | [[season-1]], [[does-dmz-have-a-pve-mode]], [[christmas-truce]], rows in [[events]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] | published |
-| Threat Briefing: Deathstalker (3 to 15 Dec 2026) | [[threat-briefing-deathstalker]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] | published |
+| Threat Briefing: Deathstalker (3 to 15 Dec 2026, over) | [[threat-briefing-deathstalker]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-codcentral-dmz-events-2026-12-15]] | published |
+| Resolution: Kill (from 17 Dec 2026, reported) | [[resolution-kill]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-codcentral-dmz-events-2026-12-15]] | published |
+| Resupply Run: X01 (15 Dec 2026 to 5 Jan 2027) | [[resupply-run-event]] | [[src-activision-season-1-reloaded-announcement-2026-12-01]] [[src-codcentral-dmz-events-2026-12-15]] | published |
 
 ## Glossary
 | Member | Codex page | Sources | State |

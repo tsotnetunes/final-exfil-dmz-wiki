@@ -38,7 +38,7 @@ The wreck breaks into three lootable parts, a nose, a body and a tail, that you 
 Since 16 Nov 2026 the loot from the wreck can be pinged for your squad; before that fix it could not [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 ## Is there a Deathstalker event?
-[[threat-briefing-deathstalker]] runs on Hajin from 3 to 15 Dec 2026: down the Deathstalker, take the Agentic Targeting Core from its wreck and exfil it, for rewards up to an Advanced SERE Kit [[src-activision-season-1-reloaded-announcement-2026-12-01]].
+[[threat-briefing-deathstalker]] ran on Hajin from 3 to 15 Dec 2026: down the Deathstalker, take the Agentic Targeting Core from its wreck and exfil it, for rewards up to an Advanced SERE Kit [[src-activision-season-1-reloaded-announcement-2026-12-01]].
 
 ## Which Orders need it?
 

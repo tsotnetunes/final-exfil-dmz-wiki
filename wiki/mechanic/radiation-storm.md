@@ -37,7 +37,7 @@ The [[tac-map]] shows where it is spreading [[src-activision-dmz-guide-part1-202
 - Radiation Blockers, printed at the 3D Printer, reduce its effects (reported) [[src-codmunity-dmz-guide-2026-10-24]] [[src-gamerfuzion-reactor-02-2026-10-27]]. Players say a Hazmat Suit lets you walk the reactor area unharmed but is lost on exfil [clm_f655e133d8dd] [clm_f28fa8554173].
 - Fire Stations hold radiation gear ([[fire-stations]]), and the squad panel shows who carries a gas mask [[src-activision-dmz-guide-part1-2026-10-05]].
 
-Since 9 Dec 2026, opening an irradiated container no longer can cause a brief hitch that keeps the loot menu from appearing [[src-codupdates-x-dmz-minor-update-2026-12-09]].
+Since 9 Dec 2026, opening an [[irradiated-container]] no longer causes a hitch that can keep the loot menu from appearing [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 The reactor's own radiation is permanent and separate from the storm; its red zone eats gas masks fast [[src-codmunity-dmz-guide-2026-10-24]]. See [[exfil]].
 <!-- human:end -->
