@@ -1,7 +1,7 @@
 ---
 type: hub
 title: "Census: hajin"
-description: "Every hajin subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 18 Nov 2026."
+description: "Every hajin subject MW4 DMZ lists, with its Codex page or list row and its sources, as of 16 Dec 2026."
 status: stable
 brain_status: published
 sensitivity: public
@@ -11,7 +11,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
-The map of Hajin, its places, location types, exfil methods and map systems, as of 18 Nov 2026. Rows marked "row" live in a list page.
+The map of Hajin, its places, location types, exfil methods and map systems, as of 16 Dec 2026. Rows marked "row" live in a list page.
 
 | Member | Codex page | Sources | State |
 | --- | --- | --- | --- |
@@ -34,11 +34,12 @@ The map of Hajin, its places, location types, exfil methods and map systems, as 
 | Hajin River, Tong-il Village, Revolution Dam, Pyonghwa Village, Imjin Suburb, Mujin Pass, Daesong Ridge, Namjin Riverside (8 official minor POIs) | rows in [[minor-pois]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-dmzhub-locations-2026-10-31]] | published (rows; none has 150 words of facts yet) |
 | 28 threat-rated areas inside major POIs (Prison to Jinseo Park Towers, Songdo Pier) | rows in [[minor-pois]] and on each POI page | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-dmzhub-locations-2026-10-31]] | published (rows) |
 | Landmarks: Hanrim Village, Admin Complex No. 2, Tank Depot, Haksan School, Haejeok Radio Station, Rin Oil, Cheongun train station, Mujin Nightclub, City Hall, Han-Go Korean BBQ, Donpyeong Gate, Hotel Lucera, La Grande Vie, crab shack and Old Barber Shop, Goh24, Baseball Stadium B Station, Gangbyeon Apartment B, gun stores | rows in [[minor-pois]] | [[src-dmzhub-keys-2026-10-31]] [[src-codmunity-hajin-map-2026-10-31]] | published (rows) |
-| Eundeok Restaurant, named hidden caches, Haneul Boat House, Netshin Security Office (key in [[keys-hajin-city-and-east]]), Hanwoori Arts Records Room, Underground Equipment Storage, Sniper Tower | rows in [[minor-pois]] | [[src-dmzhub-maps-2026-10-31]] | published (rows, reported) |
+| Eundeok Restaurant, named hidden caches, Haneul Boat House, Netshin Security Office (key in [[keys-hajin-city-and-east]]), Underground Equipment Storage, Sniper Tower | rows in [[minor-pois]] | [[src-dmzhub-maps-2026-10-31]] | published (rows, reported) |
 | Namjjog Station, Bubun Yard, Jayon Warehouses, The Epic | rows in [[minor-pois]] | [[src-dmzhub-locations-2026-10-31]] [[src-codmunity-hajin-map-2026-10-31]] | rows; where and what not confirmed yet |
+| Hanwoori Art Records Room | [[art-records-room]] | [[src-codcentral-art-records-room-2026-12-16]] [[src-dmzmap-art-records-room-2026-12-16]] | published |
 | Eun Pond | [[eun-pond]] | [clm_8719e23e99b8] [clm_668532822df7] | draft (one player only) |
 | Police Stations (5) | [[police-stations]] | [[src-gameshorizon-police-stations-2026-10-21]] [[src-dmzhub-keys-2026-10-31]] | published |
-| Fire Stations | [[fire-stations]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-gamerfuzion-irradiated-container-2026-10-27]] | published (full count unknown) |
+| Fire Stations | [[fire-stations]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-gamerfuzion-irradiated-container-2026-10-27]] [[src-codmunity-fire-stations-2026-12-16]] | published (all six by grid, reported) |
 | Clinics | [[clinics]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-gamerfuzion-irradiated-container-2026-10-27]] | published |
 | Gas Stations and Marine Gas Stations | [[gas-stations]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-gamerfuzion-underground-orders-2026-10-23]] | published |
 | Compounds Alpha to Foxtrot | [[compounds]] | [[src-gamingpromax-compounds-2026-10-26]] [[src-codmunity-hajin-map-2026-10-31]] | published |
@@ -59,7 +60,7 @@ The map of Hajin, its places, location types, exfil methods and map systems, as 
 | Tac-Map and grid | [[tac-map]] | [[src-activision-dmz-guide-part1-2026-10-05]] [[src-dmzhub-keys-2026-10-31]] | published |
 | Location types overview | [[locations-of-interest]] | [[src-activision-dmz-guide-part1-2026-10-05]] | published |
 | X01 (Season 1, 6 Nov 2026) | [[x01]] | [[src-activision-season-1-announcement-2026-10-28]] [[src-mw4-season-1-patch-notes-2026-11-05]] | published (open since 6 Nov 2026) |
-| X01 Deep Vault | [[x01-deep-vault]] | [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-gamingdeputy-x01-deep-vault-2026-11-07]] | published (opening steps reported by one guide) |
+| X01 Deep Vault | [[x01-deep-vault]] | [[src-mw4-season-1-patch-notes-2026-11-05]] [[src-gamingdeputy-x01-deep-vault-2026-11-07]] | published (steps, rooms and loot reported; the exit since 2 Dec 2026 not described anywhere) |
 | X01 areas: Main Warehouse, Admin Offices, Logistics Tunnel, Control Room, Power Generators, Data Center, Supply Depot and flooded barracks, Production Assembly, Tech Lab, Medical Wing, Bio Lab, Pump Station, Motor Pool, Cargo Bay | table in [[x01]] | [[src-gamerfuzion-x01-orders-page-5-2026-11-18]] [[src-dmzcodex-x01-orders-guide-2026-11-13]] [[src-mw4-season-1-patch-notes-2026-11-05]] | published (row; positions from one player's runs, reported) |
 | Russian area of Hajin (Season 2) | row in [[hajin-exclusion-zone]] | [[src-westie-dmz-ama-recap-2026-10-11]] | missing (closed until Season 2; no page until it opens) |
 | Hajin (duplicate page) | [[hajin]] retired, alias on [[hajin-exclusion-zone]] | [[src-activision-dmz-guide-part1-2026-10-05]] | retired |
@@ -68,5 +69,7 @@ The map of Hajin, its places, location types, exfil methods and map systems, as 
 | Power Plant | [[power-plant]] retired, alias on [[haneul-nuclear-reactor]] | [[src-activision-dmz-guide-part1-2026-10-05]] | retired |
 | Building 21 (2022 DMZ) | [[building-21]] retired, alias on [[x01]] | [[src-gamespot-from-the-ward-ep7-2026-10-05]] | retired |
 | Vondel (not in MW4 DMZ) | [[vondel]] retired, alias on [[hajin-exclusion-zone]] | [[src-activision-season-1-announcement-2026-10-28]] | retired |
+| Designation X01, X01 Black Site, X01 zone, XO1, X01 Data Center (stubs) | retired, see [[x01]] | [[src-mw4-season-1-patch-notes-2026-11-05]] | retired |
+| Airbase, Chang-san Airbase (stubs) | retired, see [[chang-san-air-base]] | [[src-activision-dmz-guide-part1-2026-10-05]] | retired |
 | DMZ Exfil Area (stub) | [[dmz-exfil-area]] retired, alias on [[exfil]] | [clm_5468bb6fe7db] | retired |
 <!-- human:end -->

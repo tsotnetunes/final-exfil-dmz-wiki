@@ -5,7 +5,7 @@ description: "Yes, on Hajin since Season 1 Reloaded (2 Dec 2026): Neutral lobbie
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-dmz-minor-update-2026-12-09]
+sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-westie-dmz-ama-recap-2026-10-11, src-thexclusiveace-bounty-video-2026-10-12, src-gamerfuzion-dmz-things-to-know-2026-10-03, src-activision-season-1-announcement-2026-10-28, src-detonated-dmz-story-matchmaking-2026-10-29, src-ixbt-dmz-pvp-matchmaking-2026-10-30, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-guide-part1-2026-10-05, src-conquestcapped-dmz-solo-2026-10-26, src-mw4-season-1-patch-notes-2026-11-05, src-codupdates-x-dmz-minor-update-2026-12-09, src-infinityward-x-dmz-pvp-xp-2026-12-16, src-gamerfuzion-neutral-contested-run-2026-12-16]
 aliases: ["PvE mode", "DMZ PvE", "PvE only DMZ", "PvE lobbies", "single squad mission", "DMZ without PvP", "PvE mode DMZ MW4", "Neutral lobby", "Contested lobby", "Neutral PvE lobby", "Contested PvP lobby", "turn off PvP in DMZ", "Danger Pay"]
 ---
 <!-- generated:start -->
@@ -20,11 +20,14 @@ Yes, on Hajin, since Season 1 Reloaded went live on 2 Dec 2026 at 9 AM PT on all
 | --- | --- | --- |
 | Other Operators | all friendly; Operator combat is not allowed | free to fight you or to team up with you |
 | What the post lists | Story Missions, DMZ Orders and AI enemies; Dynamic Operations and Free Roam | DMZ Orders, Bounties and AI enemies; Dynamic Operations and Free Roam |
-| Extra rewards | none | +20% Player and Weapon XP, Danger Pay (bonus cash each match), more rare loot in containers, more Lieutenant weapon and key drops |
+| Extra rewards | none | +20% Player and Weapon XP (XP raised again on 16 Dec 2026), Danger Pay (bonus cash each match), more rare loot in containers, more Lieutenant weapon and key drops |
 
 From Activision's announcement [[src-activision-season-1-reloaded-announcement-2026-12-01]]. The patch notes of 2 Dec 2026 list the same split: Neutral lobbies offer Story Missions, Dynamic Ops and Free Roam, Contested lobbies Dynamic Ops and Free Roam, and the Contested bonuses match the table [[src-mw4-season-1-patch-notes-2026-11-05]]. Neither source lists Story Missions for Contested lobbies, so plan to run them in a Neutral lobby.
 
 Fixes on the evening of 2 Dec 2026 widened the gap: Lieutenant Dog Tags now pay less cash on exfil in Neutral lobbies (no figure given), and Lieutenant Keys drop at the intended rate in Contested ones. Enemy SAM sites in Neutral lobbies now fire at player helicopters, so flying is no safer there. The lobby choice screen now shows the Contested bonuses clearly [[src-mw4-season-1-patch-notes-2026-11-05]]. Since 9 Dec 2026, neutral vehicles can no longer damage or kill players in Neutral deployments [[src-codupdates-x-dmz-minor-update-2026-12-09]]. Since 14 Dec 2026 the explosive Apex rounds of the [[kg-7-vulcan]] hurt AI enemies in Neutral lobbies, where they could fail to before [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+## Does Contested pay enough to risk PvP?
+Since 16 Dec 2026 the XP gap is wider: Infinity Ward raised Player, Weapon and Match Bonus XP in the DMZ PvP playlists, without saying by how much [[src-infinityward-x-dmz-pvp-xp-2026-12-16]] ([[xp-adjustments]]). Cash is closer. One player ran the same Air Base route once in each: 184,150 DMZ Cash in Neutral and 176,791 in Contested, where Danger Pay added 12,311 (reported). The runs had different backpacks and spawns, so they show the scale, not a winner [[src-gamerfuzion-neutral-contested-run-2026-12-16]].
 
 ## Is X01 PvE too?
 No. Every X01 deployment is PvP, and if you go into X01 through Hajin from a Neutral lobby, PvP switches back on inside X01 [[src-activision-season-1-reloaded-announcement-2026-12-01]]. See [[x01]].

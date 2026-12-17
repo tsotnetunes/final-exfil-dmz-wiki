@@ -1,7 +1,7 @@
 ---
 type: event
 title: "Resolution: Kill"
-description: "Kill leaderboard event of Season 1 Reloaded for Multiplayer, DMZ and Warzone, reported to start 17 Dec 2026; a DMZ kill is worth 2 points; rewards include an LMG blueprint and a Vehicle Camo."
+description: "Kill leaderboard event of Season 1 Reloaded for Multiplayer, DMZ and Warzone, reported to start 17 Dec 2026: a DMZ kill pays 2 points, a Multiplayer kill 10, a Warzone kill 20."
 status: stable
 brain_status: published
 sensitivity: public
@@ -18,7 +18,7 @@ Resolution: Kill is a leaderboard event of Season 1 Reloaded in which kills from
 
 ## How do you score points in DMZ?
 
-Get kills while deployed. The same guide gives 2 points for a DMZ kill and says the boards reset every four hours (reported) [[src-codcentral-dmz-events-2026-12-15]]. That is the DMZ rate of the earlier [[thanksgiving-duty-roster]], where a Multiplayer kill paid 10 points and a Warzone kill 20 [[src-mw4-season-1-patch-notes-2026-11-05]]. If the new event keeps those rates too, DMZ is the slowest mode to climb in; the rates for the other modes are not known yet. Whether AI kills count as well as Operator kills is not stated.
+Get kills while deployed. The same guide gives 2 points for a DMZ kill and says the boards reset every four hours (reported) [[src-codcentral-dmz-events-2026-12-15]]. The other modes pay more: 10 points for a Multiplayer kill and 20 for a Warzone kill (reported) [[src-codcentral-dmz-events-2026-12-15]], so DMZ is the slowest mode to climb in. These are the rates of the earlier [[thanksgiving-duty-roster]] [[src-mw4-season-1-patch-notes-2026-11-05]]. Whether AI kills count as well as Operator kills is not stated.
 
 ## What are the rewards?
 

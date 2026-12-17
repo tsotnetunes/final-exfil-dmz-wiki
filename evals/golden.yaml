@@ -548,3 +548,18 @@
 - id: g183
   question: Which items do you trade in Resupply Run X01?
   must_retrieve: [resupply-run-event]
+- id: g184
+  question: How much more XP do DMZ PvP playlists give since 16 December?
+  must_retrieve: [xp-adjustments]
+- id: g185
+  question: Where is the Hanwoori Art Records Room and what loot is inside?
+  must_retrieve: [art-records-room]
+- id: g186
+  question: What is in Room 406 of the Deep Vault?
+  must_retrieve: [x01-deep-vault]
+- id: g187
+  question: How many fire stations are in Hajin and where are they?
+  must_retrieve: [fire-stations]
+- id: g188
+  question: Does the Door Breacher Charge open keycard doors?
+  must_retrieve: [door-breacher-charge]

@@ -1,9 +1,9 @@
 ---
 type: event
 title: "Natural Concealment event"
-description: "Natural Concealment event: awaiting confirmed details."
-status: draft
-brain_status: candidate
+description: "Retired: a duplicate of the Natural Concealment page. See natural-concealment."
+status: deprecated
+brain_status: retired
 sensitivity: public
 sources: []
 ---
@@ -12,4 +12,5 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
+Retired on 16 Dec 2026: a duplicate of the Natural Concealment page. Everything known is on [[natural-concealment]].
 <!-- human:end -->

@@ -1,9 +1,9 @@
 ---
 type: poi
 title: "X01 Data Center"
-description: "X01 Data Center: awaiting confirmed details."
-status: draft
-brain_status: candidate
+description: "Retired duplicate page; its facts are on the main page for this place."
+status: deprecated
+brain_status: retired
 sensitivity: public
 sources: []
 ---
@@ -12,4 +12,5 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
+Retired on 16 Dec 2026: the Data Center is an area of X01, described in that page's area table. Everything known is on [[x01]].
 <!-- human:end -->

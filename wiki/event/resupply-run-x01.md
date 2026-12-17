@@ -1,9 +1,9 @@
 ---
 type: event
 title: "Resupply Run - X01"
-description: "Resupply Run - X01: awaiting confirmed details."
-status: draft
-brain_status: candidate
+description: "Retired: a duplicate of the Resupply Run page. See resupply-run-event."
+status: deprecated
+brain_status: retired
 sensitivity: public
 sources: []
 ---
@@ -12,4 +12,5 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 <!-- generated:end -->
 
 <!-- human:start -->
+Retired on 16 Dec 2026: a duplicate of the Resupply Run page. Everything known is on [[resupply-run-event]].
 <!-- human:end -->

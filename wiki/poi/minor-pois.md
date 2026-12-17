@@ -103,7 +103,7 @@ The Russian Border Crossing has posts in the west, centre and east of the north 
 | Haneul Boat House | Key room at the reactor's boat house, beside The Chemist's armory (reported) | [[src-dmzhub-maps-2026-10-31]] |
 | Netshin Security Office | Key room at the Nenshin Tech Complex; see [[keys-hajin-city-and-east]] (reported) | [[src-dmzhub-maps-2026-10-31]] [[src-dmzhub-keys-2026-11-05]] |
 | Underground Equipment Storage | Key room pinned under Deadtown; its key is not listed yet (reported) | [[src-dmzhub-maps-2026-10-31]] |
-| Hanwoori Arts Records Room | Key room pinned in the city around H7; opened by the Hanwoori Art Records Room key, see [[keys-hajin-city-and-east]] (reported) | [[src-dmzhub-maps-2026-10-31]] [[src-dmzhub-keys-2026-11-03]] |
+| Hanwoori Arts Records Room | Key room pinned in the city around H7; opened by the Hanwoori Art Records Room key; route and loot on [[art-records-room]] (reported) | [[src-dmzhub-maps-2026-10-31]] [[src-dmzhub-keys-2026-11-03]] |
 | Sniper Tower | One pinned on the community map; place not described | [[src-dmzhub-maps-2026-10-31]] |
 | Bubun Yard, Jayon Warehouses, The Epic | Named by community maps; what and where they are is not confirmed yet | [[src-dmzhub-locations-2026-10-31]] [[src-codmunity-hajin-map-2026-10-31]] |
 

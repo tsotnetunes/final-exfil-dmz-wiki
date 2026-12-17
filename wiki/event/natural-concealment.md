@@ -1,7 +1,7 @@
 ---
 type: event
 title: "Natural Concealment Event"
-description: "Camo event live since 16 Nov 2026: weapon class challenges done in Multiplayer, DMZ or Warzone unlock each class's camo; finishing all unlocks the animated Woodfall Mastery Camo."
+description: "Camo event from 16 Nov 2026, reported over since 16 Dec: weapon class challenges in Multiplayer, DMZ or Warzone unlocked class camos; finishing all gave the animated Woodfall camo."
 status: stable
 brain_status: published
 sensitivity: public
@@ -26,5 +26,5 @@ Yes. Every challenge can be done in Multiplayer, DMZ or Warzone, and a challenge
 Finishing the challenges for every weapon class unlocks Woodfall, an animated Mastery Camo that works on all weapons [[src-infinityward-x-natural-concealment-2026-11-16]].
 
 ## When does it end?
-The announcement gives no end date; a guide that checked the game menu says it ends on 16 Dec 2026, so finish open challenges now (reported) [[src-codcentral-dmz-events-2026-12-15]]. An unintended widget on its screen was removed on 14 Dec 2026 [[src-mw4-season-1-patch-notes-2026-11-05]]. The individual challenge tasks for each class are not listed in it either; check the Events tab in game. It runs beside [[joint-fire]] on Fridays, [[wager-match]] and the [[resupply-run-event]]. For DMZ's own camo tracks see [[dmz-camos]]; every dated event is on [[events]].
+It is over, going by the date in the game menu: a guide that read the menu on 15 Dec 2026 gives 16 Dec 2026 as the last day. It lists the event among those that come back, with the latest round from 8 to 16 Dec, so unfinished camos may get another chance (reported) [[src-codcentral-dmz-events-2026-12-15]]. The announcement itself gave no end date [[src-infinityward-x-natural-concealment-2026-11-16]]. An unintended widget on its screen was removed on 14 Dec 2026 [[src-mw4-season-1-patch-notes-2026-11-05]]. The individual challenge tasks for each class are not listed in it either; check the Events tab in game. It ran beside [[joint-fire]] on Fridays, [[wager-match]] and the [[resupply-run-event]]. For DMZ's own camo tracks see [[dmz-camos]]; every dated event is on [[events]].
 <!-- human:end -->
