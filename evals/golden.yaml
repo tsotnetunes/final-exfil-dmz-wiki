@@ -563,3 +563,9 @@
 - id: g188
   question: Does the Door Breacher Charge open keycard doors?
   must_retrieve: [door-breacher-charge]
+- id: g189
+  question: How much DMZ Cash does a Lieutenant's Legendary dog tag pay when you extract it?
+  must_retrieve: [legendary-dog-tag]
+- id: g190
+  question: What did the DMZ minor update of 16 Dec 2026 fix?
+  must_retrieve: [what-changed-in-dmz-in-season-1-reloaded]
