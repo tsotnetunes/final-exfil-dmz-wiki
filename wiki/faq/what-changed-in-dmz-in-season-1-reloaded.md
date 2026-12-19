@@ -1,12 +1,12 @@
 ---
 type: faq
 title: "What changed in DMZ with Season 1 Reloaded?"
-description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, 50+ fixes; small updates on 3, 7, 9, 14 and 16 Dec; the 14 Dec one cut JAK 12 damage."
+description: "Since 2 Dec 2026: Neutral (PvE) or Contested (PvP) lobbies on Hajin, Contested bonuses, Optic Tuning, 50+ fixes; small updates to 18 Dec, which nerfed Argonaut Armor and raised Danger Pay 30%."
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09, src-infinityward-x-dmz-pvp-xp-2026-12-16, src-codupdates-x-dmz-minor-update-2026-12-16]
-aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf", "14 Dec patch DMZ", "December 14 update DMZ", "December 14 patch notes", "16 Dec minor update DMZ", "December 16 update DMZ"]
+sources: [src-mw4-season-1-patch-notes-2026-11-05, src-activision-season-1-reloaded-announcement-2026-12-01, src-codupdates-x-dmz-minor-update-2026-12-09, src-infinityward-x-dmz-pvp-xp-2026-12-16, src-codupdates-x-dmz-minor-update-2026-12-16, src-codupdates-x-dmz-small-update-2026-12-17, src-codupdates-x-dmz-minor-update-2026-12-18, src-infinityward-x-hajin-contested-rewards-2026-12-18]
+aliases: ["Season 1 Reloaded patch notes", "Season 1 Reloaded DMZ changes", "2 Dec patch DMZ", "December 2 update DMZ", "Reloaded patch notes DMZ", "what did Season 1 Reloaded change", "Danger Pay", "Optic Tuning DMZ", "2 Dec evening fixes", "December 2 small update", "Lieutenant tag cash PvE nerf", "14 Dec patch DMZ", "December 14 update DMZ", "December 14 patch notes", "16 Dec minor update DMZ", "December 16 update DMZ", "17 Dec update DMZ", "18 Dec update DMZ", "December 18 patch DMZ", "Argonaut nerf", "Danger Pay increase"]
 ---
 <!-- generated:start -->
 _No generated text yet. The Brain fills this zone from confirmed claims; nobody edits it by hand._
@@ -48,8 +48,8 @@ That evening a small update added a second 2 Dec block above the Reloaded notes,
 
 There is no weapon tuning in it. Live problems are tracked on Infinity Ward's Trello board [[src-mw4-season-1-patch-notes-2026-11-05]].
 
-## What did the updates of 3, 7, 9, 14 and 16 Dec change?
-Smaller updates kept coming after the launch day. The one of 14 Dec 2026 is the only one that changes weapon damage in DMZ; the newest, on 16 Dec, raises XP in PvP playlists and fixes problems with gameplay, inventory and the 3D Printer.
+## What did the updates from 3 to 18 Dec change?
+Smaller updates kept coming after the launch day. The one of 14 Dec 2026 is the only one that changes weapon damage in DMZ; on 16 Dec XP rose in PvP playlists, and on 17 and 18 Dec Argonaut Armor was weakened twice, Orders and Metabolism bugs were fixed and Contested lobbies began paying more Danger Pay.
 
 | Date | DMZ fixes |
 | --- | --- |
@@ -58,8 +58,10 @@ Smaller updates kept coming after the launch day. The one of 14 Dec 2026 is the 
 | 9 Dec 2026 | Irradiated containers open their loot menu without a hitch ([[radiation-storm]]); the [[operation-silent-ledger]] camera soft lock is fixed; neutral vehicles no longer hurt players in Neutral deployments ([[does-dmz-have-a-pve-mode]]); [[joint-fire]] Event XP is earned in DMZ; the FOB Battle Pass no longer jumps to the BlackCell tab ([[is-there-a-battle-pass-in-dmz]]); the Survival Kit buy prompt goes away at the daily limit; some exploits closed. |
 | 14 Dec 2026 | [[jak-12-shotgun]] max damage cut from 100 to 46, with a shorter range; vehicles no longer appear with the wrong health or fuel ([[vehicles]]); the [[kg-7-vulcan]] Apex rounds damage AI in Neutral lobbies; more exploits closed. The notes also list the 9 Dec fixes again. |
 | 16 Dec 2026 | DMZ PvP playlists pay more Player, Weapon and Match Bonus XP, amount not given ([[xp-adjustments]]). That evening a second small update rolled out for problems with gameplay, inventory management and [[3d-printer]] crafting; the post names no single fix, and the patch notes page had no section for it by 18 Dec. |
+| 17 Dec 2026 | Evening: you can send an Assimilation request from further away ([[how-to-team-up-with-other-squads]]); [[argonaut-armor]] has less health. No figures given. |
+| 18 Dec 2026 | Orders no longer vanish after you finish a page ([[dmz-orders]]); Metabolism with Regeneration effects no longer heals without end ([[health-and-healing]]); [[argonaut-armor]] moves more slowly. Later that day Hajin Contested lobbies began paying more Operator XP and 30% more Danger Pay ([[xp-adjustments]]). |
 
-The 16 Dec row is from an Infinity Ward post [[src-infinityward-x-dmz-pvp-xp-2026-12-16]] and an official update post [[src-codupdates-x-dmz-minor-update-2026-12-16]]. The 3, 7 and 14 Dec rows are from the patch notes page [[src-mw4-season-1-patch-notes-2026-11-05]]; the 9 Dec row is from Activision's update post [[src-codupdates-x-dmz-minor-update-2026-12-09]].
+The 17 Dec row is from [[src-codupdates-x-dmz-small-update-2026-12-17]]; the 18 Dec row from [[src-codupdates-x-dmz-minor-update-2026-12-18]] and [[src-infinityward-x-hajin-contested-rewards-2026-12-18]]. Neither had a section on the patch notes page by 19 Dec. The 16 Dec row is from an Infinity Ward post [[src-infinityward-x-dmz-pvp-xp-2026-12-16]] and an official update post [[src-codupdates-x-dmz-minor-update-2026-12-16]]. The 3, 7 and 14 Dec rows are from the patch notes page [[src-mw4-season-1-patch-notes-2026-11-05]]; the 9 Dec row is from Activision's update post [[src-codupdates-x-dmz-minor-update-2026-12-09]].
 
 ## Which events come with it?
 The notes list [[threat-briefing-deathstalker]] from Thursday 3 Dec and [[joint-fire]] on Fridays. The JAK 12 shotgun and the ZLR Talonhawk axe are free rewards of the War on Christmas: Scheduled Ops Event Pass, earned with XP [[src-mw4-season-1-patch-notes-2026-11-05]]. The rest of December is on [[events]].

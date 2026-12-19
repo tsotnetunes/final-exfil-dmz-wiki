@@ -5,7 +5,7 @@ description: "Use the Ping Wheel to request a truce or to join up, or talk on pr
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-dmz-guide-part1-2026-10-05, src-westie-dmz-ama-recap-2026-10-11, src-mw4-launch-patch-notes-2026-10-29, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-deep-dive-2026-06, src-dmzhub-orders-2026-10-31]
+sources: [src-activision-dmz-guide-part1-2026-10-05, src-westie-dmz-ama-recap-2026-10-11, src-mw4-launch-patch-notes-2026-10-29, src-activision-dmz-guide-part2-2026-10-09, src-activision-dmz-deep-dive-2026-06, src-dmzhub-orders-2026-10-31, src-codupdates-x-dmz-small-update-2026-12-17]
 aliases: ["Truce Flag", "Truce Flag cooldown", "truce cooldown", "truce DMZ", "assimilation", "assimilate DMZ", "join another squad", "DMZ truce", "team up DMZ", "friendly squads DMZ", "Teaming in DMZ", "teaming"]
 ---
 <!-- generated:start -->
@@ -16,7 +16,7 @@ _No generated text yet. The Brain fills this zone from confirmed claims; nobody 
 Open the Ping Wheel: it can request a Truce or ask to join up with another squad, and proximity chat is the quickest way to talk to Operators near you [[src-activision-dmz-guide-part1-2026-10-05]]. The developers say squads can truce, betray or assimilate, and an assimilated squad is capped at four players (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]].
 
 ## Truce or assimilation?
-A truce is an agreement not to fight; players report the truce function lets two squads work through a deployment together (reported) [clm_3f9c4cb39462]. Assimilation means joining the other squad after you have spawned, up to the cap of four [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5b76bd4676ec]. A fix on 29 Oct 2026 lets you pick up a hostage after assimilating, which used to fail [[src-mw4-launch-patch-notes-2026-10-29]].
+A truce is an agreement not to fight; players report the truce function lets two squads work through a deployment together (reported) [clm_3f9c4cb39462]. Assimilation means joining the other squad after you have spawned, up to the cap of four [[src-westie-dmz-ama-recap-2026-10-11]] [clm_5b76bd4676ec]. A fix on 29 Oct 2026 lets you pick up a hostage after assimilating, which used to fail [[src-mw4-launch-patch-notes-2026-10-29]]. Since the evening of 17 Dec 2026 you can send an Assimilation request from further away than before; the post gives no distance [[src-codupdates-x-dmz-small-update-2026-12-17]].
 
 ## How long is the Truce Flag cooldown?
 Since 2 Nov 2026 it is 60 seconds, down from 180 [[src-mw4-launch-patch-notes-2026-10-29]].

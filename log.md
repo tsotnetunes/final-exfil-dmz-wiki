@@ -1793,3 +1793,7 @@
 ## [2026-12-17 20:41 EST] render | 1 pages rendered, 1000 claims, 1000 evidence
 - changed: wiki 1, claims 1, evidence 1, index.md 1
 - run: r-20261218-014118-a5a9
+
+## [2026-12-18 19:45 EST] edit | daily update 2026-12-18: 17 and 18 Dec DMZ updates (Argonaut nerfed twice, Orders and Metabolism fixes, wider Assimilation radius), Hajin Contested +30% Danger Pay and more Operator XP, free trial live, Seasonal Contraband print costs and gift spots
+- changed: .kac 1, evals 1, index 11, index.md 1, raw 5, wiki 15
+- run: r-20261218-194535-e7d0

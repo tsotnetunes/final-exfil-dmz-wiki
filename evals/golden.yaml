@@ -569,3 +569,12 @@
 - id: g190
   question: What did the DMZ minor update of 16 Dec 2026 fix?
   must_retrieve: [what-changed-in-dmz-in-season-1-reloaded]
+- id: g191
+  question: Was Argonaut Armor nerfed in DMZ in December?
+  must_retrieve: [argonaut-armor]
+- id: g192
+  question: What can you print with Seasonal Contraband and how much does each cost?
+  must_retrieve: [seasonal-contraband]
+- id: g193
+  question: How much more Danger Pay do Hajin Contested lobbies give since 18 Dec 2026?
+  must_retrieve: [xp-adjustments]
