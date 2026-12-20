@@ -5,7 +5,7 @@ description: "DMZ has eight plate carriers holding 1 to 3 armour plates; the 3-P
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-codmunity-dmz-items-2026-10-26, src-codmunity-dmz-guide-2026-10-24, src-dmzhub-items-2026-10-31, src-dmzhub-recipes-2026-10-31, src-dmzcodex-armor-backpacks-guide-2026-10-24, src-wzstats-dmz-loot-2026-10-30, src-conquestcapped-dmz-keys-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05, src-dmzhub-items-2026-11-12, src-dmzhub-recipes-2026-11-23]
+sources: [src-activision-dmz-guide-part1-2026-10-05, src-activision-dmz-guide-part2-2026-10-09, src-activision-ready-for-launch-progression-2026-10-19, src-mw4-launch-patch-notes-2026-10-29, src-westie-dmz-ama-recap-2026-10-11, src-codmunity-dmz-items-2026-10-26, src-codmunity-dmz-guide-2026-10-24, src-dmzhub-items-2026-10-31, src-dmzhub-recipes-2026-10-31, src-dmzcodex-armor-backpacks-guide-2026-10-24, src-wzstats-dmz-loot-2026-10-30, src-conquestcapped-dmz-keys-2026-10-28, src-mw4-season-1-patch-notes-2026-11-05, src-dmzhub-items-2026-11-12, src-dmzhub-recipes-2026-11-23, src-codupdates-x-armor-plates-fix-2026-12-19]
 aliases: ["Plate Carriers", "plate carrier", "armor vest", "armour vest", "vests", "1-Plate Armor Vest", "2-Plate Armor Vest", "2-Plate Ballistic Gel Vest", "2-Plate Helmet Armor Vest", "3-Plate Ballistic Gel Vest", "3-Plate Helmet Armor Vest", "Ballistic Gel Vest", "Helmet Armor Vest", "Red Tier 3 Plate Vest", "red vest", "Armor Plate", "armor plates", "armour plates", "plates", "2-Plate Carrier"]
 ---
 <!-- generated:start -->
@@ -45,4 +45,6 @@ An Operator killed in a deployment comes back from MIA without their gear, vest 
 From 6 Nov 2026 swapping to a lower-rarity vest no longer costs you the plates you wear, and auto-picked plates no longer fill empty Secure Case slots [[src-mw4-season-1-patch-notes-2026-11-05]].
 
 Since 2 Dec 2026 an ordinary Armor Vest no longer keeps the self-refilling plates of a Ballistic Gel vest you swapped out of it; before that fix the gel effect could carry over to the new vest. The same update let Radiation Blockers work again while you wear [[argonaut-armor]] [[src-mw4-season-1-patch-notes-2026-11-05]].
+
+Since the evening of 18 Dec 2026 (US time; 19 Dec UTC) a fix is out for a bug that sometimes stopped players from applying Armor Plates at all [[src-codupdates-x-armor-plates-fix-2026-12-19]]. The post gives no cause and no platform.
 <!-- human:end -->
