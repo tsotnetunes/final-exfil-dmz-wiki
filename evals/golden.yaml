@@ -578,3 +578,6 @@
 - id: g193
   question: How much more Danger Pay do Hajin Contested lobbies give since 18 Dec 2026?
   must_retrieve: [xp-adjustments]
+- id: g194
+  question: When does Season 2 start in DMZ and what does it add?
+  must_retrieve: [season-2]

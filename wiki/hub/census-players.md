@@ -87,6 +87,7 @@ Every subject in the players' area (FAQ, glossary, events, guides and the mechan
 | DMZ High Stakes (2 Nov 2026) | [[dmz-high-stakes-tournament]] | [[src-cod-x-dmz-high-stakes-2026-11-02]] | published |
 | MW4 DMZ events and dates | [[events]] | [[src-activision-season-1-announcement-2026-10-28]] | published |
 | Season 1 | [[season-1]] | [[src-activision-season-1-announcement-2026-10-28]] | published |
+| Season 2 (no official date; start of 2027, Russian area) | [[season-2]] | [[src-gamerfuzion-season-2-roadmap-2026-12-14]] [[src-westie-dmz-ama-recap-2026-10-11]] | published as reported (no official post yet) |
 | DMZ Week | [[dmz-week]] | [[src-activision-dmz-guide-part1-2026-10-05]] | published |
 | Halloween 2026 in Modern Warfare 4 | [[halloween-2026]] | [[src-mw4-launch-patch-notes-2026-10-29]] | published |
 | Twitch Drops Event | [[twitch-drops-event]] | [[src-activision-mw4-bonus-content-2026-10-23]] | published |

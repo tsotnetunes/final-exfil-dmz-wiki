@@ -5,7 +5,7 @@ description: "Season 1 (since 6 Nov 2026) brought X01, new bosses and events; Se
 status: stable
 brain_status: published
 sensitivity: public
-sources: [src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-westie-dmz-ama-recap-2026-10-11, src-gamespot-from-the-ward-ep7-2026-10-05, src-destructoid-dmz-interview-2026-06-06, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18, src-callofduty-x-thanksgiving-double-xp-2026-11-25]
+sources: [src-gamerfuzion-season-2-roadmap-2026-12-14, src-activision-season-1-reloaded-announcement-2026-12-01, src-activision-season-1-announcement-2026-10-28, src-westie-dmz-ama-recap-2026-10-11, src-gamespot-from-the-ward-ep7-2026-10-05, src-destructoid-dmz-interview-2026-06-06, src-detonated-season-1-reloaded-date-2026-11-18, src-gamelevate-season-1-reloaded-date-2026-11-18, src-callofduty-x-thanksgiving-double-xp-2026-11-25]
 aliases: ["DMZ roadmap", "DMZ future", "will DMZ be supported", "DMZ Season 2", "post-launch support MW4", "MW4 DMZ roadmap", "DMZ new maps"]
 ---
 <!-- generated:start -->
@@ -24,7 +24,7 @@ Seasons. Season 1 started at midnight ET on 6 Nov 2026 and brought DMZ a new loc
 Full detail: [[season-1]].
 
 ## What is planned beyond Season 1?
-- Season 2: the Russian landmass, already part of the map but closed at launch, opens with its own story, missions and Dynamic Ops, after which the whole map becomes the largest in Call of Duty (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]]. Players report that the cutscene after the last of the 24 pages of DMZ Orders points to it (reported) [clm_34cd336f3bfa].
+- Season 2: the Russian landmass, already part of the map but closed at launch, opens with its own story, missions and Dynamic Ops, after which the whole map becomes the largest in Call of Duty (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]] As of 20 Dec 2026 Season 2 has no official date; Infinity Ward says it comes at the very start of 2027, and calls Russia the next stage of the map rather than a new one (reported) [[src-gamerfuzion-season-2-roadmap-2026-12-14]]. See [[season-2]]. Players report that the cutscene after the last of the 24 pages of DMZ Orders points to it (reported) [clm_34cd336f3bfa].
 - More maps after X01, and a successor to the 2022 Serpentine camo hunt in later seasons (as relayed) [[src-westie-dmz-ama-recap-2026-10-11]].
 - Special events, which Infinity Ward mentioned in From The Ward Ep. 7 [[src-gamespot-from-the-ward-ep7-2026-10-05]], and seasonal updates through the year [[src-destructoid-dmz-interview-2026-06-06]].
 
