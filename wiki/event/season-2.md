@@ -7,7 +7,6 @@ brain_status: published
 sensitivity: public
 sources: [src-gamerfuzion-season-2-roadmap-2026-12-14, src-westie-dmz-ama-recap-2026-10-11]
 aliases: ["DMZ Season 2", "MW4 Season 2", "when does Season 2 start", "Season 2 release date", "Season 2 Russia", "Russia DMZ", "what does Season 2 add to DMZ", "when does Season 2 start in DMZ", "Season 2 DMZ content"]
-stale_after: 2027-01-05
 date: "2027-01"
 ---
 <!-- generated:start -->
