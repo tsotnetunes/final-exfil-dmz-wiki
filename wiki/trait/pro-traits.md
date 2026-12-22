@@ -6,7 +6,7 @@ status: stable
 brain_status: published
 sensitivity: public
 sources: [src-dmzhub-traits-2026-10-31, src-activision-dmz-guide-part2-2026-10-09, src-gamerfuzion-dmz-best-traits-2026-10-23, src-dmzmap-skill-tree-2026-10-29, src-codcentral-dmz-traits-2026-10-23, src-codmunity-dmz-traits-2026-10-30, src-mw4-launch-patch-notes-2026-10-29, src-mw4-season-1-patch-notes-2026-11-05]
-aliases: ["Pro Trait", "Pro Traits list", "permanent Prestige Trait", "Prestige Trait list", "Prestige Traits tier list", "permanent traits"]
+aliases: ["Pro Trait", "Pro Traits list", "permanent Prestige Trait", "Prestige Trait list", "Prestige Traits tier list", "permanent traits", "Prestige Trait", "Prestige Traits"]
 tree: all
 tier: Pro
 ---

@@ -19,6 +19,7 @@ The official guide counts 66 Traits, 18 Major and 48 Minor, plus permanent Prest
 | --- | --- | --- | --- |
 | Trait Points (earning, 18 per Operator, respec, MIA, Prestige) | [[trait-points]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-allthingshow-dmz-traits-2026-10-21]] | published |
 | Skill Trees (another name for the trees) | [[skill-trees]], alias on [[trait-points]] | [clm_2ecafe15d1ab] | retired (duplicate) |
+| Traits, Prestige Trait, Thermal, Possum perk, Crafting Pro, and the Possum, Quick Fix, Free Revive and Die Hard Pro stubs | retired on 21 Dec 2026; names are aliases on [[trait-points]], [[pro-traits]], [[thermal-padding]], [[possum]], [[field-crafting]], [[quick-fix]], [[free-revive]] and [[die-hard]] | [[src-activision-dmz-guide-part2-2026-10-09]] [[src-dmzmap-skill-tree-2026-10-29]] | retired (duplicates) |
 | Warfighter tree | [[warfighter-tree]] | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] | published |
 | Scout tree | [[scout-tree]] | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] | published |
 | Survivalist tree | [[survivalist-tree]] | [[src-codmunity-dmz-traits-2026-10-30]] [[src-dmzmap-skill-tree-2026-10-29]] | published |
